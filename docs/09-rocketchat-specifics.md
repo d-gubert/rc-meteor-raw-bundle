@@ -1,6 +1,6 @@
 # 9. How Rocket.Chat Bends Meteor
 
-> Part of [The Meteor Bundle Report](INDEX.md). Previous: [Client Runtime](08-client-runtime.md) · Back to [Index](INDEX.md)
+> Part of [The Meteor Bundle Report](INDEX.md). Previous: [Client Runtime](08-client-runtime.md) · Next: [De-Meteorization](10-de-meteorization.md)
 
 The previous chapters describe what Meteor provides. This one collects, in one place, the ways this bundle shows Rocket.Chat *departing* from the framework's happy path — useful both as a map of the integration surface and as a checklist for anyone contemplating de-Meteorization.
 

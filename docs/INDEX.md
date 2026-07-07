@@ -23,13 +23,14 @@ run against the Rocket.Chat monorepo (Rocket.Chat **8.7.0-develop**, Meteor **3.
 | 7 | [The Client Bundle](07-client-bundle.md) | Exactly what browsers download: the 6,171-entry manifest, one eager JS + one CSS, the 5,811-module `dynamic/` tree, workers, service workers, fonts, the standalone livechat widget |
 | 8 | [The Client Runtime](08-client-runtime.md) | Client boot, DDP connection (SockJS vs native WS), subscription → minimongo → Tracker data flow, optimistic UI, dynamic `import()` with IndexedDB caching, hot code push + sessionStorage migration, full browser-feature inventory (localStorage, IndexedDB, workers, WebCrypto…) |
 | 9 | [How Rocket.Chat Bends Meteor](09-rocketchat-specifics.md) | The departures in one place: Streamer's raw DDP frames, disabled oplog, raw-driver models, REST API on rawConnectHandlers, and a summary table of used/bypassed mechanisms |
+| 10 | [De-Meteorizing Rocket.Chat](10-de-meteorization.md) | The migration question: measured coupling surface (167 methods, 1 publish, 0 `Meteor.users`), the four hard couplings (DDP gateway, accounts, ambient context, client build), a subsystem-by-subsystem distance table, a client build-parity checklist, a staged strangler plan, and a discovery backlog |
 
 ## Suggested reading paths
 
 - **"How does the backend actually start?"** → 1 → 2 → 3, then 4 (HTTP) and 5 (websockets).
 - **"How does data get from Mongo to a browser?"** → 6 → 5 → 8 §8.3 — then 9 §§9.1–9.2 for what Rocket.Chat replaces.
 - **"What does the browser receive and do?"** → 7 → 8.
-- **"We're thinking about migrating off Meteor"** → 9 first, then the chapters it links into.
+- **"We're thinking about migrating off Meteor"** → 9 then 10, then the chapters they link into.
 
 ## The ten-paragraph executive summary
 
