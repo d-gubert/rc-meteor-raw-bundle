@@ -1,0 +1,2 @@
+function module(o,e,t){let l,n,a,r,u,s;t.link("react/jsx-runtime",{jsx(o){l=o}},0),t.link("@rocket.chat/ui-contexts",{useRoomToolbox(o){n=o},useRouteParameter(o){a=o}},1),t.link("react",{useCallback(o){r=o}},2),t.link("./MediaCallHistoryContextualbar",{default(o){u=o}},3),t.link("../room/contexts/RoomContext",{useRoom(o){s=o}},4),t.exportDefault(()=>{let o=s(),e=n(),t=a("context"),i=r(o=>{e.openTab("user-info",o)},[e]);return l(u,{callId:t,openRoomId:o._id,openUserInfo:i,onClose:e.closeTab})})}
+

@@ -1,0 +1,2 @@
+function module(o,t,e){let E,l,n,a,m;e.link("react/jsx-runtime",{jsx(o){E=o}},0),e.link("react",{lazy(o){l=o}},1),e.link("./RoomHeader",{default(o){n=o}},2),e.link("../hooks/useE2EERoomState",{useE2EERoomState(o){a=o}},3),e.link("../hooks/useE2EEState",{useE2EEState(o){m=o}},4);let u=l(()=>e.dynamicImport("./RoomToolbox/RoomToolboxE2EESetup"));e.exportDefault(({room:o})=>{let t=m(),e=a(o._id);return"SAVE_PASSWORD"===t||"ENTER_PASSWORD"===t||"WAITING_KEYS"===e?E(n,{room:o,slots:{toolbox:{content:E(u,{})}}}):E(n,{room:o})})}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let o,l,i,s,c,r;t.export({ChannelsSection:()=>a},!0),t.link("react/jsx-runtime",{jsx(e){o=e}},0),t.link("react",{useMemo(e){l=e}},1),t.link("../components",{PieChart(e){i=e},ReportCard(e){s=e}},2),t.link("../components/constants",{COLORS(e){c=e}},3),t.link("../hooks",{useChannelsSection(e){r=e}},4);let a=()=>{let{data:e,...n}=r(),t=l(()=>Object.values(c),[]);return o(s,{...n,children:o(i,{data:e,width:200,height:200,colors:t})})}}
+

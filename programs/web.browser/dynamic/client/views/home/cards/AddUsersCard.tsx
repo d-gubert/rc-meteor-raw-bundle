@@ -1,0 +1,2 @@
+function module(e,t,n){let r,i,s,a,o;n.link("react/jsx-runtime",{jsx(e){r=e}},0),n.link("@rocket.chat/ui-contexts",{useTranslation(e){i=e},useRouter(e){s=e}},1),n.link("../../../components/GenericCard",{GenericCard(e){a=e},GenericCardButton(e){o=e}},2),n.exportDefault(e=>{let t=i(),n=s();return r(a,{title:t("Add_users"),body:t("Invite_and_add_members_to_this_workspace_to_start_communicating"),buttons:[r(o,{onClick:()=>{n.navigate("/admin/users")},primary:!0,children:t("Add_users")},1)],width:"x340",...e})})}
+

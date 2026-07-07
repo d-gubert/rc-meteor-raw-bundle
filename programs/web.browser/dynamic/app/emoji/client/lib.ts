@@ -1,0 +1,2 @@
+function module(e,t,i){let r,a;i.export({emojiEmitter:()=>o,emoji:()=>n},!0),i.link("@rocket.chat/emitter",{Emitter(e){r=e}},0),i.link("emojione",{default(e){a=e}},1);let o=new r,n={packages:{base:{emojiCategories:[{key:"recent",i18n:"Frequently_Used"}],categoryIndex:0,emojisByCategory:{recent:[]},toneList:{},render:a.toImage,renderPicker(e){let t=n.list[e].emojiPackage;if(t)return n.packages[t]?.renderPicker(e)}}},list:{},dispatchUpdate(){queueMicrotask(()=>{o.emit("updated")})}}}
+

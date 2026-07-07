@@ -1,0 +1,2 @@
+function module(i,n,e){let t,l,o,r,a,c;e.link("react/jsx-runtime",{jsx(i){t=i},jsxs(i){l=i},Fragment(i){o=i}},0),e.link("./SidePanelPriorityTag",{default(i){r=i}},1),e.link("../../../../omnichannel/components/RoomActivityIcon",{default(i){a=i}},2),e.link("../../../../omnichannel/hooks/useOmnichannelPriorities",{useOmnichannelPriorities(i){c=i}},3),e.exportDefault(({room:i})=>{let{enabled:n}=c();return l(o,{children:[n?t(r,{priorityWeight:i.priorityWeight}):null,t(a,{room:i})]})})}
+

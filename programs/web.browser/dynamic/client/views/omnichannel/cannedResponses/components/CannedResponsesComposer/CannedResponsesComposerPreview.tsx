@@ -1,0 +1,2 @@
+function module(e,n,l){let t,o,r,i;l.link("react/jsx-runtime",{jsx(e){t=e}},0),l.link("@rocket.chat/fuselage",{Box(e){o=e}},1),l.link("react",{memo(e){r=e}},2),l.link("../../../../../components/MarkdownText",{default(e){i=e}},3),l.exportDefault(r(({text:e})=>{let n=e.split(/\n/).join("  \n");return t(o,{style:{wordBreak:"normal"},display:"flex",flexDirection:"column",pb:0,pi:12,"rcx-box--animated":!0,"rcx-input-box__wrapper":!0,children:t(i,{w:"full",flexGrow:1,content:n,parseEmoji:!0})})}))}
+

@@ -1,0 +1,2 @@
+function module(r,d,e){let i;e.export({useLivechatInquiryStore:()=>o},!0),e.link("zustand",{create(r){i=r}},0);let o=i()(r=>({records:[],add:d=>{r(({records:r})=>({records:[...r,d]}))},merge:d=>{r(({records:r})=>{let e=r.findIndex(r=>r._id===d._id);return -1===e?{records:[...r,d]}:(r[e]=d,{records:[...r]})})},discard:d=>{r(({records:r})=>({records:r.filter(r=>r._id!==d)}))},discardForRoom:d=>{r(({records:r})=>({records:r.filter(r=>r.rid!==d)}))},discardAll:()=>{r(()=>({records:[]}))}}))}
+

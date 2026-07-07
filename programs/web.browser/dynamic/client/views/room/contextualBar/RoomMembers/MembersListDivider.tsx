@@ -1,0 +1,2 @@
+function module(e,n,r){let t,l,o,i;r.export({MembersListDivider:()=>d},!0),r.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){l=e}},0),r.link("@rocket.chat/fuselage",{Box(e){o=e}},1),r.link("react-i18next",{useTranslation(e){i=e}},2);let d=({title:e,count:n})=>{let{t:r}=i();return l(o,{backgroundColor:"room",height:36,fontScale:"p2m",color:"defaut",paddingBlock:8,paddingInline:24,display:"flex",flexDirection:"row",justifyContent:"space-between",borderBlockEndWidth:1,borderBlockEndColor:"extra-light",children:[t(o,{children:r(e)}),t(o,{children:n})]},e)}}
+

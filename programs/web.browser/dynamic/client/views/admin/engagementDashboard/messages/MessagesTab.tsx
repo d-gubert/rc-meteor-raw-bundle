@@ -1,0 +1,2 @@
+function module(e,n,t){let s,a,l,i,r,d,u;t.link("react/jsx-runtime",{jsx(e){s=e},jsxs(e){a=e},Fragment(e){l=e}},0),t.link("react-i18next",{useTranslation(e){i=e}},1),t.link("../EngagementDashboardCard",{default(e){r=e}},2),t.link("./MessagesPerChannelSection",{default(e){d=e}},3),t.link("./MessagesSentSection",{default(e){u=e}},4),t.exportDefault(({timezone:e})=>{let{t:n}=i();return a(l,{children:[s(r,{title:n("Messages_sent"),children:s(u,{timezone:e})}),s(r,{title:n("Where_are_the_messages_being_sent?"),children:s(d,{})})]})})}
+

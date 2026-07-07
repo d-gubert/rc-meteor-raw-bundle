@@ -1,0 +1,2 @@
+function module(o,e,t){let i,n,l,s,d;t.link("react/jsx-runtime",{jsx(o){i=o}},0),t.link("@rocket.chat/ui-contexts",{useRoomToolbox(o){n=o}},1),t.link("./VideoConfList",{default(o){l=o}},2),t.link("./useVideoConfList",{useVideoConfList(o){s=o}},3),t.link("../../../contexts/RoomContext",{useRoom(o){d=o}},4),t.exportDefault(()=>{let o=d(),{closeTab:e}=n(),{isPending:t,data:r,error:u,refetch:a,fetchNextPage:f}=s({roomId:o._id});return i(l,{loading:t,videoConfs:r?.videoConfs??[],total:r?.total??0,error:u??void 0,reload:a,loadMoreItems:f,onClose:e})})}
+

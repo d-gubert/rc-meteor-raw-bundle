@@ -1,0 +1,2 @@
+function module(e,t,r){let a,i,n,c;r.link("react/jsx-runtime",{jsx(e){a=e}},0),r.link("@rocket.chat/ui-contexts",{useUser(e){i=e}},1),r.link("react",{lazy(e){n=e}},2),r.link("./TwoFactorAuthSetupCheck",{default(e){c=e}},3);let l=n(()=>r.dynamicImport("@rocket.chat/web-ui-registration").then(({ResetPasswordPage:e})=>({default:e})));r.exportDefault(({children:e})=>i()?.requirePasswordChange===!0?a(l,{}):a(c,{children:e}))}
+

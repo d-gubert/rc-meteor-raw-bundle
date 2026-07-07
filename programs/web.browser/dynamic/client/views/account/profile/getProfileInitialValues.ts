@@ -1,0 +1,2 @@
+function module(e,i,a){let l,t;a.export({getProfileInitialValues:()=>s},!0),a.link("../../../../lib/getUserEmailAddress",{getUserEmailAddress(e){l=e}},0),a.link("../../../lib/getUserInitialStatus",{getUserStatusInitialValues(e){t=e}},1);let s=e=>({email:e&&l(e)||"",name:e?.name??"",username:e?.username??"",avatar:"",url:"",bio:e?.bio??"",customFields:e?.customFields??{},nickname:e?.nickname??"",...t(e)})}
+

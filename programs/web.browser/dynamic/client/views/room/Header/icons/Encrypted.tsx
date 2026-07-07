@@ -1,0 +1,2 @@
+function module(t,e,n){let c,l,i,r,o;n.link("react/jsx-runtime",{jsx(t){c=t}},0),n.link("@rocket.chat/ui-client",{HeaderState(t){l=t}},1),n.link("@rocket.chat/ui-contexts",{useSetting(t){i=t}},2),n.link("react",{memo(t){r=t}},3),n.link("react-i18next",{useTranslation(t){o=t}},4),n.exportDefault(r(({room:t})=>{let{t:e}=o();return i("E2E_Enable")&&t?.encrypted?c(l,{title:e("Encrypted"),icon:"key",color:"status-font-on-success"}):null}))}
+

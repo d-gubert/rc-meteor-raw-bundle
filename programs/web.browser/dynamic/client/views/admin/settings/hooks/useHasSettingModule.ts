@@ -1,0 +1,2 @@
+function module(e,s,t){let i,l;t.export({useHasSettingModule:()=>o},!0),t.link("@rocket.chat/ui-client",{useLicenseBase(e){i=e}},0),t.link("react",{useMemo(e){l=e}},1);let o=e=>{let{data:s}=i({select:e=>({isEnterprise:!!e?.license.license,activeModules:e?.license.activeModules})}),t=s?.isEnterprise??!1,o=l(()=>!!e?.modules&&e?.modules.length!==0&&e.modules.every(e=>s?.activeModules.includes(e)),[s?.activeModules,e?.modules]);if(!e)throw Error("No setting provided");return t&&o}}
+

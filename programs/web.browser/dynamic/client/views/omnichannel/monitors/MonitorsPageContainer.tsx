@@ -1,0 +1,2 @@
+function module(e,t,n){let l,o,i,u,a;n.link("react/jsx-runtime",{jsx(e){l=e}},0),n.link("./MonitorsPage",{default(e){o=e}},1),n.link("../../../components/PageSkeleton",{default(e){i=e}},2),n.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){u=e}},3),n.link("../../notAuthorized/NotAuthorizedPage",{default(e){a=e}},4),n.exportDefault(()=>{let{isPending:e,data:t=!1}=u("livechat-enterprise");return e?l(i,{}):t?l(o,{}):l(a,{})})}
+

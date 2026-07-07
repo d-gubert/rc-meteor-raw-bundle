@@ -1,0 +1,2 @@
+function module(e,o,a){let i,l;a.export({useMediaActionTitle:()=>s},!0),a.link("react",{useMemo(e){i=e}},0),a.link("react-i18next",{useTranslation(e){l=e}},1);let s=(e,o,a,s,d)=>{let{t:_}=l();return i(()=>o?"audio"===e?_("Microphone_access_not_allowed"):_("Camera_access_not_allowed"):a?s?d?"audio"===e?_("Audio_message"):_("Video_message"):_("error-not-allowed"):"audio"===e?_("Message_Audio_Recording_Disabled"):_("Message_Video_Recording_Disabled"):_("File_Upload_Disabled"),[e,o,a,s,d,_])}}
+

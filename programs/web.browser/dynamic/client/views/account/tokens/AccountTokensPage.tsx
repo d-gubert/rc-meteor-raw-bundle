@@ -1,0 +1,2 @@
+function module(e,n,t){let l,a,i,c,r,s,o;t.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){a=e}},0),t.link("@rocket.chat/ui-client",{Page(e){i=e},PageHeader(e){c=e},PageContent(e){r=e}},1),t.link("react-i18next",{useTranslation(e){s=e}},2),t.link("./AccountTokensTable",{default(e){o=e}},3),t.exportDefault(()=>{let{t:e}=s();return a(i,{children:[l(c,{title:e("Personal_Access_Tokens")}),l(r,{children:l(o,{})})]})})}
+

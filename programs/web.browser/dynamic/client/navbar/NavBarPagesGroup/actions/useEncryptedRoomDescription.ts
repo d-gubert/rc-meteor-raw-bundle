@@ -1,0 +1,2 @@
+function module(e,t,n){let o,a;n.export({useEncryptedRoomDescription:()=>r},!0),n.link("@rocket.chat/ui-contexts",{useSetting(e){o=e}},0),n.link("react-i18next",{useTranslation(e){a=e}},1);let r=e=>{let{t}=a(),n=o("E2E_Enable");return({isPrivate:o,encrypted:a})=>n?o?a?t("Encrypted_messages",{roomType:t(e)}):t("Encrypted_messages_false"):t("Encrypted_not_available",{roomType:t(e)}):t("Not_available_for_this_workspace")}}
+

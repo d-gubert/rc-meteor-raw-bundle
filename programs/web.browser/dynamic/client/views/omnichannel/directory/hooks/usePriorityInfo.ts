@@ -1,0 +1,2 @@
+function module(e,i,t){let r,n,o;t.export({usePriorityInfo:()=>u},!0),t.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e}},0),t.link("@tanstack/react-query",{useQuery(e){n=e}},1),t.link("../../hooks/useOmnichannelPriorities",{useOmnichannelPriorities(e){o=e}},2);let u=e=>{let{enabled:i}=o(),t=r("GET","/v1/livechat/priorities/:priorityId",{priorityId:e});return n({queryKey:["/v1/livechat/priorities",e],queryFn:()=>t(),gcTime:0,enabled:i})}}
+

@@ -1,0 +1,2 @@
+function module(e,t,a){let s,l,n,i;a.link("react/jsx-runtime",{jsx(e){s=e}},0),a.link("@rocket.chat/fuselage",{SidebarV2Banner(e){l=e}},1),a.link("react-i18next",{useTranslation(e){n=e}},2),a.link("../../views/admin/customUserStatus/hooks/useStatusDisabledModal",{useStatusDisabledModal(e){i=e}},3),a.exportDefault(({onDismiss:e})=>{let{t}=n(),a=i();return s(l,{title:t("User_status_temporarily_disabled"),linkText:t("Learn_more"),onClose:e,linkProps:{onClick:a,tabIndex:0}})})}
+

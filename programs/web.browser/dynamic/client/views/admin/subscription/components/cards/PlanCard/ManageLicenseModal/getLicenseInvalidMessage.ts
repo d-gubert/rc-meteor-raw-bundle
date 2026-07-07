@@ -1,0 +1,2 @@
+function module(e,i,r){r.export({getLicenseInvalidMessage:()=>n},!0);let n=e=>{let i=(i,r)=>e.some(e=>e.behavior===i&&e.reason===r);return 0===e.length?"License_error_format_invalid":i("invalidate_license","url")?"License_error_url_mismatch":i("invalidate_license","period")?"License_error_expired":i("prevent_installation","period")?"License_error_outside_date_range":i("invalidate_license","limit")||i("prevent_installation","limit")?"License_error_limits_exceeded":"License_error_generic"}}
+

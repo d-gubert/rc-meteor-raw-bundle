@@ -1,0 +1,2 @@
+function module(e,t,l){let o,a,u,n,i,s,c;l.link("react/jsx-runtime",{jsx(e){o=e}},0),l.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},1),l.link("@rocket.chat/ui-client",{useEmbeddedLayout(e){u=e}},2),l.link("@rocket.chat/ui-contexts",{useLayout(e){n=e},useSession(e){i=e}},3),l.link("react",{memo(e){s=e}},4),l.link("./SidebarTogglerButton",{default(e){c=e}},5),l.exportDefault(s(()=>{let{sidebar:e}=n(),t=u(),l=i("unread"),s=a(()=>e.toggle());return o(c,{pressed:!e.isCollapsed,onClick:s,badge:!t&&l&&l})}))}
+

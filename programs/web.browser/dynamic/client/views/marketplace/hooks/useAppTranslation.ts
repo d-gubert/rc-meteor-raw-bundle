@@ -1,0 +1,2 @@
+function module(e,t,i){let n,s,l;i.export({useAppTranslation:()=>a},!0),i.link("@rocket.chat/ui-contexts",{useTranslation(e){n=e}},0),i.link("react",{useCallback(e){s=e}},1),i.link("../../../../ee/lib/misc/Utilities",{Utilities(e){l=e}},2);let a=e=>{let t=n();return Object.assign(s((i,...n)=>{if(!i)return"";let s=l.getI18nKeyForApp(i,e);return t.has(s)?t(s,...n):t.has(i)?t(i,...n):i},[t,e]),{has:s(i=>!!i&&(t.has(l.getI18nKeyForApp(i,e))||t.has(i)),[t,e])})}}
+

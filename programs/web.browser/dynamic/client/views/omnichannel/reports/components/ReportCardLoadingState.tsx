@@ -1,0 +1,2 @@
+function module(e,t,h){let i,l,n,r;h.export({ReportCardLoadingState:()=>o},!0),h.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e}},0),h.link("@rocket.chat/fuselage",{Box(e){n=e},Skeleton(e){r=e}},1);let o=()=>l(n,{display:"flex",height:"100%",width:"100%",children:[i(n,{flexGrow:1,children:i(r,{style:{transform:"none"},height:"100%",mb:8,mie:16})}),l(n,{flexGrow:1,children:[i(r,{height:28}),i(r,{height:28}),i(r,{height:28}),i(r,{height:28}),i(r,{height:28})]})]})}
+

@@ -1,0 +1,2 @@
+function module(o,t,n){let e,i,r,l;n.link("react/jsx-runtime",{jsx(o){e=o}},0),n.link("react-i18next",{useTranslation(o){i=o}},1),n.link("../../../../../lib/rooms/roomCoordinator",{roomCoordinator(o){r=o}},2),n.link("../ParentRoomButton",{default(o){l=o}},3),n.exportDefault(({loading:o=!1,room:t})=>{let{t:n}=i(),a=r.getRoomName(t.t,t);return e(l,{loading:o,onClick:()=>r.openRouteLink(t.t,{rid:t._id,...t}),title:n("Back_to__roomName__channel",{roomName:a})})})}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let i,l,r,c,a,o;t.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e},Fragment(e){r=e}},0),t.link("@rocket.chat/fuselage",{OptionContent(e){c=e},OptionDescription(e){a=e}},1),t.link("react-i18next",{useTranslation(e){o=e}},2);let s={textAlign:"right"};t.exportDefault(function({_id:e,description:n,params:t,disabled:u}){let{t:h}=o();return l(r,{children:[l(c,{children:[e," ",i(a,{children:t})]}),i(c,{style:s,children:u?h("Unavailable_in_encrypted_channels"):n})]})})}
+

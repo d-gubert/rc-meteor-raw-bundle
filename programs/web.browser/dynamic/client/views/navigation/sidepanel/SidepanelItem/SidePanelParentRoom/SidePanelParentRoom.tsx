@@ -1,0 +1,2 @@
+function module(o,e,t){let a,n,i,l,r,c;t.link("react/jsx-runtime",{jsx(o){a=o},jsxs(o){n=o}},0),t.link("@rocket.chat/core-typings",{isPrivateRoom(o){i=o}},1),t.link("../../../../../lib/rooms/roomCoordinator",{roomCoordinator(o){l=o}},2),t.link("../SidePanelTag",{default(o){r=o}},3),t.link("../SidePanelTagIcon",{default(o){c=o}},4),t.exportDefault(({subscription:o})=>{let e=i(o)?"hashtag-lock":"hashtag",t=l.getRoomName(o?.t,o);return n(r,{children:[e&&a(c,{icon:{name:e}}),t]})})}
+

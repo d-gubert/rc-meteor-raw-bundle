@@ -1,0 +1,2 @@
+function module(e,t,i){let n,a,l,o;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("@rocket.chat/fuselage",{Icon(e){a=e}},1),i.link("react-i18next",{useTranslation(e){l=e}},2),i.link("../../hooks/useTimeAgo",{useTimeAgo(e){o=e}},3),i.exportDefault(({invitationDate:e,...t})=>{let{t:i}=l(),s=o();return n(a,{size:"x20",...t,role:"status",color:"info",name:"mail","aria-hidden":"false",title:i("Invited__date__",{date:s(e)})})})}
+

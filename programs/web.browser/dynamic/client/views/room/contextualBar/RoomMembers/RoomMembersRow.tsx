@@ -1,0 +1,2 @@
+function module(e,i,t){let n,a,r;t.link("react/jsx-runtime",{jsx(e){n=e}},0),t.link("react",{memo(e){a=e}},1),t.link("./RoomMembersItem",{default(e){r=e}},2),t.exportDefault(a(({user:e,data:{onClickView:i,rid:t},index:a,reload:o,useRealName:d})=>e?._id?n(r,{useRealName:d,username:e.username,_id:e._id,rid:t,name:e.name,federated:e.federated,freeSwitchExtension:e.freeSwitchExtension,subscription:e.subscription,onClickView:i,reload:o},a):n(r.Skeleton,{})))}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let i,s,o,l;t.link("react/jsx-runtime",{jsx(e){i=e}},0),t.link("@rocket.chat/ui-client",{GenericMenu(e){s=e}},1),t.link("react-i18next",{useTranslation(e){o=e}},2),t.link("../../hooks/useUserInfoActions",{useUserInfoActions(e){l=e}},3),t.exportDefault(({username:e,_id:n,name:t,rid:r,freeSwitchExtension:u,isInvited:c,reload:a})=>{let{t:m}=o(),{menuActions:k}=l({rid:r,user:{_id:n,username:e,name:t,freeSwitchExtension:u},reload:a,size:0,isMember:!c,isInvited:c});return k?i(s,{detached:!0,title:m("More"),sections:k,placement:"bottom-end"},"menu"):null})}
+

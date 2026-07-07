@@ -1,0 +1,2 @@
+function module(e,t,n){let s,o,a,l;n.link("react/jsx-runtime",{jsx(e){s=e}},0),n.link("../contexts/ChatContext",{ChatContext(e){o=e}},1),n.link("../contexts/RoomContext",{useRoom(e){a=e}},2),n.link("./hooks/useChatMessagesInstance",{useChatMessagesInstance(e){l=e}},3),n.exportDefault(({children:e,tmid:t})=>{let{_id:n,encrypted:i}=a(),u=l({rid:n,tmid:t,encrypted:i});return s(o.Provider,{value:u,children:e})})}
+

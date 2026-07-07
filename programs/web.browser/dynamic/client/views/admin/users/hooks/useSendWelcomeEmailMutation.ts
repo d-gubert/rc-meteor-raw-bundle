@@ -1,0 +1,2 @@
+function module(e,t,s){let n,a,o,l;s.export({useSendWelcomeEmailMutation:()=>r},!0),s.link("@rocket.chat/ui-contexts",{useEndpoint(e){n=e},useToastMessageDispatch(e){a=e}},0),s.link("@tanstack/react-query",{useMutation(e){o=e}},1),s.link("react-i18next",{useTranslation(e){l=e}},2);let r=()=>{let{t:e}=l(),t=a(),s=n("POST","/v1/users.sendWelcomeEmail");return o({mutationFn:async({email:n})=>n?s({email:n}):(t({type:"error",message:e("Welcome_email_failed")}),null),onSuccess:()=>t({type:"success",message:e("Welcome_email_resent")}),onError:e=>t({type:"error",message:e})})}}
+

@@ -1,0 +1,2 @@
+function module(e,s,t){let n,c,o,a;t.export({useWorkspaceSync:()=>r},!0),t.link("@rocket.chat/ui-contexts",{useEndpoint(e){n=e},useToastMessageDispatch(e){c=e}},0),t.link("@tanstack/react-query",{useMutation(e){o=e}},1),t.link("react-i18next",{useTranslation(e){a=e}},2);let r=()=>{let{t:e}=a(),s=n("POST","/v1/cloud.syncWorkspace"),t=c();return o({mutationFn:()=>s(),onSuccess:()=>{t({type:"success",message:e("Sync_success")})},onError:e=>{t({type:"error",message:e})}})}}
+

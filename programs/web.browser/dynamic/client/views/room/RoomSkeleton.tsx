@@ -1,0 +1,2 @@
+function module(e,o,t){let l,n,a,r,d,m,u;t.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){n=e},Fragment(e){a=e}},0),t.link("./Header/HeaderSkeleton",{default(e){r=e}},1),t.link("./composer/RoomComposer/RoomComposerSkeleton",{default(e){d=e}},2),t.link("./layout/RoomLayout",{default(e){m=e}},3),t.link("../../components/ListSkeleton",{default(e){u=e}},4),t.exportDefault(()=>l(m,{header:l(r,{}),body:n(a,{children:[l(u,{}),l(d,{})]})}))}
+

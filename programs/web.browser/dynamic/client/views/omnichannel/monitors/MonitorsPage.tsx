@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,r,a,o,c,s;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e}},0),n.link("@rocket.chat/ui-client",{Page(e){r=e},PageHeader(e){a=e},PageContent(e){o=e}},1),n.link("react-i18next",{useTranslation(e){c=e}},2),n.link("./MonitorsTable",{default(e){s=e}},3),n.exportDefault(()=>{let{t:e}=c();return i(r,{flexDirection:"row",children:l(r,{children:[i(a,{title:e("Livechat_Monitors")}),i(o,{children:i(s,{})})]})})})}
+

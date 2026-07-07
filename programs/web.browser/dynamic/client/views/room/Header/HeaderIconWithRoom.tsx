@@ -1,0 +1,2 @@
+function module(o,n,e){let c,t,i,s,l;e.link("react/jsx-runtime",{jsx(o){c=o}},0),e.link("@rocket.chat/core-typings",{isOmnichannelRoom(o){t=o}},1),e.link("@rocket.chat/ui-client",{HeaderIcon(o){i=o}},2),e.link("../../../components/RoomIcon/OmnichannelRoomIcon",{OmnichannelRoomIcon(o){s=o}},3),e.link("../../../hooks/useRoomIcon",{useRoomIcon(o){l=o}},4),e.exportDefault(({room:o})=>{let n=l(o);return t(o)?c(s,{source:o.source,status:o.v?.status,size:"x20"}):c(i,{icon:n})})}
+

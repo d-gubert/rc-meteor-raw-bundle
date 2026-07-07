@@ -1,0 +1,2 @@
+function module(e,t,r){let a,l,c,i;r.export({useFormatTime:()=>s},!0),r.link("@rocket.chat/ui-contexts",{useUserPreference(e){a=e},useSetting(e){l=e}},0),r.link("react",{useCallback(e){c=e}},1),r.link("../lib/utils/dateFormat",{formatDate(e){i=e}},2);let o=["h:mm A","H:mm"],s=()=>{let e=a("clockMode"),t=l("Message_TimeFormat","LT"),r=void 0!==e?o[e-1]:t;return c(a=>{switch(e){case 1:case 2:return i(a,r);default:return i(a,t)}},[e,t,r])}}
+

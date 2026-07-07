@@ -1,0 +1,2 @@
+function module(t,e,a){let n,s;a.export({useAuditMutation:()=>u},!0),a.link("@rocket.chat/ui-contexts",{useMethod(t){n=t}},0),a.link("@tanstack/react-query",{useMutation(t){s=t}},1);let u=t=>{let e=n("auditGetMessages"),a=n("auditGetOmnichannelMessages");return s({mutationKey:["audit"],mutationFn:async({msg:n,dateRange:s,rid:u,users:i,visitor:o,agent:r})=>"l"===t?a({type:t,msg:n,startDate:s.start??new Date(0),endDate:s.end??new Date,users:i,visitor:"",agent:""}):e({type:t,msg:n,startDate:s.start??new Date(0),endDate:s.end??new Date,rid:u,users:i,visitor:o,agent:r})})}}
+

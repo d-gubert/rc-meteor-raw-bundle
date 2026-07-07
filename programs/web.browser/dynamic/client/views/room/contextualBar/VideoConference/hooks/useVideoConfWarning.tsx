@@ -1,0 +1,2 @@
+function module(e,n,o){let t,l,i,u,s,a,r;o.export({useVideoConfWarning:()=>c},!0),o.link("react/jsx-runtime",{jsx(e){t=e}},0),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){l=e}},1),o.link("@rocket.chat/ui-contexts",{useSetModal(e){i=e},useRoute(e){u=e},useRole(e){s=e}},2),o.link("react",{useMemo(e){a=e}},3),o.link("../VideoConfConfigModal",{default(e){r=e}},4);let c=()=>{let e=i(),n=s("admin"),o=u("admin-settings"),c=l(()=>e(null)),d=l(()=>{c(),o.push({group:"Video_Conference"})});return a(()=>()=>e(t(r,{onClose:c,onConfirm:d,isAdmin:n})),[c,d,n,e])}}
+

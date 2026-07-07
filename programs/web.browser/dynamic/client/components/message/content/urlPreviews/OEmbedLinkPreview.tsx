@@ -1,0 +1,2 @@
+function module(e,l,i){let t,r,n,u;i.link("react/jsx-runtime",{jsx(e){t=e}},0),i.link("@rocket.chat/fuselage",{MessageGenericPreviewCoverImage(e){r=e}},1),i.link("@rocket.chat/ui-client",{ExternalLink(e){n=e}},2),i.link("./OEmbedCollapsible",{default(e){u=e}},3),i.exportDefault(({image:e,url:l,...i})=>t(u,{url:l,...i,children:e?.url&&l&&t(n,{to:l,children:t(r,{height:192,width:368,url:e?.url})})}))}
+

@@ -1,0 +1,2 @@
+function module(l,e,n){let t,i,a;n.link("react/jsx-runtime",{jsx(l){t=l}},0),n.link("@rocket.chat/ui-client",{GenericMenu(l){i=l}},1),n.link("react-i18next",{useTranslation(l){a=l}},2),n.exportDefault(({onExpandAll:l,onCollapseAll:e,...n})=>{let{t:o}=a(),c=[{id:"expandAll",icon:"arrow-expand",content:o("Expand_all"),onClick:l},{id:"collapseAll",icon:"arrow-collapse",content:o("Collapse_all"),onClick:e}];return t(i,{large:!0,title:o("Options"),items:c,...n})})}
+

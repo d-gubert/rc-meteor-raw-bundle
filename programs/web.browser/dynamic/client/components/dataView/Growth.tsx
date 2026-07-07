@@ -1,0 +1,2 @@
+function module(t,e,l){let n,o,s,a,i;l.link("react/jsx-runtime",{jsx(t){n=t},jsxs(t){o=t}},0),l.link("@rocket.chat/fuselage",{Box(t){s=t}},1),l.link("./NegativeGrowthSymbol",{default(t){a=t}},2),l.link("./PositiveGrowthSymbol",{default(t){i=t}},3),l.exportDefault(({children:t,...e})=>0===t?null:o(s,{is:"span",color:t<0?"status-font-on-danger":"status-font-on-success",...e,children:[t<0?n(a,{}):n(i,{}),String(Math.abs(t))]}))}
+

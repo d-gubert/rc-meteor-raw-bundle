@@ -1,0 +1,2 @@
+function module(e,t,u){let o,a,i,l,c;u.export({useTwoFactorAuthSetupCheck:()=>n},!0),u.link("react/jsx-runtime",{jsx(e){o=e}},0),u.link("@rocket.chat/ui-contexts",{useSetModal(e){a=e}},1),u.link("react",{useEffect(e){i=e}},2),u.link("../../../hooks/useRequire2faSetup",{useRequire2faSetup(e){l=e}},3),u.link("../../MainLayout/TwoFactorRequiredModal",{default(e){c=e}},4);let n=()=>{let e=a(),t=l();i(()=>{t&&e(o(c,{}))},[e,t])}}
+

@@ -1,0 +1,2 @@
+function module(e,s,a){let l,t,i,n,r,h;a.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){t=e}},0),a.link("@rocket.chat/fuselage",{Box(e){i=e},Divider(e){n=e}},1),a.link("./ChangePassphrase",{ChangePassphrase(e){r=e}},2),a.link("./ResetPassphrase",{ResetPassphrase(e){h=e}},3),a.exportDefault(()=>t(i,{display:"flex",flexDirection:"column",alignItems:"flex-start",children:[l(r,{}),l(n,{mb:36,width:"full"}),l(h,{})]}))}
+

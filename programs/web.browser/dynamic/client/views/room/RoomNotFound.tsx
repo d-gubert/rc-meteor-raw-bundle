@@ -1,0 +1,2 @@
+function module(t,e,o){let n,l,i,u,a;o.link("react/jsx-runtime",{jsx(t){n=t}},0),o.link("@rocket.chat/fuselage",{Box(t){l=t}},1),o.link("react-i18next",{useTranslation(t){i=t}},2),o.link("./layout/RoomLayout",{default(t){u=t}},3),o.link("../../components/NotFoundState",{default(t){a=t}},4),o.exportDefault(()=>{let{t}=i();return n(u,{body:n(l,{display:"flex",justifyContent:"center",height:"full",children:n(a,{title:t("Room_not_found"),subtitle:t("Room_not_exist_or_not_permission")})})})})}
+

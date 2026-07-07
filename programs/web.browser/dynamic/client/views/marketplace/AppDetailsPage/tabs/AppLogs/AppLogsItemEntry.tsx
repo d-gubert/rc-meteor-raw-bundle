@@ -1,0 +1,2 @@
+function module(e,l,i){let t,n,o,d;i.link("react/jsx-runtime",{jsx(e){t=e}},0),i.link("@rocket.chat/fuselage",{Box(e){n=e}},1),i.link("dompurify",{default(e){o=e}},2),i.link("../../../../../hooks/useHighlightedCode",{useHighlightedCode(e){d=e}},3),i.exportDefault(({fullLog:e})=>t(n,{color:"default",children:t(n,{withRichContent:!0,width:"full",children:t("pre",{children:t("code",{dangerouslySetInnerHTML:{__html:o.sanitize(d("json",JSON.stringify(e,null,2)))}})})})}))}
+

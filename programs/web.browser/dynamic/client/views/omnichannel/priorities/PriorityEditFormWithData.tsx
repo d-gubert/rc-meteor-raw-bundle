@@ -1,0 +1,2 @@
+function module(e,t,n){let o,i,l,r,a,u;n.link("react/jsx-runtime",{jsx(e){o=e}},0),n.link("@rocket.chat/fuselage",{Callout(e){i=e}},1),n.link("react-i18next",{useTranslation(e){l=e}},2),n.link("./PriorityEditForm",{default(e){r=e}},3),n.link("../../../components/Skeleton",{FormSkeleton(e){a=e}},4),n.link("../directory/hooks/usePriorityInfo",{usePriorityInfo(e){u=e}},5),n.exportDefault(function({priorityId:e,...t}){let{t:n}=l(),{data:k,isLoading:c,isError:s}=u(e);return c?o(a,{}):s||!k?o(i,{m:16,type:"danger",children:n("Not_Available")}):o(r,{...t,data:k})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let a,s,i,o,r;n.export({useUpdateIntegration:()=>u},!0),n.link("@rocket.chat/ui-contexts",{useEndpoint(e){a=e},useRouter(e){s=e},useToastMessageDispatch(e){i=e}},0),n.link("@tanstack/react-query",{useMutation(e){o=e}},1),n.link("react-i18next",{useTranslation(e){r=e}},2);let u=e=>{let{t}=r(),n=s(),u=a("PUT","/v1/integrations.update"),c=i();return o({mutationFn:u,onSuccess:()=>{c({type:"success",message:t("Integration_updated")}),n.navigate(`/admin/integrations/${e}`)},onError:e=>{c({type:"error",message:e})}})}}
+

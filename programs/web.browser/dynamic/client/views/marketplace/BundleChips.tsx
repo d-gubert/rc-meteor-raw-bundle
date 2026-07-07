@@ -1,0 +1,2 @@
+function module(e,t,i){let n,r,a,l;i.link("react/jsx-runtime",{jsx(e){n=e},Fragment(e){r=e}},0),i.link("@rocket.chat/fuselage",{Tag(e){a=e}},1),i.link("react-i18next",{useTranslation(e){l=e}},2),i.exportDefault(({bundledIn:e})=>{let{t}=l();return n(r,{children:e.map(({bundleId:e,bundleName:i})=>{let r="Enterprise"===i?"Premium":i;return n(a,{variant:"featured",title:t("this_app_is_included_with_subscription",{bundleName:r}),children:r},e)})})})}
+

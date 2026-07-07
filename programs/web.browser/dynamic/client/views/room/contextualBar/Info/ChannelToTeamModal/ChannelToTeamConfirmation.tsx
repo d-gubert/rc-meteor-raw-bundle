@@ -1,0 +1,2 @@
+function module(n,e,i){let t,o,r,a;i.link("react/jsx-runtime",{jsx(n){t=n}},0),i.link("@rocket.chat/fuselage",{Box(n){o=n}},1),i.link("@rocket.chat/ui-client",{GenericModal(n){r=n}},2),i.link("react-i18next",{useTranslation(n){a=n}},3),i.exportDefault(({onCancel:n,onConfirm:e})=>{let{t:i}=a();return t(r,{variant:"warning",icon:"warning",title:i("Confirmation"),confirmText:i("Yes"),onClose:n,onCancel:n,onConfirm:e,children:t(o,{children:i("Teams_move_channel_to_team_confirm_description")})})})}
+

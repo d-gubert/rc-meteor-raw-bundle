@@ -1,0 +1,2 @@
+function module(e,s,a){let t,l,p;a.export({warnEnableDisableApp:()=>i},!0),a.link("./appErroredStatuses",{appErroredStatuses(e){t=e}},0),a.link("../../../../app/utils/lib/i18n",{t(e){l=e}},1),a.link("../../../lib/toast",{dispatchToastMessage(e){p=e}},2);let i=(e,s,a)=>{t.includes(s)?p({type:"error",message:(l(`App_status_${s}`),e)}):"enable"===a?p({type:"success",message:`${e} enabled`}):p({type:"success",message:`${e} disabled`})}}
+

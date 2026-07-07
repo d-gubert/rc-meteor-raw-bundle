@@ -1,0 +1,2 @@
+function module(e,t,n){let i,r,a;n.export({normalizeMessagePreview:()=>o},!0),n.link("@rocket.chat/string-helpers",{escapeHTML(e){i=e}},0),n.link("emojione",{default(e){r=e}},1),n.link("../../../../app/markdown/lib/markdown",{filterMarkdown(e){a=e}},2);let o=(e,t)=>{if(e.msg)return i(a(r.shortnameToUnicode(e.msg)));if(e.attachments){let n=e.attachments.find(e=>e.title||e.description);return n?.description?i(n.description):n?.title?i(n.title):t("Sent_an_attachment")}}}
+

@@ -1,0 +1,2 @@
+function module(o,t,e){let i,n,r;e.export({usePushNotificationsRoomAction:()=>s},!0),e.link("react",{lazy(o){i=o},useMemo(o){n=o}},0),e.link("../../views/room/contexts/RoomContext",{useRoomSubscription(o){r=o}},1);let c=i(()=>e.dynamicImport("../../views/room/contextualBar/NotificationPreferences")),s=()=>{let o=!!r();return n(()=>{if(o)return{id:"push-notifications",groups:["channel","group","direct","direct_multiple","team"],title:"Notifications_Preferences",icon:"bell",tabComponent:c,order:11,type:"customization"}},[o])}}
+

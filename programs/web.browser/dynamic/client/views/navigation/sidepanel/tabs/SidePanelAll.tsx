@@ -1,0 +1,2 @@
+function module(e,l,n){let t,a,i,o,r,s;n.link("react/jsx-runtime",{jsx(e){t=e}},0),n.link("react-i18next",{useTranslation(e){a=e}},1),n.link("../../contexts/RoomsNavigationContext",{sidePanelFiltersConfig(e){i=e},useSidePanelRoomsListTab(e){o=e},useUnreadOnlyToggle(e){r=e}},2),n.link("../SidePanel",{default(e){s=e}},3),n.exportDefault(()=>{let{t:e}=a(),l=o("all"),[n,u]=r();return t(s,{title:e(i.all.title),currentTab:"all",unreadOnly:n,toggleUnreadOnly:u,rooms:l})})}
+

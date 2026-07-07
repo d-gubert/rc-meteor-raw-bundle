@@ -1,0 +1,2 @@
+function module(e,t,a){let n,l,i,r;a.link("react/jsx-runtime",{jsx(e){n=e}},0),a.link("@rocket.chat/fuselage",{Badge(e){l=e},Skeleton(e){i=e}},1),a.link("../hooks/useAppRequestStats",{useAppRequestStats(e){r=e}},2),a.exportDefault(()=>{let e=r();return e.isPending?"idle"!==e.fetchStatus?n(i,{variant:"circle",height:"x16",width:"x16"}):null:e.isError||!e.data.totalUnseen?null:n(l,{variant:"primary",children:e.data.totalUnseen})})}
+

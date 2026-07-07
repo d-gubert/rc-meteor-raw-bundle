@@ -1,0 +1,2 @@
+function module(e,t,a){let r,o,c,n,u;a.link("react/jsx-runtime",{jsx(e){r=e}},0),a.link("@rocket.chat/fuselage",{NavBarItem(e){o=e}},1),a.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){c=e}},2),a.link("@rocket.chat/ui-contexts",{useRouter(e){n=e},useCurrentRoutePath(e){u=e}},3),a.exportDefault(e=>{let t=n(),a=c(()=>{t.navigate("/directory")}),i=u(),l=i?.includes("/directory");return r(o,{...e,icon:"notebook-hashtag",onClick:a,"aria-current":l?"page":void 0,pressed:l})})}
+

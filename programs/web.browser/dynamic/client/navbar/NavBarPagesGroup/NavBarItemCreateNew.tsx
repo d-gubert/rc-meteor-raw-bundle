@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,r,u,a;n.link("react/jsx-runtime",{jsx(e){i=e}},0),n.link("@rocket.chat/fuselage",{SidebarV2Action(e){l=e}},1),n.link("@rocket.chat/ui-client",{GenericMenu(e){r=e}},2),n.link("react-i18next",{useTranslation(e){u=e}},3),n.link("./hooks/useCreateNewMenu",{useCreateNewMenu(e){a=e}},4),n.exportDefault(e=>{let{t}=u(),n=a();return i(r,{icon:"plus",sections:n,title:t("Create_new"),is:l,...e})})}
+

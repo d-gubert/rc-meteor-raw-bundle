@@ -1,0 +1,2 @@
+function module(e,t,o){let a,i;o.export({useNewMessageNotification:()=>u},!0),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},0),o.link("@rocket.chat/ui-contexts",{useCustomSound(e){i=e}},1);let u=()=>{let{notificationSounds:e}=i();return a(t=>{if(t&&"none"!==t.audioNotificationValue){if(t?.audioNotificationValue)return e.playNewMessageCustom(t.audioNotificationValue);e.playNewMessage()}})}}
+

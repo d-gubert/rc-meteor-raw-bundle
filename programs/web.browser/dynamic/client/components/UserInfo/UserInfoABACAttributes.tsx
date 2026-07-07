@@ -1,0 +1,2 @@
+function module(e,l,n){let i,t,r,a;n.link("react/jsx-runtime",{jsx(e){i=e}},0),n.link("@rocket.chat/fuselage",{Box(e){t=e},Margins(e){r=e}},1),n.link("./UserInfoABACAttribute",{default(e){a=e}},2),n.exportDefault(({abacAttributes:e})=>i(t,{m:"neg-x2",children:i(t,{flexWrap:"wrap",display:"flex",flexShrink:0,mb:8,children:e.map((e,l)=>e.values.map(n=>i(r,{inline:2,blockEnd:4,children:i(a,{attribute:n})},`${e.key}-${n}-${l}`)))})}))}
+

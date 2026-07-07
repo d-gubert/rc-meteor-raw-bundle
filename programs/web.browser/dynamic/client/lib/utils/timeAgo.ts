@@ -1,0 +1,2 @@
+function module(e,t,r){let a,o,i,m,l;r.export({timeAgo:()=>n},!0),r.link("../../../app/utils/client",{getUserPreference(e){a=e}},0),r.link("../../../app/utils/lib/i18n",{t(e){o=e}},1),r.link("../settings",{settings(e){i=e}},2),r.link("../user",{getUserId(e){m=e}},3),r.link("./dateFormat",{formatTimeAgo(e){l=e}},4);let s=["h:mm A","H:mm"],n=e=>{let t=a(m(),"clockMode",!1),r=i.peek("Message_TimeFormat"),n=("number"==typeof t?s[t-1]:void 0)||r;return l(e,{yesterdayLabel:o("yesterday"),sameDayFormat:n,lastWeekFormat:"dddd",otherFormat:"MMM d",otherYearFormat:"MMM d yyyy"})}}
+

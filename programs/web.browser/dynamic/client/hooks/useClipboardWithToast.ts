@@ -1,0 +1,2 @@
+function module(e,s,t){let o,a,c,n;function r(e){let{t:s}=n(),t=c();return o(e,{onCopySuccess:a(()=>t({type:"success",message:s("Copied")})),onCopyError:a(e=>t({type:"error",message:e}))})}t.export({default:()=>r}),t.link("@rocket.chat/fuselage-hooks",{useClipboard(e){o=e},useStableCallback(e){a=e}},0),t.link("@rocket.chat/ui-contexts",{useToastMessageDispatch(e){c=e}},1),t.link("react-i18next",{useTranslation(e){n=e}},2)}
+

@@ -1,0 +1,2 @@
+function module(t,i,e){e.export({fileUploadMediaWhiteList:()=>n,fileUploadIsValidContentTypeFromSettings:()=>u},!0);let n=function(t){if(t&&"*"!==t)return t.split(",").map(t=>t.trim())},l=function(t){if(t)return t.split(",").map(t=>t.trim())},r=function(t,i){return!!t&&!!i&&(!!i.includes(t)||!!i.filter(t=>t.indexOf("/*")>0).includes(t.replace(/(\/.*)$/,"/*")))},u=function(t,i,e){let u=l(e),f=n(i);return!(u&&t&&r(t,u))&&(f?r(t,f):!f)}}
+

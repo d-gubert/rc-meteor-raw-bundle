@@ -1,0 +1,2 @@
+function module(e,l,i){let a,s,t,n,o;i.link("react/jsx-runtime",{jsx(e){a=e}},0),i.link("./MessageComposerGenericFile",{default(e){s=e}},1),i.link("./MessageComposerImageFile",{default(e){t=e}},2),i.link("../../../../lib/constants",{MAX_FILE_SIZE_PREVIEW(e){n=e}},3),i.link("../../../../lib/utils/isPreviewableImage",{isPreviewableImage(e){o=e}},4),i.exportDefault(e=>o(e.upload.file.type)&&!(e.upload.file.size>n)?a(t,{...e}):a(s,{...e}))}
+

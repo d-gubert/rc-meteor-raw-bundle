@@ -1,0 +1,2 @@
+function module(e,t,r){let u,n,o;r.export({useMessageBoxAutoFocus:()=>c},!0),r.link("react",{useCallback(e){u=e},useEffect(e){n=e},useRef(e){o=e}},0);let c=e=>{let t=o(void 0);return n(()=>{let e=e=>{let{current:r}=t,{target:u}=e;!u||u===r||!(e.keyCode>45&&e.keyCode<91||8===e.keyCode)||/input|textarea|select/i.test(u.tagName)||!0!==e.ctrlKey&&!0!==e.metaKey&&r?.focus()};return document.addEventListener("keydown",e),()=>{document.removeEventListener("keydown",e)}},[]),u(r=>{!r||(t.current=r,e&&t.current&&t.current.focus())},[e,t])}}
+

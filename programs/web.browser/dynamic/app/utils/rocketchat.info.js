@@ -1,0 +1,2 @@
+function module(e,o){o.Info={version:"8.7.0-develop",build:{date:"2026-07-07T15:03:16.084Z",nodeVersion:"v22.22.1",arch:"x64",platform:"linux",osRelease:"6.11.0-26-generic",totalMemory:0x5cff53000,freeMemory:208512e5,cpus:16},marketplaceApiVersion:"1.64.0",commit:{hash:"31249c3bdb6a6a60c46eccdda80827af88bf055c",date:"Tue Jul 7 11:11:05 2026 -0300",author:"Tasso Evangelista",subject:"refactor: Explicit component props (4/23) (#41178)",tag:"8.6.0",branch:"develop"}},o.minimumClientVersions={desktop:"3.9.6",mobile:"4.39.0"}}
+

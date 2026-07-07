@@ -1,0 +1,2 @@
+function module(r,i,e){let a,l;e.export({formatPricingPlan:()=>t},!0),e.link("./formatPrice",{formatPrice(r){a=r}},0),e.link("../../../../app/utils/lib/i18n",{t(r){l=r}},1);let t=({strategy:r,price:i,tiers:e=[],trialDays:t})=>{let{perUnit:n=!1}=Array.isArray(e)&&e.find(r=>r.price===i)||{},p=["Apps_Marketplace_pricingPlan",Array.isArray(e)&&e.length>0&&"+*",r,t&&"trialDays",n&&"perUser"].filter(Boolean).join("_");return l(p,{price:a(i),trialDays:t})}}
+

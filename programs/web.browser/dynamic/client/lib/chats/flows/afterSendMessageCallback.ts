@@ -1,0 +1,2 @@
+function module(e,t,a){let n,l,s;a.export({afterSendMessageCallback:()=>r},!0),a.link("@rocket.chat/ui-client",{clientCallbacks(e){n=e}},0),a.link("../../../stores",{Rooms(e){l=e}},1),a.link("../../user",{getUser(e){s=e}},2);let r=async(e,t)=>{let a=s(),r=l.state.get(t);if(!r||!a)return;let i={...e,u:{_id:a?._id,username:a?.username,name:a?.name||""}};await n.run("afterSaveMessage",i,{room:r,user:a})}}
+

@@ -1,0 +1,2 @@
+function module(e,t,i){let l,n,o,s,a,u,k;i.link("react/jsx-runtime",{jsx(e){l=e}},0),i.link("@rocket.chat/fuselage",{MessageBlock(e){n=e}},1),i.link("@rocket.chat/fuselage-ui-kit",{UiKitComponent(e){o=e},UiKitMessage(e){s=e},UiKitContext(e){a=e}},2),i.link("../../../uikit/hooks/useMessageBlockContextValue",{useMessageBlockContextValue(e){u=e}},3),i.link("../../GazzodownText",{default(e){k=e}},4),i.exportDefault(({rid:e,mid:t,blocks:i})=>{let r=u(e,t);return l(n,{fixedWidth:!0,children:l(a.Provider,{value:r,children:l(k,{children:l(o,{render:s,blocks:i})})})})})}
+

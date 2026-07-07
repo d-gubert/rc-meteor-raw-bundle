@@ -1,0 +1,2 @@
+function module(e,t,o){let a,r,s;o.export({useQuoteMessageByUrl:()=>c},!0),o.link("@rocket.chat/ui-contexts",{useSearchParameter(e){a=e}},0),o.link("react",{useEffect(e){r=e}},1),o.link("../../contexts/ChatContext",{useChat(e){s=e}},2);let c=()=>{let e=a("reply"),t=s();if(!t)throw Error("No ChatContext provided");r(()=>{e&&t.data.getMessageByID(e).then(e=>{e&&t.composer?.quoteMessage(e)})},[t.data,t.composer,e])}}
+

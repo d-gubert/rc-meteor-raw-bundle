@@ -1,0 +1,2 @@
+function module(e,t,n){let o;n.export({addAsToken:()=>l,isToken:()=>i,validateAllowedTokens:()=>s},!0),n.link("@rocket.chat/random",{Random(e){o=e}},0);let l=(e,t,n,l)=>{e.tokens||(e.tokens=[]);let i=`=!=${o.id()}=!=`;return e.tokens.push({token:i,type:n,text:t,...l&&{...l}}),i},i=e=>/=!=[.a-z0-9]{17}=!=/gim.test(e.trim()),s=(e,t,n)=>{let o=t.match(/=!=[.a-z0-9]{17}=!=/gim)||[],l=e.tokens?.filter(({token:e})=>o.includes(e))||[];return 0===l.length||l.every(e=>e.type&&n.includes(e.type))}}
+

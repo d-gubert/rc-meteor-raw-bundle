@@ -1,0 +1,2 @@
+function module(t,o,e){let i,a,l,r,c;e.link("react/jsx-runtime",{jsx(t){i=t}},0),e.link("@rocket.chat/fuselage",{Box(t){a=t}},1),e.link("@rocket.chat/layout",{VerticalWizardLayout(t){l=t}},2),e.link("@rocket.chat/ui-contexts",{useAssetWithDarkModePath(t){r=t},useSetting(t){c=t}},3),e.exportDefault(({children:t})=>{let o=c("Layout_Login_Hide_Logo",!1),e=r("logo"),n=r("background");return i(l,{background:n,logo:!o&&e?i(a,{is:"img",maxHeight:40,mi:-8,src:e,alt:"Logo"}):void 0,children:t})})}
+

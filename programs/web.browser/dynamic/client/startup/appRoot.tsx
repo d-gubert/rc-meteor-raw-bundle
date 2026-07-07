@@ -1,0 +1,2 @@
+function module(e,t,o){let r,n,d,i;o.link("react/jsx-runtime",{jsx(e){r=e}},0),o.link("react",{StrictMode(e){n=e}},1),o.link("react-dom/client",{createRoot(e){d=e}},2),o.link("../views/root/AppRoot",{default(e){i=e}},3);let l=(()=>{let e=document.getElementById("react-root");if(!e)throw Error("could not find the element #react-root on DOM tree");return document.body.insertBefore(e,document.body.firstChild),e})();d(l).render(r(n,{children:r(i,{})}))}
+

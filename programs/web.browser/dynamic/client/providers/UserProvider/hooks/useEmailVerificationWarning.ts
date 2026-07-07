@@ -1,0 +1,2 @@
+function module(e,i,t){let n,a,r,c,s;function o(e){let i=n("Accounts_EmailVerification",!1),t=a(),{t:o}=s(),u=e?.emails?.[0],l=r(!1);c(()=>{let{current:e}=l;u&&!0!==u.verified&&i&&!e&&(t({type:"warning",message:o("core.You_have_not_verified_your_email")}),l.current=!0)},[u,i,t,o])}t.export({useEmailVerificationWarning:()=>o}),t.link("@rocket.chat/ui-contexts",{useSetting(e){n=e},useToastMessageDispatch(e){a=e}},0),t.link("react",{useRef(e){r=e},useEffect(e){c=e}},1),t.link("react-i18next",{useTranslation(e){s=e}},2)}
+

@@ -1,0 +1,2 @@
+function module(e,o,t){let n,i,l;t.link("@rocket.chat/random",{Random(e){n=e}},0),t.link("meteor/meteor",{Meteor(e){i=e}},1),t.link("../../lib/2fa/overrideLoginMethod",{callLoginMethod(e){l=e}},2),i.loginWithCas=(e,o)=>{let i=n.id();t.dynamicImport("../../lib/openCASLoginPopup").then(({openCASLoginPopup:e})=>e(i)).then(()=>l({methodArguments:[{cas:{credentialToken:i}}]})).then(()=>o?.()).catch(o)}}
+

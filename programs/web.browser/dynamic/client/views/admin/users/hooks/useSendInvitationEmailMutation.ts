@@ -1,0 +1,2 @@
+function module(t,e,n){let s,a,i,o;n.export({useSendInvitationEmailMutation:()=>u},!0),n.link("@rocket.chat/ui-contexts",{useEndpoint(t){s=t},useToastMessageDispatch(t){a=t}},0),n.link("@tanstack/react-query",{useMutation(t){i=t}},1),n.link("react-i18next",{useTranslation(t){o=t}},2);let u=()=>{let{t}=o(),e=a(),n=s("POST","/v1/sendInvitationEmail");return i({mutationFn:async({emails:t})=>await n({emails:t}),onSuccess:()=>e({type:"success",message:t("Sending_Invitations")}),onError:t=>e({type:"error",message:t})})}}
+

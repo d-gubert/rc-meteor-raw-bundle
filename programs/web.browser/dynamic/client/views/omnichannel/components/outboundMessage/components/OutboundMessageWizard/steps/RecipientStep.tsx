@@ -1,0 +1,2 @@
+function module(t,e,i){let n,l,a,o,r,u;i.link("react/jsx-runtime",{jsx(t){n=t}},0),i.link("@rocket.chat/fuselage-hooks",{useStableCallback(t){l=t}},1),i.link("@rocket.chat/ui-client",{useWizardContext(t){a=t},WizardActions(t){o=t},WizardNextButton(t){r=t}},2),i.link("../forms/RecipientForm",{default(t){u=t}},3),i.exportDefault(({defaultValues:t,onDirty:e,onSubmit:i})=>{let{next:c}=a(),s=l(t=>{i(t),c()});return n(u,{defaultValues:t,onDirty:e,onSubmit:s,renderActions:({isSubmitting:t})=>n(o,{children:n(r,{manual:!0,type:"submit",loading:t})})})})}
+

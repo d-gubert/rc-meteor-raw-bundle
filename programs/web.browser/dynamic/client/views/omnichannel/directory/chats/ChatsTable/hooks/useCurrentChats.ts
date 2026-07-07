@@ -1,0 +1,2 @@
+function module(e,t,u){let n,r,c;u.export({useCurrentChats:()=>o},!0),u.link("@rocket.chat/fuselage-hooks",{useDebouncedValue(e){n=e}},0),u.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e}},1),u.link("@tanstack/react-query",{useQuery(e){c=e}},2);let o=e=>{let t=r("GET","/v1/livechat/rooms"),u=n(e,500);return c({queryKey:["current-chats",u],queryFn:()=>t(u),refetchOnWindowFocus:!1,gcTime:0})}}
+

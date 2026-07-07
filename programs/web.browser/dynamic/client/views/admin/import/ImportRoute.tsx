@@ -1,0 +1,2 @@
+function module(e,t,r){let o,n,i,l,u,a,s;r.link("react/jsx-runtime",{jsx(e){o=e}},0),r.link("@rocket.chat/ui-contexts",{usePermission(e){n=e}},1),r.link("./ImportHistoryPage",{default(e){i=e}},2),r.link("./ImportProgressPage",{default(e){l=e}},3),r.link("./NewImportPage",{default(e){u=e}},4),r.link("./PrepareImportPage",{default(e){a=e}},5),r.link("../../notAuthorized/NotAuthorizedPage",{default(e){s=e}},6),r.exportDefault(function({page:e}){return n("run-import")?"history"===e?o(i,{}):"new"===e?o(u,{}):"prepare"===e?o(a,{}):"progress"===e?o(l,{}):null:o(s,{})})}
+

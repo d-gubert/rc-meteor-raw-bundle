@@ -1,0 +1,2 @@
+function module(e,i,l){let t,n,r,a;l.link("react/jsx-runtime",{jsx(e){t=e}},0),l.link("@rocket.chat/fuselage",{Icon(e){n=e}},1),l.link("react-i18next",{useTranslation(e){r=e}},2),l.link("../hooks/useIsRoomOverMacLimit",{useIsRoomOverMacLimit(e){a=e}},3),l.exportDefault(({room:e})=>{let{t:i}=r();return a(e)?t(n,{name:"warning",verticalAlign:"middle",size:"x20",color:"danger",title:i("Workspace_exceeded_MAC_limit_disclaimer")}):null})}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let i,l,r,o;t.link("react/jsx-runtime",{jsx(e){i=e}},0),t.link("@rocket.chat/ui-client",{GenericModal(e){l=e}},1),t.link("react-i18next",{useTranslation(e){r=e}},2),t.link("./Reactions",{default(e){o=e}},3),t.exportDefault(({reactions:e,onClose:n})=>{let{t}=r();return i(l,{variant:"info",title:t("Users_reacted"),onClose:n,onConfirm:n,confirmText:t("Close"),children:i(o,{reactions:e})})})}
+

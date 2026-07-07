@@ -1,0 +1,2 @@
+function module(e,t,r){let l,u,n,a;r.export({useDraft:()=>c},!0),r.link("@rocket.chat/fuselage-hooks",{useLocalStorage(e){l=e}},0),r.link("@rocket.chat/ui-contexts",{useEndpoint(e){u=e}},1),r.link("react",{useCallback(e){n=e},useRef(e){a=e}},2);let c=(e,t,r)=>{let c=`messagebox_${e}${r?`-${r}`:""}`,[o,s]=l(c,""),i=u("POST","/v1/rooms.saveDraft"),k=a(t||o),f=a(null),d=n(e=>{f.current=e,s(e)},[s]),g=n(()=>{null===f.current||r||(i({rid:e,draft:f.current}),f.current=null)},[i,e,r]);return{initialValue:k.current,persistLocal:d,flushDraft:g}}}
+

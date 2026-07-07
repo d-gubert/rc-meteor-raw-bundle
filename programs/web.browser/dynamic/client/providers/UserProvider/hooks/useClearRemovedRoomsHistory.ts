@@ -1,0 +1,2 @@
+function module(e,t,i){let r,o,l;i.export({useClearRemovedRoomsHistory:()=>n},!0),i.link("@rocket.chat/ui-contexts",{useStream(e){r=e}},0),i.link("react",{useEffect(e){o=e}},1),i.link("../../../../app/ui-utils/client",{RoomHistoryManager(e){l=e}},2);let n=e=>{let t=r("notify-user");o(()=>{if(e)return t(`${e}/subscriptions-changed`,(e,t)=>{"l"!==t.t&&"removed"===e&&t.rid&&l.clear(t.rid)})},[e,t])}}
+

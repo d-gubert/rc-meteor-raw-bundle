@@ -1,0 +1,2 @@
+function module(e,t,n){let l,c,i;n.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){c=e}},0),n.link("@rocket.chat/fuselage",{Box(e){i=e}},1),n.exportDefault(({title:e="",count:t="-",...n})=>c(i,{display:"flex",flexDirection:"column",justifyContent:"space-between",alignItems:"center",flexGrow:1,...n,children:[l(i,{fontScale:"h4",textTransform:"uppercase",color:"hint",textAlign:"center",pi:8,children:e}),l(i,{fontScale:"h2",children:t})]}))}
+

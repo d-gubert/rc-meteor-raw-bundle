@@ -1,0 +1,2 @@
+function module(e,t,n){let o,i,r;n.export({useOmnichannelContactAction:()=>c},!0),n.link("@rocket.chat/ui-contexts",{useCurrentRoutePath(e){o=e},useRouter(e){i=e}},0),n.link("react-i18next",{useTranslation(e){r=e}},1);let c=()=>{let{t:e}=r(),t=i(),n=o();return{icon:"address-book",title:e("Contact_Center"),handleGoToContactCenter:()=>t.navigate("/omnichannel-directory"),isPressed:n?.includes("/omnichannel-directory")||!1}}}
+

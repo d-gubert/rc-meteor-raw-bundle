@@ -1,0 +1,2 @@
+function module(t,e,n){let a,c,i,l,m,u,o;n.link("react/jsx-runtime",{jsx(t){a=t}},0),n.link("@rocket.chat/core-typings",{isFileAttachment(t){c=t},isQuoteAttachment(t){i=t}},1),n.link("react",{memo(t){l=t}},2),n.link("./DefaultAttachment",{default(t){m=t}},3),n.link("./FileAttachment",{default(t){u=t}},4),n.link("./QuoteAttachment",{QuoteAttachment(t){o=t}},5),n.exportDefault(l(({attachment:t,id:e,source:n})=>c(t)?a(u,{id:e,source:n,...t}):i(t)?a(o,{attachment:t}):a(m,{...t})))}
+

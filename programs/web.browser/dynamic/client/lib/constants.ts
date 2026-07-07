@@ -1,0 +1,2 @@
+function module(_,E,T){T.export({USER_STATUS_TEXT_MAX_LENGTH:()=>I,BIO_TEXT_MAX_LENGTH:()=>A,VIDEOCONF_STACK_MAX_USERS:()=>S,NAVIGATION_REGION_ID:()=>N,MAX_FILE_SIZE_PREVIEW:()=>X},!0);let I=120,A=260,S=6,N="navigation-region",X=0xa00000}
+

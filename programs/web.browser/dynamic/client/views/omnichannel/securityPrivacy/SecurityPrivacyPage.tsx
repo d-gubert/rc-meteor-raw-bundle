@@ -1,0 +1,2 @@
+function module(t,e,i){let n,l,o,a,r;i.link("react/jsx-runtime",{jsx(t){n=t}},0),i.link("@rocket.chat/ui-contexts",{useIsPrivilegedSettingsContext(t){l=t}},1),i.link("../../admin/EditableSettingsContext",{useEditableSettingsGroupSections(t){o=t}},2),i.link("../../admin/settings/groups/GenericGroupPage",{default(t){a=t}},3),i.link("../../notAuthorized/NotAuthorizedPage",{default(t){r=t}},4);let u="Omnichannel";i.exportDefault(()=>{let t=l(),e=o(u).filter(t=>"Contact_identification"===t);return t?n(a,{i18nLabel:"Security_and_privacy",sections:e,_id:u}):n(r,{})})}
+

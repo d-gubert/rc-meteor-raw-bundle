@@ -1,0 +1,2 @@
+function module(e,o,t){let r,p;t.export({ComposerPopupContext:()=>s,createMessageBoxPopupConfig:()=>u,useComposerPopupOptions:()=>i},!0),t.link("react",{useContext(e){r=e},createContext(e){p=e}},0);let s=p(void 0),u=e=>({blurOnSelectItem:!0,closeOnEsc:!0,triggerAnywhere:!0,suffix:" ",prefix:e.prefix??e.trigger??" ",getValue:e=>e._id,...e}),i=()=>{let e=r(s);if(!e)throw Error("useComposerPopupOptions must be used within ComposerPopupContext");return e}}
+

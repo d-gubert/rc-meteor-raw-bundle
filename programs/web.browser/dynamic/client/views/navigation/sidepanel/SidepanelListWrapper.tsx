@@ -1,0 +1,2 @@
+function module(e,i,t){let a,n,l,r,s,o;t.link("react/jsx-runtime",{jsx(e){a=e}},0),t.link("@rocket.chat/fuselage",{SidepanelList(e){n=e}},1),t.link("@rocket.chat/fuselage-hooks",{useMergedRefs(e){l=e}},2),t.link("react",{forwardRef(e){r=e}},3),t.link("react-i18next",{useTranslation(e){s=e}},4),t.link("../sidebar/RoomList/useSidebarListNavigation",{useSidebarListNavigation(e){o=e}},5);let u=r(function(e,i){let{t}=s(),{sidebarListRef:r}=o(),u=l(i,r);return a(n,{"aria-label":t("Channels"),ref:u,...e})});t.exportDefault(u)}
+

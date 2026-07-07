@@ -1,0 +1,2 @@
+function module(e,t,i){let r,o,n,a,u;i.link("react/jsx-runtime",{jsx(e){r=e}},0),i.link("@rocket.chat/ui-contexts",{usePermission(e){o=e},useRouteParameter(e){n=e}},1),i.link("./PrioritiesPage",{PrioritiesPage(e){a=e}},2),i.link("../../notAuthorized/NotAuthorizedPage",{default(e){u=e}},3),i.exportDefault(()=>{let e=o("manage-livechat-priorities"),t=n("context"),i=n("id")||"";return e?r(a,{priorityId:i,context:t}):r(u,{})})}
+

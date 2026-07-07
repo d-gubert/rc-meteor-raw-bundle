@@ -1,0 +1,2 @@
+function module(e,i,n){let t,l,r,c,a,o;n.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){l=e}},0),n.link("@rocket.chat/ui-client",{GenericTableCell(e){r=e},GenericTableRow(e){c=e}},1),n.link("react-i18next",{useTranslation(e){a=e}},2),n.link("./PriorityIcon",{PriorityIcon(e){o=e}},3),n.exportDefault(({id:e,name:i,i18n:n,sortItem:u,dirty:d,onClick:x})=>{let{t:T}=a();return l(c,{tabIndex:0,onClick:x,action:!0,"qa-row-id":e,children:[t(r,{withTruncatedText:!0,children:t(o,{level:u})}),t(r,{withTruncatedText:!0,children:d?i:T(n)})]})})}
+

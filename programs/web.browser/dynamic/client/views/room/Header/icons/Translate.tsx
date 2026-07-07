@@ -1,0 +1,2 @@
+function module(t,e,n){let l,a,i,o,r;n.link("react/jsx-runtime",{jsx(t){l=t}},0),n.link("@rocket.chat/ui-client",{HeaderState(t){a=t}},1),n.link("@rocket.chat/ui-contexts",{useSetting(t){i=t}},2),n.link("react",{memo(t){o=t}},3),n.link("react-i18next",{useTranslation(t){r=t}},4),n.exportDefault(o(({room:{autoTranslateLanguage:t,autoTranslate:e}})=>{let{t:n}=r(),o=i("AutoTranslate_Enabled"),c=n("Translated");return o&&e&&t?l(a,{title:c,icon:"language",color:"info"}):null}))}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let o,r,i,s;n.link("react/jsx-runtime",{jsx(e){o=e}},0),n.link("@rocket.chat/fuselage",{Button(e){r=e}},1),n.link("@rocket.chat/ui-contexts",{useToastMessageDispatch(e){i=e}},2),n.link("./hooks/usePerformActionMutation",{usePerformActionMutation(e){s=e}},3),n.exportDefault(({children:e,processingType:t,msg:n,mid:a})=>{let l=i(),u=s({onError:e=>{l({type:"error",message:e})}});return o(r,{small:!0,value:n,id:a,disabled:u.isPending,onClick:e=>{e.preventDefault(),u.mutate({processingType:t,msg:n,mid:a})},children:e})})}
+

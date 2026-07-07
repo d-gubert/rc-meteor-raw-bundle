@@ -1,0 +1,2 @@
+function module(t,e,u){let a,r;u.export({useOAuthAppQuery:()=>n},!0),u.link("@rocket.chat/ui-contexts",{useEndpoint(t){a=t}},0),u.link("@tanstack/react-query",{useQuery(t){r=t}},1);let n=(t,e)=>{let u=a("GET","/v1/oauth-apps.get");return r({queryKey:["oauth-app",{clientId:t}],queryFn:async()=>{if(!t)throw Error("Invalid OAuth client");let{oauthApp:e}=await u({clientId:t});return{...e,_createdAt:new Date(e._createdAt),_updatedAt:new Date(e._updatedAt)}},...e})}}
+

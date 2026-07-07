@@ -1,0 +1,2 @@
+function module(e,s,u){let t,i,r,n;u.export({useDeleteUser:()=>a},!0),u.link("@rocket.chat/ui-contexts",{useStream(e){t=e},useUserId(e){i=e}},0),u.link("react",{useEffect(e){r=e}},1),u.link("../../../stores",{Messages(e){n=e}},2);let a=()=>{let e=t("notify-logged"),s=i(),u=n.use(e=>e.update),a=n.use(e=>e.remove);r(()=>{if(s)return e("Users:Deleted",({userId:e,messageErasureType:s,replaceByUser:t})=>{if("Unlink"===s&&t)return u(s=>s.u._id===e,e=>({...e,alias:t.alias,u:{...e.u,_id:t._id,username:t.username??e.u.username,name:void 0}}));a(s=>s.u._id===e)})},[e,a,s,u])}}
+

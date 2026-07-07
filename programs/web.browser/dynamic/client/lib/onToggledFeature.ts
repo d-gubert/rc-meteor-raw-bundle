@@ -1,0 +1,2 @@
+function module(e,t,r){let u,n,l;r.export({onToggledFeature:()=>s},!0),r.link("@tanstack/react-query",{QueryObserver(e){u=e}},0),r.link("./fetchFeatures",{fetchFeatures(e){n=e}},1),r.link("./queryClient",{queryClient(e){l=e}},2);let s=(e,{up:t,down:r})=>{let s=new u(l,{queryKey:["licenses"],queryFn:n,staleTime:1/0}),i=!1;return s.subscribe(u=>{if(!u.isSuccess)return;let n=u.data.includes(e);!i&&n&&(t?.(),i=!0),i&&!n&&(r?.(),i=!1)})}}
+

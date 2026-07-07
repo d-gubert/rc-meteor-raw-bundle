@@ -1,0 +1,2 @@
+function module(e,i,t){let r;t.export({isSidebarItem:()=>d,isGoRocketChatLink:()=>s,createSidebarItems:()=>n},!0),t.link("./links",{GO_ROCKET_CHAT_PREFIX(e){r=e}},0);let d=e=>!("divider"in e),s=e=>e.startsWith(r),n=(e=[])=>{let i=()=>void 0;return{registerSidebarItem:t=>{e.push(t),i()},unregisterSidebarItem:t=>{let r=e.findIndex(e=>e.i18nLabel===t);delete e[r],i()},getSidebarItems:()=>e,subscribeToSidebarItems:e=>(i=e,()=>{i=()=>void 0})}}}
+

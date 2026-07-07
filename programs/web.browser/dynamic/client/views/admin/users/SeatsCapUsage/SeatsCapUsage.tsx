@@ -1,0 +1,2 @@
+function module(e,t,a){let s,n,r;a.link("react/jsx-runtime",{jsx(e){s=e}},0),a.link("react-i18next",{useTranslation(e){n=e}},1),a.link("../../../../components/GenericResourceUsage",{GenericResourceUsage(e){r=e}},2),a.exportDefault(({limit:e,members:t})=>{let{t:a}=n(),i=Math.max(0,Math.min(100/e*t,100));return s(r,{title:a("Seats_Available",{seatsLeft:Math.max(0,e-t)}),value:t,max:e,percentage:i,"data-testid":"seats-cap-progress-bar"})})}
+

@@ -1,0 +1,2 @@
+function module(t,e,n){let o,u,c,l;n.link("react/jsx-runtime",{jsx(t){o=t}},0),n.link("@rocket.chat/ui-contexts",{useSetting(t){u=t}},1),n.link("./AccountSecurityPage",{default(t){c=t}},2),n.link("../../notAuthorized/NotAuthorizedPage",{default(t){l=t}},3),n.exportDefault(()=>{let t=u("Accounts_TwoFactorAuthentication_Enabled"),e=u("E2E_Enable"),n=u("Accounts_AllowPasswordChange");return t||e||n?o(c,{}):o(l,{})})}
+

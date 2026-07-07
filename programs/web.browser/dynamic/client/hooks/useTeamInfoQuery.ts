@@ -1,0 +1,2 @@
+function module(e,t,a){let n,u,r,o;a.export({useTeamInfoQuery:()=>l},!0),a.link("@rocket.chat/ui-contexts",{useEndpoint(e){n=e}},0),a.link("@tanstack/react-query",{keepPreviousData(e){u=e},useQuery(e){r=e}},1),a.link("../lib/queryKeys",{teamsQueryKeys(e){o=e}},2);let l=(e,t={})=>{let a=n("GET","/v1/teams.info");return r({queryKey:o.teamInfo(e),queryFn:async()=>(await a({teamId:e})).teamInfo,placeholderData:u,enabled:""!==e,...t})}}
+

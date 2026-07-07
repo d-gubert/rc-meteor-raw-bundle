@@ -1,0 +1,2 @@
+function module(e,t,o){let a,r,n;o.export({useGoToThreadList:()=>s},!0),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},0),o.link("@rocket.chat/ui-contexts",{useRouter(e){r=e}},1),o.link("../contexts/RoomContext",{useRoom(e){n=e}},2);let s=({replace:e=!1}={})=>{let t=r(),o=n();return a(()=>{let a=t.getRouteName();if(!a)throw Error("Route name is not defined");let{context:r,...n}=t.getRouteParameters();t.navigate({name:a,params:{rid:o._id,...n,tab:"thread"},search:t.getSearchParameters()},{replace:e})})}}
+

@@ -1,0 +1,2 @@
+function module(e,t,i){let r,h,n,a;i.link("react/jsx-runtime",{jsx(e){r=e},jsxs(e){h=e}},0),i.link("@rocket.chat/fuselage",{Skeleton(e){n=e},Box(e){a=e}},1),i.exportDefault(()=>{let e=Array.from({length:3},(e,t)=>r(n,{height:"x56",mbe:8,width:"100%",variant:"rect"},t));return h(a,{pi:24,children:[h(a,{mbe:36,children:[r(n,{height:"x28",width:"x150",mbe:20,variant:"rect"}),e]}),h(a,{mbe:36,children:[r(n,{height:"x28",width:"x150",mbe:20,variant:"rect"}),e]}),r(n,{height:"x28",width:"x150",mbe:20,variant:"rect"}),e]})})}
+

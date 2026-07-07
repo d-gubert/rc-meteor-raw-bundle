@@ -1,0 +1,2 @@
+function module(e,t,r){let n,i,o,l;r.export({createRouteGroup:()=>u},!0),r.link("react/jsx-runtime",{jsx(e){n=e}},0),r.link("./appLayout",{appLayout(e){i=e}},1),r.link("../providers/RouterProvider",{router(e){o=e}},2),r.link("../views/root/MainLayout",{default(e){l=e}},3);let u=(e,t,r)=>(o.defineRoutes([{path:t,id:`${e}-index`,element:i.wrap(n(l,{children:n(r,{})}))}]),(e,{name:u,component:a,props:d,ready:p=!0})=>{let c,s=()=>{c=o.defineRoutes([{path:`${t}${e}`,id:u,element:i.wrap(n(l,{children:n(r,{children:n(a,{...d})})}))}])};return p&&s(),[s,()=>c?.()]})}
+

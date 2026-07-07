@@ -1,0 +1,2 @@
+function module(i,n,e){let o,r,t,l,c,s,u;e.link("react/jsx-runtime",{jsx(i){o=i},jsxs(i){r=i},Fragment(i){t=i}},0),e.link("@rocket.chat/core-typings",{isOmnichannelRoom(i){l=i}},1),e.link("../../hooks/useOmnichannelPriorities",{useOmnichannelPriorities(i){c=i}},2),e.link("../../priorities/PriorityIcon",{PriorityIcon(i){s=i}},3),e.link("../RoomActivityIcon",{default(i){u=i}},4),e.exportDefault(({room:i})=>{let{enabled:n}=c();return l(i)?r(t,{children:[n?o(s,{level:i.priorityWeight}):null,o(u,{room:i})]}):null})}
+

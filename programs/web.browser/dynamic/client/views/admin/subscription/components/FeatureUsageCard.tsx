@@ -1,0 +1,2 @@
+function module(e,l,t){let n,r,i,o,a,c,d;t.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){r=e}},0),t.link("@rocket.chat/fuselage",{Card(e){i=e},CardControls(e){o=e},CardTitle(e){a=e}},1),t.link("react",{memo(e){c=e}},2),t.link("./InfoTextIconModal",{default(e){d=e}},3),t.exportDefault(c(({children:e,card:l})=>{let{title:t,infoText:c,upgradeButton:u}=l;return r(i,{height:"full",children:[r(a,{children:[t," ",c&&n(d,{title:t,infoText:c})]}),e,u&&n(o,{children:u})]})}))}
+

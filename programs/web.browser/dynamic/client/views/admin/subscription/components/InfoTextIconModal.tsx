@@ -1,0 +1,2 @@
+function module(e,n,i){let l,t,o,c,r,a;i.link("react/jsx-runtime",{jsx(e){l=e}},0),i.link("@rocket.chat/fuselage",{IconButton(e){t=e}},1),i.link("@rocket.chat/ui-client",{GenericModal(e){o=e}},2),i.link("@rocket.chat/ui-contexts",{useSetModal(e){c=e}},3),i.link("react",{memo(e){r=e}},4),i.link("react-i18next",{useTranslation(e){a=e}},5),i.exportDefault(r(({title:e,infoText:n})=>{let i=c(),{t:r}=a();return l(t,{icon:"info","aria-label":r("Click_here_for_more_info"),mini:!0,onClick:()=>void(!n?i(null):i(l(o,{icon:"info",title:e,onClose:()=>i(null),children:n})))})}))}
+

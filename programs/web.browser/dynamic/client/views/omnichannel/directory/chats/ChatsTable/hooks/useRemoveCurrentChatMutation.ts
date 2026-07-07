@@ -1,0 +1,2 @@
+function module(e,t,n){let u,o,r;n.export({useRemoveCurrentChatMutation:()=>c},!0),n.link("@rocket.chat/ui-contexts",{useEndpoint(e){u=e}},0),n.link("@tanstack/react-query",{useQueryClient(e){o=e},useMutation(e){r=e}},1);let c=e=>{let t=u("POST","/v1/livechat/rooms.delete"),n=o();return r({mutationFn:e=>t({roomId:e}),...e,onSuccess:(...t)=>{n.invalidateQueries({queryKey:["current-chats"]}),e?.onSuccess?.(...t)}})}}
+

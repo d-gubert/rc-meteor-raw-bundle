@@ -1,0 +1,2 @@
+function module(e,o,n){let r,t,i,s,u;n.export({useRoomInfoEndpoint:()=>l},!0),n.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e},useUserId(e){t=e}},0),n.link("@tanstack/react-query",{useQuery(e){i=e}},1),n.link("date-fns",{minutesToMilliseconds(e){s=e}},2),n.link("../lib/queryKeys",{roomsQueryKeys(e){u=e}},3);let l=(e,o)=>{let n=r("GET","/v1/rooms.info"),l=t();return i({queryKey:u.info(e),queryFn:()=>n({roomId:e}),gcTime:s(15),retry:(e,o)=>e<=2&&"not-allowed"!==o.error,enabled:!!l,...o})}}
+

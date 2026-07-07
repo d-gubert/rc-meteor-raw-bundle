@@ -1,0 +1,2 @@
+function module(e,o,n){let t,i,r;n.export({useRedirectModerationConsole:()=>s},!0),n.link("@rocket.chat/ui-contexts",{usePermission(e){t=e},useRoute(e){i=e}},0),n.link("react-i18next",{useTranslation(e){r=e}},1);let s=e=>{let{t:o}=r(),n=t("view-moderation-console"),s=i("moderation-console");if(n)return{content:o("Moderation_Action_View_reports"),icon:"warning",onClick:()=>{s.push({uid:e})},type:"privileges"}}}
+

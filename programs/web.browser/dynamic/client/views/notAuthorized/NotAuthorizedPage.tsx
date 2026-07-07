@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,a,o,r;n.link("react/jsx-runtime",{jsx(e){i=e}},0),n.link("@rocket.chat/fuselage",{Box(e){l=e}},1),n.link("@rocket.chat/ui-client",{Page(e){a=e},PageContent(e){o=e}},2),n.link("react-i18next",{useTranslation(e){r=e}},3),n.exportDefault(()=>{let{t:e}=r();return i(a,{children:i(o,{pb:24,children:i(l,{is:"p",fontScale:"p2",color:"default",children:e("You_are_not_authorized_to_view_this_page")})})})})}
+

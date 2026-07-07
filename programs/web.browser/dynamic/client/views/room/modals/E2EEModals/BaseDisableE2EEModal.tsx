@@ -1,0 +1,2 @@
+function module(e,o,l){let t,a,n,E,r;l.link("react/jsx-runtime",{jsx(e){t=e}},0),l.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},1),l.link("react",{useState(e){n=e}},2),l.link("./DisableE2EEModal",{default(e){E=e}},3),l.link("./ResetKeysE2EEModal",{default(e){r=e}},4);let s="RESET_ROOM_KEY";l.exportDefault(({onConfirm:e,onClose:o,roomType:l,roomId:u,canResetRoomKey:c})=>{let[i,k]=n("DISABLE_E2EE"),m=a(()=>{k(s)});return i===s&&c?t(r,{roomType:l,roomId:u,onCancel:o}):t(E,{onConfirm:e,onCancel:o,roomType:l,canResetRoomKey:c,onResetRoomKey:m})})}
+

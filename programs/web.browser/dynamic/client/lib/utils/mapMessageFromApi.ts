@@ -1,0 +1,2 @@
+function module(e,t,a){a.export({mapMessageFromApi:()=>n},!0);let n=({attachments:e,tlm:t,ts:a,_updatedAt:n,pinnedAt:w,webRtcCallEndTs:d,editedAt:D,dlm:m,...l})=>({...l,ts:new Date(a),...t&&{tlm:new Date(t)},_updatedAt:new Date(n),...w&&{pinnedAt:new Date(w)},...d&&{webRtcCallEndTs:new Date(d)},...e&&{attachments:e.map(({ts:e,...t})=>({...e&&{ts:new Date(e)},...t}))},...D&&{editedAt:new Date(D)},...m&&{dlm:new Date(m)}})}
+

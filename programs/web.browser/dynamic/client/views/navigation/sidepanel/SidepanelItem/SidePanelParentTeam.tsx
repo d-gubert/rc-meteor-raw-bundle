@@ -1,0 +1,2 @@
+function module(e,a,n){let t,l,i,u,m;n.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){l=e}},0),n.link("./SidePanelTag",{default(e){i=e}},1),n.link("./SidePanelTagIcon",{default(e){u=e}},2),n.link("./useParentTeamData",{useParentTeamData(e){m=e}},3),n.exportDefault(({room:e})=>{let{teamName:a,shouldDisplayTeam:n,teamInfoError:r,isTeamPublic:d}=m(e.teamId);return r||!n?null:l(i,{children:[t(u,{icon:{name:d?"team":"team-lock"}}),a]})})}
+

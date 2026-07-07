@@ -1,0 +1,2 @@
+function module(e,t,a){let l,i,r,n,s,d,o;a.export({ReportCardEmptyState:()=>c},!0),a.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){i=e}},0),a.link("@rocket.chat/fuselage",{States(e){r=e},StatesIcon(e){n=e},StatesTitle(e){s=e},StatesSubtitle(e){d=e}},1),a.link("react-i18next",{useTranslation(e){o=e}},2);let c=({icon:e,subtitle:t})=>{let{t:a}=o();return i(r,{width:"100%",height:"100%",children:[l(n,{name:e||"dashboard"}),l(s,{children:a("No_data_available_for_the_selected_period")}),t&&l(d,{children:t})]})}}
+

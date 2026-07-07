@@ -1,0 +1,2 @@
+function module(e,t,u){let o,r,a,n,l,i,c;u.link("react/jsx-runtime",{jsx(e){o=e}},0),u.link("@rocket.chat/ui-client",{useEmbeddedLayout(e){r=e}},1),u.link("@rocket.chat/ui-contexts",{useRouter(e){a=e}},2),u.link("react",{useLayoutEffect(e){n=e},useState(e){l=e}},3),u.link("./RoomOpener",{default(e){i=e}},4),u.link("./RoomOpenerEmbedded",{default(e){c=e}},5),u.exportDefault(({extractOpenRoomParams:e})=>{let t=a(),[u,s]=l(()=>e(t.getRouteParameters())),d=r();return(n(()=>t.subscribeToRouteChange(()=>{s(e(t.getRouteParameters()))}),[e,t]),d)?o(c,{...u}):o(i,{...u})})}
+

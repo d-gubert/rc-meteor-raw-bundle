@@ -1,0 +1,2 @@
+function module(e,n,l){let t,o,k,i,u;l.link("react/jsx-runtime",{jsx(e){t=e}},0),l.link("@rocket.chat/fuselage",{Button(e){o=e}},1),l.link("react",{memo(e){k=e}},2),l.link("../../../../hooks/useExternalLink",{useExternalLink(e){i=e}},3),l.link("../hooks/useCheckoutUrl",{useCheckoutUrl(e){u=e}},4),l.exportDefault(k(({children:e,target:n="_blank",action:l,...k})=>{let r=i(),c=u()({target:n,action:l});return t(o,{icon:"new-window",onClick:()=>r(c),...k,children:e})}))}
+

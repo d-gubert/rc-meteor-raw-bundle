@@ -1,0 +1,2 @@
+function module(e,t,i){let o,n,s,m;i.export({useTimestampAction:()=>a},!0),i.link("react/jsx-runtime",{jsx(e){o=e}},0),i.link("@rocket.chat/ui-contexts",{useSetModal(e){n=e}},1),i.link("react-i18next",{useTranslation(e){s=e}},2),i.link("../../../../../../components/message/toolbar/items/actions/Timestamp/TimestampPicker/TimestampPickerModal",{TimestampPickerModal(e){m=e}},3);let a=e=>{let t=n(),{t:i}=s();return{id:"timestamp",icon:"clock",content:i("Timestamp"),onClick:()=>{e&&t(o(m,{onClose:()=>t(null),composer:e}))}}}}
+

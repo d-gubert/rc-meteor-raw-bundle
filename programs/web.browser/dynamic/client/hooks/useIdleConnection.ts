@@ -1,0 +1,2 @@
+function module(e,n,t){let o,c,l,s;t.export({useIdleConnection:()=>i},!0),t.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){o=e}},0),t.link("@rocket.chat/ui-contexts",{useConnectionStatus(e){c=e},useSetting(e){l=e}},1),t.link("./useIdleActiveEvents",{useIdleActiveEvents(e){s=e}},2);let i=e=>{let{status:n}=c(),t=l("Accounts_AllowAnonymousRead"),{disconnect:i,reconnect:u}=c(),a=o(()=>{"offline"===n||e||!0===t||i()}),d=o(()=>{"offline"===n&&u()});s({id:"useLoginPresence",time:6e4},a,d)}}
+

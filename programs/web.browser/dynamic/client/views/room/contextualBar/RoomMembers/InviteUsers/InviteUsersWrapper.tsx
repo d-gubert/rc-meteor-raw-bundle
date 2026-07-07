@@ -1,0 +1,2 @@
+function module(e,t,l){let n,a,r,i,o,c,u,x,C;l.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){a=e}},0),l.link("@rocket.chat/ui-client",{ContextualbarHeader(e){r=e},ContextualbarTitle(e){i=e},ContextualbarBack(e){o=e},ContextualbarClose(e){c=e},ContextualbarScrollableContent(e){u=e},ContextualbarDialog(e){x=e}},1),l.link("react-i18next",{useTranslation(e){C=e}},2),l.exportDefault(({children:e,onClickBack:t,onClose:l})=>{let{t:s}=C();return a(x,{children:[a(r,{children:[n(o,{onClick:t}),n(i,{children:s("Invite_Users")}),n(c,{onClick:l})]}),n(u,{children:e})]})})}
+

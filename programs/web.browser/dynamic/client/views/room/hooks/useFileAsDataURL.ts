@@ -1,0 +1,2 @@
+function module(e,t,l){let r,a;l.export({useFileAsDataURL:()=>n},!0),l.link("react",{useEffect(e){r=e},useState(e){a=e}},0);let n=e=>{let[t,l]=a(!1),[n,u]=a(null);return r(()=>{l(!1),u(null);let t=!1,r=new FileReader;return r.onload=e=>{t||(u(e?.target?.result||null),l(!0))},r.onerror=()=>{t||(u(null),l(!0))},r.readAsDataURL(e),()=>{t=!0,r.readyState===FileReader.LOADING&&r.abort()}},[e]),[t,n]}}
+

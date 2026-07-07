@@ -1,0 +1,2 @@
+function module(e,n,s){let i,l,o,t;s.export({useOpenAppPermissionsReviewModal:()=>r},!0),s.link("react/jsx-runtime",{jsx(e){i=e}},0),s.link("@rocket.chat/ui-contexts",{useSetModal(e){l=e}},1),s.link("react",{useCallback(e){o=e}},2),s.link("../AppPermissionsReviewModal",{default(e){t=e}},3);let r=({app:e,onCancel:n,onConfirm:s})=>{let r=l();return o(()=>r(i(t,{appPermissions:e.permissions,onCancel:()=>{r(null),n()},onConfirm:e=>{r(null),s(e)}})),[e.permissions,n,s,r])}}
+

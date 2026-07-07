@@ -1,0 +1,2 @@
+function module(e,t,n){let a,r,c,l,i,s;n.link("react/jsx-runtime",{jsx(e){a=e}},0),n.link("@rocket.chat/fuselage",{NavBarItem(e){r=e}},1),n.link("@rocket.chat/ui-client",{GenericMenu(e){c=e}},2),n.link("@rocket.chat/ui-contexts",{useCurrentRoutePath(e){l=e}},3),n.link("react-i18next",{useTranslation(e){i=e}},4),n.link("./hooks/useMarketPlaceMenu",{useMarketPlaceMenu(e){s=e}},5),n.exportDefault(e=>{let{t}=i(),n=s(),u=l();return a(c,{sections:n,title:t("Marketplace"),is:r,placement:"bottom-start",icon:"store",pressed:u?.includes("/marketplace"),...e})})}
+

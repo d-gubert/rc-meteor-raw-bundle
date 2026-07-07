@@ -1,0 +1,2 @@
+function module(t,e,i){let n,l,a,c,o;i.link("react/jsx-runtime",{jsx(t){n=t}},0),i.link("@rocket.chat/ui-client",{GenericMenu(t){l=t}},1),i.link("@rocket.chat/ui-voip",{CallHistoryTableRow(t){a=t}},2),i.link("react",{useCallback(t){c=t}},3),i.link("react-i18next",{useTranslation(t){o=t}},4),i.exportDefault(({_id:t,contact:e,type:i,status:r,duration:u,timestamp:s,onClick:k})=>{let{t:m}=o(),p=c(()=>{k(t)},[k,t]);return n(a,{_id:t,contact:e,type:i,status:r,duration:u,timestamp:s,onClick:p,menu:n(l,{title:m("Options"),items:[]})})})}
+

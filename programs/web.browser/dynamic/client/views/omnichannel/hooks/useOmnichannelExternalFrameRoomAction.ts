@@ -1,0 +1,2 @@
+function module(e,n,t){let r,a,l;t.export({useOmnichannelExternalFrameRoomAction:()=>o},!0),t.link("@rocket.chat/ui-contexts",{useSetting(e){r=e}},0),t.link("react",{lazy(e){a=e},useMemo(e){l=e}},1);let i=a(()=>t.dynamicImport("../ExternalFrameContainer")),o=()=>{let e=r("Omnichannel_External_Frame_Enabled",!1);return l(()=>{if(e)return{id:"omnichannel-external-frame",groups:["live"],title:"Omnichannel_External_Frame",icon:"cube",tabComponent:i,order:-1}},[e])}}
+

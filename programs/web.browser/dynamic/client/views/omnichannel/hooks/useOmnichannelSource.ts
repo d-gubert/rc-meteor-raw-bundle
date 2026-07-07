@@ -1,0 +1,2 @@
+function module(e,t,a){let l,i;a.export({useOmnichannelSource:()=>n},!0),a.link("react",{useCallback(e){l=e}},0),a.link("react-i18next",{useTranslation(e){i=e}},1);let n=()=>{let{t:e}=i();return{getSourceName:l((t,a=!0)=>{let l=t.alias||t.id||t.type;return({widget:e("Livechat"),email:e("Email"),sms:e("SMS"),app:a&&t.alias||e("Custom_APP"),api:a&&t.alias||e("Custom_API"),other:e("Custom_Integration")})[t.type]||l},[e]),getSourceLabel:l(t=>t?.destination||t?.label||e("No_app_label_provided"),[e])}}}
+

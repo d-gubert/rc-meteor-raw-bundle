@@ -1,0 +1,2 @@
+function module(l,e,n){let i,t,u,c,d,a,r;n.link("react/jsx-runtime",{jsx(l){i=l}},0),n.link("@rocket.chat/ui-client",{useEmbeddedLayout(l){t=l}},1),n.link("react",{Suspense(l){u=l}},2),n.link("./AuthenticationCheck",{default(l){c=l}},3),n.link("./EmbeddedPreload",{default(l){d=l}},4),n.link("./Preload",{default(l){a=l}},5),n.link("./useCustomScript",{useCustomScript(l){r=l}},6),n.exportDefault(({children:l=null})=>(r(),t())?i(d,{children:i(c,{children:i(u,{fallback:null,children:l})})}):i(a,{children:i(c,{children:i(u,{fallback:null,children:l})})}))}
+

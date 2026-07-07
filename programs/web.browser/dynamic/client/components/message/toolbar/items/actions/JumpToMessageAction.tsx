@@ -1,0 +1,2 @@
+function module(e,t,i){let r,a,l,n;i.link("react/jsx-runtime",{jsx(e){r=e}},0),i.link("react-i18next",{useTranslation(e){a=e}},1),i.link("../../../../../lib/utils/setMessageJumpQueryStringParameter",{setMessageJumpQueryStringParameter(e){l=e}},2),i.link("../../MessageToolbarItem",{default(e){n=e}},3),i.exportDefault(({id:e,message:t})=>{let{t:i}=a();return r(n,{id:e,icon:"jump",title:i("Jump_to_message"),onClick:()=>{l(t._id)}})})}
+

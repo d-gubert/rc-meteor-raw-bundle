@@ -1,0 +1,2 @@
+function module(e,l,t){let i;t.export({applyQueryOptions:()=>p},!0),t.link("./pipe",{pipe(e){i=e}},0);let p=(e,l)=>{let t=i(e);if(l.sort){var p;let e,i=(p=l.sort,e=[],p&&Object.keys(p).forEach(l=>{let t=p[l];(-1===t||1===t)&&e.push({field:l,direction:t})}),e);for(let e=i.length-1;e>=0;e--){let{field:l,direction:p}=i[e];t=t.sortByField(l,p)}}return l.skip&&(t=t.slice(l.skip,e.length)),void 0!==l.limit&&(t=t.slice(0,l.limit)),t.apply()}}
+

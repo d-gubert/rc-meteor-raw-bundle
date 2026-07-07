@@ -1,0 +1,2 @@
+function module(e,t,i){let n,s,u,a,l;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("@rocket.chat/ui-contexts",{usePermission(e){s=e}},1),i.link("./UnitsPage",{default(e){u=e}},2),i.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){a=e}},3),i.link("../../notAuthorized/NotAuthorizedPage",{default(e){l=e}},4),i.exportDefault(()=>{let e=s("manage-livechat-units"),{data:t=!1}=a("livechat-enterprise");return t&&e?n(u,{}):n(l,{})})}
+

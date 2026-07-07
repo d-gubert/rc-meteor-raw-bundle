@@ -1,0 +1,2 @@
+function module(e,t,l){let i,n,r,a,c,o,s;l.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){n=e}},0),l.link("@rocket.chat/ui-client",{Page(e){r=e},PageHeader(e){a=e},PageContent(e){c=e}},1),l.link("react-i18next",{useTranslation(e){o=e}},2),l.link("./CallHistoryPageFilters",{default(e){s=e}},3),l.exportDefault(({children:e,contextualBar:t,filterProps:l})=>{let{t:u}=o();return n(r,{flexDirection:"row",children:[n(r,{children:[i(a,{title:u("Call_history")}),n(c,{children:[i(s,{...l}),e]})]}),t]})})}
+

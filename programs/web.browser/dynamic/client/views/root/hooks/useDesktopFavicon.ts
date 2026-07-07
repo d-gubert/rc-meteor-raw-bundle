@@ -1,0 +1,2 @@
+function module(e,t,o){let n,s,i;o.export({useDesktopFavicon:()=>c},!0),o.link("@rocket.chat/ui-contexts",{useAbsoluteUrl(e){n=e},useAssetPath(e){s=e}},0),o.link("react",{useEffect(e){i=e}},1);let c=()=>{let e=n();i(()=>{"undefined"!=typeof window&&window.RocketChatDesktop?.setUrlResolver(t=>e(t??"/"))},[e]);let t=s("favicon");i(()=>{"undefined"==typeof window||t&&window.RocketChatDesktop?.setFavicon(t)},[t])}}
+

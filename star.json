@@ -1,0 +1,20 @@
+{
+  "format": "site-archive-pre1",
+  "builtBy": "Meteor METEOR@3.4.1",
+  "programs": [
+    {
+      "name": "web.browser",
+      "arch": "web.browser",
+      "path": "programs/web.browser/program.json"
+    },
+    {
+      "name": "server",
+      "arch": "os",
+      "path": "programs/server/boot.js"
+    }
+  ],
+  "meteorRelease": "METEOR@3.4.1",
+  "nodeVersion": "22.22.1",
+  "npmVersion": "10.1.0",
+  "gitCommitHash": "31249c3bdb6a6a60c46eccdda80827af88bf055c"
+}

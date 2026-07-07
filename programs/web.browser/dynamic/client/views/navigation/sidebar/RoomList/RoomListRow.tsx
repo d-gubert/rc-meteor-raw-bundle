@@ -1,0 +1,2 @@
+function module(e,l,o){let t,i,n,c,a,d,r;o.link("react/jsx-runtime",{jsx(e){t=e}},0),o.link("@rocket.chat/ui-video-conf",{useVideoConfAcceptCall(e){i=e},useVideoConfRejectIncomingCall(e){n=e},useVideoConfIncomingCalls(e){c=e}},1),o.link("react",{memo(e){a=e},useMemo(e){d=e}},2),o.link("./SidebarItemWithData",{default(e){r=e}},3),o.exportDefault(a(({data:e,item:l})=>{let{t:o}=e,a=i(),u=n(),f=c().find(e=>e.rid===l.rid),m=d(()=>f&&{acceptCall:()=>a(f.callId),rejectCall:()=>u(f.callId)},[a,u,f]);return t(r,{t:o,room:l,videoConfActions:m})}))}
+

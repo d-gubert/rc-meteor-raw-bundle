@@ -1,0 +1,2 @@
+function module(e,t,l){let r,n,i,o;l.link("react/jsx-runtime",{jsx(e){r=e},jsxs(e){n=e}},0),l.link("@rocket.chat/fuselage",{Box(e){i=e}},1),l.link("./Attachment",{default(e){o=e}},2),l.exportDefault(({pre:e,color:t="annotation",children:l})=>n(o,{children:[e,r(i,{display:"flex",flexDirection:"row",pis:16,borderRadius:2,borderInlineStartStyle:"solid",borderInlineStartWidth:"default",borderInlineStartColor:t,children:l})]}))}
+

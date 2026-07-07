@@ -1,0 +1,2 @@
+function module(e,t,a){let i,n,r;a.export({VersionTag:()=>l},!0),a.link("react/jsx-runtime",{jsx(e){i=e}},0),a.link("@rocket.chat/fuselage",{Tag(e){n=e}},1),a.link("react-i18next",{useTranslation(e){r=e}},2);let l=({versionStatus:e,title:t})=>{let{t:a}=r();return"outdated"===e?i(n,{title:t,variant:"danger",children:a("Outdated")}):"latest"===e?i(n,{title:t,variant:"primary",children:a("Latest")}):i(n,{title:t,variant:"secondary",children:a("New_version_available")})}}
+

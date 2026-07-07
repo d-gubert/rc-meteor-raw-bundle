@@ -1,0 +1,2 @@
+function module(t,e,n){let o,a,c,i,l;n.link("react/jsx-runtime",{jsx(t){o=t}},0),n.link("@rocket.chat/ui-contexts",{useRouter(t){a=t}},1),n.link("react",{useState(t){c=t}},2),n.link("./ContactInfoHistory",{default(t){i=t}},3),n.link("./ContactInfoHistoryMessages",{default(t){l=t}},4),n.exportDefault(({contact:t})=>{let[e,n]=c(),{navigate:s}=a();return e?o(l,{chatId:e,onBack:()=>n(void 0),onOpenRoom:()=>s(`/live/${e}`)}):o(i,{contact:t,setChatId:n})})}
+

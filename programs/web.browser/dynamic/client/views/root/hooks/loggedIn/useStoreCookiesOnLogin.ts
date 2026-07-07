@@ -1,0 +1,2 @@
+function module(e,o,t){let c,n,i;t.export({useStoreCookiesOnLogin:()=>u},!0),t.link("@rocket.chat/ui-contexts",{useIsLoggingIn(e){c=e},useLoginToken(e){n=e}},0),t.link("react",{useEffect(e){i=e}},1);let u=e=>{let o=c(),t=n();i(()=>{if(!1===o){let o="https:"===location.protocol?"; secure":"";document.cookie=`rc_uid=${encodeURI(e)}; path=/${o}`,document.cookie=`rc_token=${encodeURI(t??"")}; path=/${o}`}},[o,t,e])}}
+

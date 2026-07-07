@@ -1,0 +1,2 @@
+function module(e,t,i){let r,n,a,l,d,c;i.link("react/jsx-runtime",{jsx(e){r=e},jsxs(e){n=e}},0),i.link("@rocket.chat/fuselage",{SidebarV2Item(e){a=e},SidebarV2ItemAvatarWrapper(e){l=e},SidebarV2ItemTitle(e){d=e},Skeleton(e){c=e}},1),i.exportDefault(()=>n(a,{"aria-hidden":!0,tabIndex:-1,style:{pointerEvents:"none"},children:[r(l,{children:r(c,{variant:"rect",width:20,height:20})}),r(d,{children:r(c,{})})]}))}
+

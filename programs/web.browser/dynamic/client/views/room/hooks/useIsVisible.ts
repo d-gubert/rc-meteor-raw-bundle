@@ -1,0 +1,2 @@
+function module(e,t,n){let s,l,r,c;n.export({useIsVisible:()=>o},!0),n.link("@rocket.chat/fuselage-hooks",{useDebouncedState(e){s=e},useSafely(e){l=e},useSafeRefCallback(e){r=e}},0),n.link("react",{useCallback(e){c=e}},1);let o=()=>{let[e,t]=l(s(!!window.DISABLE_ANIMATION,100));return[r(c(e=>{let n=new IntersectionObserver(e=>{e.forEach(e=>{t(e.isIntersecting)})});return n.observe(e),()=>{n.disconnect()}},[t])),e]}}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let r,i,o;t.link("react/jsx-runtime",{jsx(e){r=e}},0),t.link("@rocket.chat/ui-client",{GenericModal(e){i=e}},1),t.link("react-i18next",{useTranslation(e){o=e}},2),t.exportDefault(({onCancel:e,onMoveChat:n})=>{let{t}=o();return r(i,{variant:"warning",icon:"burger-arrow-left",title:t("Return_to_the_queue"),onConfirm:n,onCancel:e,confirmText:t("Confirm"),children:t("Would_you_like_to_return_the_queue")})})}
+

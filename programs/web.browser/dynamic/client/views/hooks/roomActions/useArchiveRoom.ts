@@ -1,0 +1,2 @@
+function module(e,a,t){let c,r,s,o;t.export({useArchiveRoom:()=>i},!0),t.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){c=e}},0),t.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e},useToastMessageDispatch(e){s=e}},1),t.link("react-i18next",{useTranslation(e){o=e}},2);let i=e=>{let{t:a}=o(),t=s(),i=r("POST","/v1/rooms.changeArchivationState");return c(async()=>{try{await i({rid:e._id,action:e.archived?"unarchive":"archive"}),t({type:"success",message:e.archived?a("Room_has_been_unarchived"):a("Room_has_been_archived")})}catch(e){t({type:"error",message:e})}})}}
+

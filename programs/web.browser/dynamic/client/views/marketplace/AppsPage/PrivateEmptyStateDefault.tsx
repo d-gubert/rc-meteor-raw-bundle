@@ -1,0 +1,2 @@
+function module(e,t,a){let i,l,n,s,r,c,o;a.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e}},0),a.link("@rocket.chat/fuselage",{States(e){n=e},StatesIcon(e){s=e},StatesTitle(e){r=e},StatesSubtitle(e){c=e}},1),a.link("react-i18next",{useTranslation(e){o=e}},2),a.exportDefault(()=>{let{t:e}=o();return l(n,{children:[i(s,{name:"lock"}),i(r,{children:e("No_private_apps_installed")}),i(c,{children:e("Private_apps_upgrade_empty_state_description")})]})})}
+

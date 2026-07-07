@@ -1,0 +1,2 @@
+function module(e,l,n){let t,i,r,a,o,s;n.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){i=e}},0),n.link("@rocket.chat/fuselage",{Box(e){r=e},IconButton(e){a=e}},1),n.link("react-i18next",{useTranslation(e){o=e}},2),n.link("./SidebarTogglerBadge",{default(e){s=e}},3),n.exportDefault(({pressed:e,badge:l,onClick:n})=>{let{t:u}=o();return i(r,{position:"relative",children:[t(a,{title:u(e?"Close_sidebar":"Open_sidebar"),icon:"burger-menu",pressed:e,small:!0,onClick:n}),l&&t(s,{children:l})]})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,l){let s,i,a,d;l.link("../../app/utils/client/lib/SDKClient",{sdk(e){s=e}},0),l.link("../lib/loggedIn",{onLoggedIn(e){i=e}},1),l.link("../lib/user",{userIdStore(e){a=e}},2),l.link("../stores",{Roles(e){d=e}},3),i(async()=>{let{roles:e}=await s.rest.get("/v1/roles.list");d.state.replaceAll(e.map(e=>({...e,_updatedAt:new Date(e._updatedAt)})))});let n={changed:e=>{delete e.type,d.state.store(e)},removed:e=>{d.state.delete(e._id)}},o=()=>{s.stream("roles",["roles"],e=>{n[e.type]?.(e)})};if(a.getState())o();else{let e=a.subscribe(t=>{t&&(e(),o())})}}
+

@@ -1,0 +1,2 @@
+function module(e,t,s){let l,o,u,a,n,i;s.export({useStatusDisabledModal:()=>r},!0),s.link("react/jsx-runtime",{jsx(e){l=e}},0),s.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){o=e}},1),s.link("@rocket.chat/ui-contexts",{useRole(e){u=e},useRoute(e){a=e},useSetModal(e){n=e}},2),s.link("../CustomUserStatusDisabledModal",{default(e){i=e}},3);let r=()=>{let e=a("user-status"),t=n(),s=o(()=>t()),r=o(()=>{e.push({context:"presence-service"}),s()}),c=u("admin");return()=>{t(l(i,{isAdmin:c,onConfirm:r,onClose:s}))}}}
+

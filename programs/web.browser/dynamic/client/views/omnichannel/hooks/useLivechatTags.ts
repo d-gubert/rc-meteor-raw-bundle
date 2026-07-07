@@ -1,0 +1,2 @@
+function module(e,t,n){let l,a,u;n.export({useLivechatTags:()=>i},!0),n.link("@rocket.chat/ui-contexts",{useEndpoint(e){l=e}},0),n.link("@tanstack/react-query",{useQuery(e){a=e}},1),n.link("./useOmnichannel",{useOmnichannel(e){u=e}},2);let i=e=>{let t=l("GET","/v1/livechat/tags"),{isEnterprise:n}=u(),{department:i,text:c,viewAll:s}=e;return a({queryKey:["/v1/livechat/tags",c,i],queryFn:()=>t({text:c||"",...i&&{department:i},viewAll:s?"true":"false"}),enabled:n})}}
+

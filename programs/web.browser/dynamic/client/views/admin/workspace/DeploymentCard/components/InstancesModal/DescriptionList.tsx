@@ -1,0 +1,2 @@
+function module(e,l,n){let i,t,d,r,a,c,o;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){t=e},Fragment(e){d=e}},0),n.link("@rocket.chat/fuselage",{Box(e){r=e},Table(e){a=e},TableBody(e){c=e}},1),n.link("react",{memo(e){o=e}},2),n.exportDefault(o(({children:e,title:l})=>t(d,{children:[l&&i(r,{display:"flex",justifyContent:"flex-end",width:"30%",paddingInline:8,children:l}),i(a,{striped:!0,marginBlockEnd:32,width:"full",children:i(c,{children:e})})]})))}
+

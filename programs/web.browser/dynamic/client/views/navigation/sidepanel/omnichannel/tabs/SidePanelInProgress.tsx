@@ -1,0 +1,2 @@
+function module(e,n,t){let i,l,r,o,s,a;t.link("react/jsx-runtime",{jsx(e){i=e}},0),t.link("react-i18next",{useTranslation(e){l=e}},1),t.link("../../../contexts/RoomsNavigationContext",{sidePanelFiltersConfig(e){r=e},useSidePanelRoomsListTab(e){o=e},useUnreadOnlyToggle(e){s=e}},2),t.link("../../SidePanel",{default(e){a=e}},3),t.exportDefault(()=>{let{t:e}=l(),n=o("inProgress"),[t,u]=s();return i(a,{title:e(r.inProgress.title),currentTab:"inProgress",unreadOnly:t,toggleUnreadOnly:u,rooms:n})})}
+

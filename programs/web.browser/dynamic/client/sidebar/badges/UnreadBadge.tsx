@@ -1,0 +1,2 @@
+function module(e,t,a){let r,i,l;a.link("react/jsx-runtime",{jsx(e){r=e}},0),a.link("@rocket.chat/fuselage",{SidebarV2ItemBadge(e){i=e}},1),a.link("react-i18next",{useTranslation(e){l=e}},2),a.exportDefault(({title:e,variant:t,total:a,roomTitle:n})=>{let{t:u}=l();return r(i,{variant:t,title:e,role:"status","aria-label":u("__unreadTitle__from__roomTitle__",{unreadTitle:e,roomTitle:n}),children:r("span",{"aria-hidden":!0,children:a})})})}
+

@@ -1,0 +1,2 @@
+function module(t,e,o){let r,l;o.export({useFormatDuration:()=>a},!0),o.link("react",{useCallback(t){r=t}},0),o.link("react-i18next",{useTranslation(t){l=t}},1);let a=()=>{let{t}=l();return r(e=>{let o=Math.floor(e/86400),r=Math.floor(e%86400/3600),l=Math.floor(e%86400%3600/60),a=Math.floor(e%86400%3600%60),n="";return o>0&&(n+=`${o} ${t("days")}, `),r>0&&(n+=`${r} ${t("hours")}, `),l>0&&(n+=`${l} ${t("minutes")}, `),a>0&&(n+=`${a} ${t("seconds")}`),n},[t])}}
+

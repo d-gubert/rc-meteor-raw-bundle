@@ -1,0 +1,2 @@
+function module(e,r,l){let u,i,t,a;l.link("react/jsx-runtime",{jsx(e){u=e}},0),l.link("./UrlAudioPreview",{default(e){i=e}},1),l.link("./UrlImagePreview",{default(e){t=e}},2),l.link("./UrlVideoPreview",{default(e){a=e}},3),l.exportDefault(({url:e,type:r,originalType:l})=>{switch(r){case"audio":return u(i,{url:e});case"video":return u(a,{url:e,originalType:l});case"image":return u(t,{url:e});default:return null}})}
+

@@ -1,0 +1,2 @@
+function module(n,i,a){let o,_;a.link("react/jsx-runtime",{jsx(n){o=n},jsxs(n){_=n}},0),a.exportDefault(({variation:n})=>_("div",{className:"loading__animation",children:[o("div",{className:["loading__animation__bounce",n&&`loading__animation__bounce--${n}`].filter(Boolean).join(" ")}),o("div",{className:["loading__animation__bounce",n&&`loading__animation__bounce--${n}`].filter(Boolean).join(" ")}),o("div",{className:["loading__animation__bounce",n&&`loading__animation__bounce--${n}`].filter(Boolean).join(" ")})]}))}
+

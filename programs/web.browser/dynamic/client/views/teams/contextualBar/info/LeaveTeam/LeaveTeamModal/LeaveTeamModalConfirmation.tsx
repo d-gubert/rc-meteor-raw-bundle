@@ -1,0 +1,2 @@
+function module(e,n,t){let a,i,l;t.link("react/jsx-runtime",{jsx(e){a=e}},0),t.link("@rocket.chat/ui-client",{GenericModal(e){i=e}},1),t.link("react-i18next",{useTranslation(e){l=e}},2),t.exportDefault(({selectedRooms:e,onConfirm:n,onCancel:t,onClose:r})=>{let{t:c}=l();return a(i,{variant:"danger",title:c("Confirmation"),onConfirm:()=>n(e),onCancel:t||r,onClose:r,confirmText:c("Leave"),cancelText:c(t?"Back":"Cancel"),children:c("Teams_leaving_team")})})}
+

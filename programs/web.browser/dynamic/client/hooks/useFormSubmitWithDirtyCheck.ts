@@ -1,0 +1,2 @@
+function module(e,t,a){let s,i,n;a.export({useFormSubmitWithDirtyCheck:()=>c},!0),a.link("@rocket.chat/ui-contexts",{useToastMessageDispatch(e){s=e}},0),a.link("react",{useCallback(e){i=e}},1),a.link("react-i18next",{useTranslation(e){n=e}},2);let c=(e,{isDirty:t,noChangesMessage:a="No_changes_to_save"})=>{let{t:c}=n(),o=s();return i(async s=>{s&&!t?o({type:"info",message:c(a)}):await e(s)},[t,e,o,c,a])}}
+

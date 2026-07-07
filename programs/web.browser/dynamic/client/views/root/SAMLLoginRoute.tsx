@@ -1,0 +1,2 @@
+function module(e,t,a){let n,o,i,l,r;a.link("@rocket.chat/ui-contexts",{useRouter(e){n=e},useToastMessageDispatch(e){o=e}},0),a.link("meteor/meteor",{Meteor(e){i=e}},1),a.link("react",{useEffect(e){l=e}},2),a.link("../invite/hooks/useSamlInviteToken",{useSamlInviteToken(e){r=e}},3),a.exportDefault(()=>{let e=n(),t=o(),[a]=r();return l(()=>{let{token:n}=e.getRouteParameters();i.loginWithSamlToken(n,n=>{n&&t({type:"error",message:n}),a?e.navigate({pathname:`/invite/${a}`},{replace:!0}):e.navigate({pathname:"/home"},{replace:!0})})},[t,a,e]),null})}
+

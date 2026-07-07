@@ -1,0 +1,2 @@
+function module(e,n,o){let l,t,a;o.export({useOutlookOpenCall:()=>u},!0),o.link("@rocket.chat/ui-client",{useUserDisplayName(e){l=e}},0),o.link("@rocket.chat/ui-contexts",{useUser(e){t=e}},1),o.link("../../room/contextualBar/VideoConference/hooks/useVideoConfOpenCall",{useVideoConfOpenCall(e){a=e}},2);let u=e=>{let n=t(),o=a(),u=l({name:n?.name,username:n?.username}),i=`${e}&name=${u}`;if(e)return()=>o(i)}}
+

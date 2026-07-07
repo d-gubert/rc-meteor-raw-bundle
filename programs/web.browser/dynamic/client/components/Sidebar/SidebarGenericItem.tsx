@@ -1,0 +1,2 @@
+function module(e,r,l){let t,i,n,a;l.link("react/jsx-runtime",{jsx(e){t=e}},0),l.link("@rocket.chat/fuselage",{Box(e){i=e},SidebarItem(e){n=e}},1),l.link("react",{memo(e){a=e}},2),l.exportDefault(a(({href:e,active:r,externalUrl:l,children:a,...c})=>t(n,{selected:r,clickable:!0,is:"a",href:e,...l&&{target:"_blank",rel:"noopener noreferrer"},...c,children:t(i,{display:"flex",flexDirection:"row",alignItems:"center",pb:8,width:"100%",children:a})})))}
+

@@ -1,0 +1,2 @@
+function module(e,n,t){let a,r,i,o;t.link("react/jsx-runtime",{jsx(e){a=e}},0),t.link("react",{useMemo(e){r=e}},1),t.link("react-i18next",{useTranslation(e){i=e}},2),t.link("../../../components/GenericResourceUsage",{GenericResourceUsage(e){o=e}},3),t.exportDefault(({limit:e,enabled:n,context:t,tooltip:s})=>{let{t:l}=i(),u=r(()=>n+1===e?"warning":0===e||n>=e?"danger":"success",[n,e]),c=0===e?100:Math.round(100*n/e);return a(o,{title:l("private"===t?"Private_Apps_Count_Enabled":"Apps_Count_Enabled",{count:n}),value:n,max:e,percentage:c,threshold:80,variant:u,tooltip:s})})}
+

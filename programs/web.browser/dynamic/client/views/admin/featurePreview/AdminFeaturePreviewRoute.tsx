@@ -1,0 +1,2 @@
+function module(e,t,i){let n,l,r,d,o,a,u;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("@rocket.chat/ui-contexts",{usePermission(e){l=e}},1),i.link("react",{memo(e){r=e}},2),i.link("./AdminFeaturePreviewPage",{default(e){d=e}},3),i.link("../../../providers/SettingsProvider",{default(e){o=e}},4),i.link("../../notAuthorized/NotAuthorizedPage",{default(e){a=e}},5),i.link("../settings/EditableSettingsProvider",{default(e){u=e}},6),i.exportDefault(r(()=>l("manage-cloud")?n(o,{children:n(u,{children:n(d,{})})}):n(a,{})))}
+

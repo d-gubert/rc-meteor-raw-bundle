@@ -1,0 +1,2 @@
+function module(e,n,t){let i,c,o,s,r;t.link("react/jsx-runtime",{jsx(e){i=e}},0),t.link("react-i18next",{useTranslation(e){c=e}},1),t.link("../../../components/GenericResourceUsage",{GenericResourceUsage(e){o=e},GenericResourceUsageSkeleton(e){s=e}},2),t.link("../../hooks/useActiveConnections",{useActiveConnections(e){r=e}},3),t.exportDefault(()=>{let{t:e}=c(),n=r();if(n.isPending||n.isError)return i(s,{title:e("Active_connections")});let{current:t,max:l,percentage:a}=n.data;return i(o,{title:e("Active_connections"),value:t,max:l,percentage:a})})}
+

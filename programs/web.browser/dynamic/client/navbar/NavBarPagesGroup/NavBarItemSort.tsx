@@ -1,0 +1,2 @@
+function module(e,t,i){let n,l,o,r,s;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("@rocket.chat/fuselage",{SidebarV2Action(e){l=e}},1),i.link("@rocket.chat/ui-client",{GenericMenu(e){o=e}},2),i.link("react-i18next",{useTranslation(e){r=e}},3),i.link("./hooks/useSortMenu",{useSortMenu(e){s=e}},4),i.exportDefault(e=>{let{t}=r(),i=s();return n(o,{icon:"sort",sections:i,title:t("Display"),selectionMode:"multiple",is:l,...e})})}
+

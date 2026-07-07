@@ -1,0 +1,2 @@
+function module(e,n,t){let l,o,i,a,s;t.link("react/jsx-runtime",{jsx(e){l=e}},0),t.link("@rocket.chat/fuselage",{IconButton(e){o=e}},1),t.link("@rocket.chat/ui-client",{GenericTableCell(e){i=e}},2),t.link("react-i18next",{useTranslation(e){a=e}},3),t.link("./modals/useRemoveCannedResponse",{useRemoveCannedResponse(e){s=e}},4),t.exportDefault(({id:e})=>{let{t:n}=a(),t=s(e);return l(i,{withTruncatedText:!0,children:l(o,{icon:"trash",small:!0,title:n("Remove"),onClick:e=>{e.stopPropagation(),t()}})})})}
+

@@ -1,0 +1,2 @@
+function module(n,t,e){let i,o,l,c,r,p,u;e.link("react/jsx-runtime",{jsx(n){i=n},jsxs(n){o=n}},0),e.link("@rocket.chat/fuselage",{Option(n){l=n},OptionColumn(n){c=n},OptionContent(n){r=n},OptionIcon(n){p=n},OptionInput(n){u=n}},1),e.exportDefault(({icon:n,text:t,input:e,children:a,gap:d,...h})=>o(l,{...h,children:[n&&i(p,{name:n}),d&&i(c,{}),i(r,{children:t}),e&&i(u,{children:e}),a&&i(c,{children:a})]}))}
+

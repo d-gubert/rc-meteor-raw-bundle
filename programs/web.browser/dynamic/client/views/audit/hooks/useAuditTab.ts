@@ -1,0 +1,2 @@
+function module(e,t,o){let a,u,r,l;o.export({useAuditTab:()=>c},!0),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},0),o.link("@rocket.chat/ui-contexts",{useRoute(e){u=e},useRouteParameter(e){r=e}},1),o.link("react",{useMemo(e){l=e}},2);let n={"":"rooms",u:"users",d:"direct",l:"omnichannel"},s=new Map(Object.entries(n).map(([e,t])=>[t,e])),c=()=>{let e=r("tab"),t=l(()=>s.get(e??"rooms")??"",[e]),o=u("audit-home"),c=a(e=>{o.replace({tab:n["function"==typeof e?e(t):e]??"rooms"})});return[t,c]}}
+

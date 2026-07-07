@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,r,a,c,o,s;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e}},0),n.link("@rocket.chat/ui-client",{Page(e){r=e},PageHeader(e){a=e},PageContent(e){c=e}},1),n.link("react-i18next",{useTranslation(e){o=e}},2),n.link("./AnalyticsReports",{default(e){s=e}},3),n.exportDefault(()=>{let{t:e}=o();return l(r,{background:"tint",children:[i(a,{title:e("Analytic_reports")}),i(c,{children:i(s,{})})]})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let r,i,o,c,a;n.link("react/jsx-runtime",{jsx(e){r=e}},0),n.link("@rocket.chat/ui-contexts",{useTranslation(e){i=e},useRouter(e){o=e}},1),n.link("../../../components/GenericCard",{GenericCard(e){c=e},GenericCardButton(e){a=e}},2),n.exportDefault(e=>{let t=i(),n=o();return r(c,{title:t("Join_rooms"),body:t("Discover_public_channels_and_teams_in_the_workspace_directory"),buttons:[r(a,{onClick:()=>{n.navigate("/directory")},children:t("Open_directory")},1)],width:"x340",...e})})}
+

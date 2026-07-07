@@ -1,0 +1,2 @@
+function module(e,l,t){let i,r,a,c,o;t.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){r=e}},0),t.link("@rocket.chat/fuselage",{Box(e){a=e},CardGroup(e){c=e}},1),t.link("./AppRow",{default(e){o=e}},2),t.exportDefault(({apps:e,title:l,appsListId:t})=>r(a,{mbe:16,children:[l&&i(a,{is:"h2",id:t,fontScale:"h3",color:"default",mbe:20,children:l}),i(c,{vertical:!0,stretch:!0,"aria-labelledby":t,role:"list",children:e.map(e=>i(o,{...e},e.id))})]}))}
+

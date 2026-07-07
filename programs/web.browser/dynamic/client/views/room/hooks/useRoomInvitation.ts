@@ -1,0 +1,2 @@
+function module(t,o,e){let n,i;e.export({useRoomInvitation:()=>a},!0),e.link("./useRoomRejectInvitationModal",{useRoomRejectInvitationModal(t){n=t}},0),e.link("../../../hooks/useEndpointMutation",{useEndpointMutation(t){i=t}},1);let a=t=>{let{open:o}=n(t),e=i("POST","/v1/rooms.invite");return{...e,acceptInvite:async()=>e.mutate({roomId:t._id,action:"accept"}),rejectInvite:async()=>{await o()&&e.mutate({roomId:t._id,action:"reject"})}}}}
+

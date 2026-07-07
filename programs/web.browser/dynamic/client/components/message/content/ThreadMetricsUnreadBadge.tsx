@@ -1,0 +1,2 @@
+function module(t,e,n){let l,a,r;n.link("react/jsx-runtime",{jsx(t){l=t}},0),n.link("@rocket.chat/fuselage",{Badge(t){a=t}},1),n.link("@rocket.chat/ui-contexts",{useTranslation(t){r=t}},2),n.exportDefault(({unread:t,mention:e,all:n})=>{let i=r(),u=!!t&&(e?["danger","Mentions_you"]:n?["warning","mention-all"]:["primary","Unread"]);if(!u)return null;let[o,s]=u;return l(a,{small:!0,variant:o,role:"status",title:i(s)})})}
+

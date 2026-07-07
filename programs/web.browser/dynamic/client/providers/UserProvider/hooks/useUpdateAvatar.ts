@@ -1,0 +1,2 @@
+function module(e,t,a){let r,s,u,n;a.export({useUpdateAvatar:()=>i},!0),a.link("@rocket.chat/ui-contexts",{useUserId(e){r=e},useStream(e){s=e}},0),a.link("react",{useEffect(e){u=e}},1),a.link("../../../stores",{Users(e){n=e}},2);let i=()=>{let e=s("notify-logged"),t=r();u(()=>{if(t)return e("updateAvatar",e=>{if("username"in e){let{username:t,etag:a}=e;t&&n.state.update(e=>e.username===t,e=>({...e,avatarETag:a}))}})},[e,t])}}
+

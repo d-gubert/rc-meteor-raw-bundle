@@ -1,0 +1,2 @@
+function module(e,n,i){let t,l,a;i.link("react/jsx-runtime",{jsx(e){t=e}},0),i.link("@rocket.chat/fuselage",{Button(e){l=e}},1),i.link("react-i18next",{useTranslation(e){a=e}},2),i.exportDefault(({icon:e,methodId:n,i18nLabel:i,label:o,runAction:c,danger:r})=>{let{t:d}=a(),u="icon-videocam"===e?"video":e?.replace(/^icon-/,"");return t(l,{icon:u,"data-method-id":n,onClick:c(n),marginInline:4,small:!0,danger:r,children:i?d(i):o})})}
+

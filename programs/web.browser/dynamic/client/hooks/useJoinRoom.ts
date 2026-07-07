@@ -1,0 +1,2 @@
+function module(e,t,o){let r,n,s,u,i;o.export({useJoinRoom:()=>a},!0),o.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e},useToastMessageDispatch(e){n=e}},0),o.link("@tanstack/react-query",{useMutation(e){s=e},useQueryClient(e){u=e}},1),o.link("../lib/queryKeys",{roomsQueryKeys(e){i=e}},2);let a=()=>{let e=u(),t=n(),o=r("POST","/v1/rooms.join");return s({mutationFn:async({rid:e,reference:t,type:r})=>(await o({roomId:e}),{reference:t,type:r}),onSuccess:t=>{e.invalidateQueries({queryKey:[...i.all,t.reference,t.type]})},onError:e=>{t({message:e,type:"error"})}})}}
+

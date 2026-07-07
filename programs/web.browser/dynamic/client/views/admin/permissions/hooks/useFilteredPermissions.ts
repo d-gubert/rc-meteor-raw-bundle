@@ -1,0 +1,2 @@
+function module(e,s,r){let i,t,n,l,o,a;r.export({useFilteredPermissions:()=>u},!0),r.link("@rocket.chat/fuselage-hooks",{useDebouncedValue(e){i=e}},0),r.link("react",{useMemo(e){t=e}},1),r.link("react-i18next",{useTranslation(e){n=e}},2),r.link("../../../../stores",{Permissions(e){l=e}},3),r.link("../helpers/mapPermissionKeys",{filterPermissionKeys(e){o=e},mapPermissionKeys(e){a=e}},4);let u=({filter:e})=>{let{t:s}=n(),r=t(()=>{let e=Array.from(l.state.records.values());return a({t:s,permissions:e})},[s]),u=i(e,400);return t(()=>o(r,u),[u,r])}}
+

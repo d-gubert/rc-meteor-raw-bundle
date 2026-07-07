@@ -1,0 +1,2 @@
+function module(e,t,i){let n,a,l,s,u;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("./GenericGroupPage",{default(e){a=e}},1),i.link("./TabbedGroupPage",{default(e){l=e}},2),i.link("../../EditableSettingsContext",{useEditableSettingsGroupSections(e){s=e},useEditableSettingsGroupTabs(e){u=e}},3),i.exportDefault(({_id:e,i18nLabel:t,headerButtons:i,hasReset:o,onClickBack:r,...d})=>{let b=u(e),c=s(e);return b.length>1?n(l,{_id:e,i18nLabel:t,headerButtons:i,tabs:b,onClickBack:r,...d}):n(a,{_id:e,i18nLabel:t,sections:c,onClickBack:r,hasReset:o,...d})})}
+

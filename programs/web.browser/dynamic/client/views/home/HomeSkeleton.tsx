@@ -1,0 +1,2 @@
+function module(e,l,o){let t,n,i,r,c,a,k;o.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){n=e}},0),o.link("@rocket.chat/fuselage",{Box(e){i=e}},1),o.link("@rocket.chat/ui-client",{Page(e){r=e}},2),o.link("../../components/ListSkeleton",{default(e){c=e}},3),o.link("../room",{RoomSkeleton(e){a=e}},4),o.link("../room/Header/HeaderSkeleton",{default(e){k=e}},5),o.exportDefault(()=>t(r,{children:n(i,{display:"flex",flexDirection:"row",height:"full",children:[n(i,{flexGrow:.15,children:[t(k,{}),t(c,{listCount:3})]}),t(i,{flexGrow:.85,children:t(a,{})})]})}))}
+

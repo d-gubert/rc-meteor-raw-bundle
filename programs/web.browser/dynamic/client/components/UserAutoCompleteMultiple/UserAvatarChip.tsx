@@ -1,0 +1,2 @@
+function module(e,i,l){let n,t,a,r,s,c,o;l.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){t=e}},0),l.link("@rocket.chat/fuselage",{Box(e){a=e},Chip(e){r=e},Icon(e){s=e}},1),l.link("@rocket.chat/ui-avatar",{UserAvatar(e){c=e}},2),l.link("@rocket.chat/ui-client",{useUserDisplayName(e){o=e}},3),l.exportDefault(({federated:e,username:i,name:l,...u})=>{let m=o({name:l,username:i});return t(r,{height:"x20",...u,children:[e?n(s,{size:"x20",name:"globe",verticalAlign:"middle"}):n(c,{size:"x20",username:i}),n(a,{is:"span",margin:"none",mis:4,verticalAlign:"middle",children:m})]})})}
+

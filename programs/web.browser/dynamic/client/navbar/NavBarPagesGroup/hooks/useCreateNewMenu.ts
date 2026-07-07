@@ -1,0 +1,2 @@
+function module(e,t,s){let r,i,n;s.export({useCreateNewMenu:()=>u},!0),s.link("@rocket.chat/ui-contexts",{useAtLeastOnePermission(e){r=e}},0),s.link("react-i18next",{useTranslation(e){i=e}},1),s.link("./useCreateNewItems",{useCreateNewItems(e){n=e}},2);let a=["create-c","create-p","create-d","start-discussion","start-discussion-other-user"],u=()=>{let{t:e}=i(),t=r(a),s=n();return[{title:e("Create_new"),items:s,permission:t}].filter(e=>e.permission)}}
+

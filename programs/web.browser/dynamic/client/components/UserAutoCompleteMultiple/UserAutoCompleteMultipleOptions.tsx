@@ -1,0 +1,2 @@
+function module(e,t,o){let n,l,r,i,p,u;o.export({OptionsContext:()=>c},!0),o.link("react",{createElement(e){n=e}},0),o.link("@rocket.chat/fuselage",{Options(e){l=e}},1),o.link("react",{forwardRef(e){r=e},createContext(e){i=e},useContext(e){p=e}},2),o.link("./UserAutoCompleteMultipleOption",{default(e){u=e}},3);let c=i({options:[]}),a=r(function({onSelect:e,...t},o){let{options:r}=p(c);return n(l,{...t,key:"AutocompleteOptions",options:r,onSelect:e,ref:o,renderItem:u})});o.exportDefault(a)}
+

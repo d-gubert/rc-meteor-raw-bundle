@@ -1,0 +1,2 @@
+function module(e,n,r){let l,i,a,t,o;r.link("react/jsx-runtime",{jsx(e){l=e}},0),r.link("@rocket.chat/fuselage",{Callout(e){i=e}},1),r.link("react-i18next",{useTranslation(e){a=e}},2),r.link("../../hooks/usePruneWarningMessage",{usePruneWarningMessage(e){t=e}},3),r.link("../withErrorBoundary",{withErrorBoundary(e){o=e}},4),r.exportDefault(o(({room:e})=>{let n=t(e),{t:r}=a();return l(i,{"arial-label":r("Retention_policy_warning_callout"),role:"alert","aria-live":"polite",type:"warning",children:l("div",{children:l("p",{children:n})})})}))}
+

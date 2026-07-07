@@ -1,0 +1,2 @@
+function module(e,r,t){let n,o,l,i,a;t.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){o=e},Fragment(e){l=e}},0),t.link("react",{Fragment(e){i=e}},1),t.link("../../../../../lib/rooms/roomCoordinator",{roomCoordinator(e){a=e}},2),t.exportDefault(({rooms:e})=>{let r=Object.values(e);return n(l,{children:r.map((e,t)=>{let n=a.getRouteLink(e.t,e);return o(i,{children:[o("a",{href:n||void 0,children:["#",e.fname??e.name]}),t===r.length-1?".":", "]},t)})})})}
+

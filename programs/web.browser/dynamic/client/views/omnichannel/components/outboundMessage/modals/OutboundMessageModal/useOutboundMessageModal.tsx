@@ -1,0 +1,2 @@
+function module(e,l,t){let u,a,o,s,n;t.export({useOutboundMessageModal:()=>c},!0),t.link("react/jsx-runtime",{jsx(e){u=e}},0),t.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},1),t.link("@rocket.chat/ui-contexts",{useSetModal(e){o=e}},2),t.link("react",{useMemo(e){s=e}},3),t.link("./OutboundMessageModal",{default(e){n=e}},4);let c=()=>{let e=o(),l=a(()=>e(null)),t=a(t=>{e(u(n,{defaultValues:t,onClose:l}))});return s(()=>({open:t,close:l}),[t,l])}}
+

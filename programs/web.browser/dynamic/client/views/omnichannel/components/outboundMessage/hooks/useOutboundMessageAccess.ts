@@ -1,0 +1,2 @@
+function module(e,s,n){let u,o,t;n.export({useOutboundMessageAccess:()=>a},!0),n.link("@rocket.chat/ui-contexts",{usePermission(e){u=e}},0),n.link("../../../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){o=e}},1),n.link("../../../hooks/useOmnichannelEnabled",{useOmnichannelEnabled(e){t=e}},2);let a=()=>{let e=t(),{data:s=!1}=o("livechat-enterprise"),{data:n=!1}=o("outbound-messaging"),a=u("outbound.send-messages");return!!e&&(!s||!n||a)}}
+

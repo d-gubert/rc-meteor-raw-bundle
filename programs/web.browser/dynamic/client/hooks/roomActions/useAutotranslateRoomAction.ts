@@ -1,0 +1,2 @@
+function module(t,e,o){let a,n,r,l;o.export({useAutotranslateRoomAction:()=>i},!0),o.link("@rocket.chat/ui-contexts",{useSetting(t){a=t},usePermission(t){n=t}},0),o.link("react",{lazy(t){r=t},useMemo(t){l=t}},1);let u=r(()=>o.dynamicImport("../../views/room/contextualBar/AutoTranslate")),i=()=>{let t=n("auto-translate"),e=a("AutoTranslate_Enabled",!1);return l(()=>{if(t&&e)return{id:"autotranslate",groups:["channel","group","direct","direct_multiple","team"],title:"Auto_Translate",icon:"language",tabComponent:u,order:20,full:!0,type:"customization"}},[e,t])}}
+

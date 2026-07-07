@@ -1,0 +1,2 @@
+function module(e,n,t){let o,i,r;function l(e,n){let t=async(t,l)=>{let c=await r.loadLoginService(e);if(!c)return void l?.(new o.ConfigError);let u=i._loginStyle(e,c,t);n({config:c,loginStyle:u,options:t,credentialRequestCompleteCallback:l})};return(e,n)=>{n||"function"!=typeof e?t(e,n):t({},e)}}t.export({wrapRequestCredentialFn:()=>l}),t.link("meteor/accounts-base",{Accounts(e){o=e}},0),t.link("meteor/oauth",{OAuth(e){i=e}},1),t.link("./loginServices",{loginServices(e){r=e}},2)}
+

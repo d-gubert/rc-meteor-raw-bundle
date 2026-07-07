@@ -1,0 +1,2 @@
+function module(t,e,i){let n,o;i.export({useVisitorInfo:()=>r},!0),i.link("@rocket.chat/ui-contexts",{useEndpoint(t){n=t}},0),i.link("@tanstack/react-query",{useQuery(t){o=t}},1);let r=(t,{enabled:e=!0,gcTime:i=0}={})=>{let r=n("GET","/v1/livechat/visitors.info"),{data:{visitor:u}={},...a}=o({queryKey:["/v1/livechat/visitors.info",t],queryFn:()=>r({visitorId:t}),enabled:e,gcTime:i});return{data:u,...a}}}
+

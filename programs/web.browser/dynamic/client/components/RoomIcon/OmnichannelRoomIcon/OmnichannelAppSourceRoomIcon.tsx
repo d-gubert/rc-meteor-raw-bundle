@@ -1,0 +1,2 @@
+function module(e,n,o){let i,c,t,l;o.export({OmnichannelAppSourceRoomIcon:()=>r},!0),o.link("react/jsx-runtime",{jsx(e){i=e}},0),o.link("@rocket.chat/fuselage",{Icon(e){c=e},Box(e){t=e}},1),o.link("./context/OmnichannelRoomIconContext",{useOmnichannelRoomIcon(e){l=e}},2);let r=({source:e,color:n,size:o,placement:r})=>{let s="sidebar"===r&&e.sidebarIcon||e.defaultIcon,a=l(e.id,s||"");return a?i(t,{size:o,color:n,children:i(t,{is:"svg",size:o,"aria-hidden":"true",children:i(t,{is:"use",href:`#${a}`})})}):i(c,{name:"headset",size:o,color:n})}}
+

@@ -1,0 +1,2 @@
+function module(e,o,l){let t;l.export({mapPermissionKeys:()=>r,filterPermissionKeys:()=>s},!0),l.link("@rocket.chat/string-helpers",{escapeRegExp(e){t=e}},0);let r=({t:e,permissions:o})=>o.map(({_id:o,settingId:l,group:t,section:r})=>({_id:o,i18nLabels:[t&&e(t),r&&e(r),l&&e(l),e(o)].filter(Boolean)})),s=(e,o)=>{let l=t(o).split(" ").filter(Boolean);return e.filter(({_id:e,i18nLabels:o})=>l.every(l=>e.toLocaleLowerCase().includes(l.toLocaleLowerCase())||o.join(" ").toLocaleLowerCase().includes(l.toLocaleLowerCase()))).map(({_id:e})=>e)}}
+

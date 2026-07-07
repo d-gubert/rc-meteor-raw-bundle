@@ -1,0 +1,2 @@
+function module(n,e,t){let o,l,a,i;t.link("react/jsx-runtime",{jsx(n){o=n}},0),t.link("react",{useState(n){l=n}},1),t.link("./ChannelToTeamConfirmation",{default(n){a=n}},2),t.link("./ChannelToTeamSelection",{default(n){i=n}},3);let r="confirmation";t.exportDefault(({onCancel:n,onConfirm:e})=>{let[t,f]=l("selection"),[m,c]=l();return t===r&&m?o(a,{onCancel:n,onConfirm:()=>e(m)}):o(i,{onCancel:n,onConfirm:()=>f(r),onChange:n=>{"string"==typeof n&&c(n)},teamId:m})})}
+

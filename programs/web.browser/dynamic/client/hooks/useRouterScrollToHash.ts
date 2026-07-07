@@ -1,0 +1,2 @@
+function module(e,t,r){let o,n,u,l;r.export({useRouterScrollToHash:()=>c},!0),r.link("@rocket.chat/fuselage-hooks",{usePrefersReducedMotion(e){o=e}},0),r.link("react",{useEffect(e){n=e},useRef(e){u=e},useSyncExternalStore(e){l=e}},1);let c=e=>{let t=l(e.subscribeToRouteChange,e.getLocationHash),r=o(),c=u(null);n(()=>{let e=t.slice(1);if(!e){c.current=t;return}if(t===c.current)return;c.current=t;let o=requestAnimationFrame(()=>{document.getElementById(e)?.scrollIntoView({behavior:r?"auto":"smooth",block:"start"})});return()=>cancelAnimationFrame(o)},[t,r])}}
+

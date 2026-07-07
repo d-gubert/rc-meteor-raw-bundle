@@ -1,0 +1,2 @@
+function module(e,n,t){let l,a,i,o;t.link("react/jsx-runtime",{jsx(e){l=e}},0),t.link("../../contexts/RoomsNavigationContext",{useUnreadOnlyToggle(e){a=e}},1),t.link("../SidePanel",{default(e){i=e}},2),t.link("../hooks/useChannelsChildrenList",{useChannelsChildrenList(e){o=e}},3),t.exportDefault(({parentRid:e,subscription:n})=>{let[t,s]=a(),r=o(e,t,n?.teamId);return l(i,{title:n?.fname||n?.name,currentTab:"teams",unreadOnly:t,toggleUnreadOnly:s,rooms:r})})}
+

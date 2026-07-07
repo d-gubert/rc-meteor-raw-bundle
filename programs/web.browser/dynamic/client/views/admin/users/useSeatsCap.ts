@@ -1,0 +1,2 @@
+function module(e,s,t){let a,c;t.export({useSeatsCap:()=>r},!0),t.link("@rocket.chat/ui-contexts",{useEndpoint(e){a=e}},0),t.link("@tanstack/react-query",{useQuery(e){c=e}},1);let r=()=>{let e=a("GET","/v1/licenses.maxActiveUsers"),s=c({queryKey:["/v1/licenses.maxActiveUsers"],queryFn:()=>e()});if(s.isSuccess)return{activeUsers:s.data.activeUsers,maxActiveUsers:s.data.maxActiveUsers&&s.data.maxActiveUsers>0?s.data.maxActiveUsers:1/0,reload:()=>s.refetch()}}}
+

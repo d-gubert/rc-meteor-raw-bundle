@@ -1,0 +1,2 @@
+function module(e,l,t){let i,n,r,a,s,u;t.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){n=e}},0),t.link("@rocket.chat/fuselage",{MessageGenericPreview(e){r=e}},1),t.link("react-i18next",{useTranslation(e){a=e}},2),t.link("./OEmbedPreviewContent",{default(e){s=e}},3),t.link("../../MessageCollapsible",{default(e){u=e}},4),t.exportDefault(({children:e,...l})=>{let{t}=a();return i(u,{title:t("Link_Preview"),children:n(r,{children:[e,i(s,{...l})]})})})}
+

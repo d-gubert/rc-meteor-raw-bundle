@@ -1,0 +1,2 @@
+function module(e,n,l){let t,a,i,r,s,c,u;l.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){a=e},Fragment(e){i=e}},0),l.link("@rocket.chat/ui-client",{InfoPanelLabel(e){r=e},InfoPanelText(e){s=e}},1),l.link("react-i18next",{useTranslation(e){c=e}},2),l.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){u=e}},3),l.exportDefault(({maxNumberSimultaneousChat:e=0})=>{let{t:n}=c(),{data:l=!1}=u("livechat-enterprise");return l?a(i,{children:[t(r,{children:n("Max_number_of_chats_per_agent")}),t(s,{children:e})]}):null})}
+

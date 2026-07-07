@@ -1,0 +1,2 @@
+function module(r,t,e){let o,s,n,a;e.export({useEndpointUploadMutation:()=>i},!0),e.link("@rocket.chat/ui-contexts",{useToastMessageDispatch(r){o=r},useUpload(r){s=r}},0),e.link("@tanstack/react-query",{useMutation(r){n=r}},1),e.link("i18next",{t(r){a=r}},2);let i=(r,t)=>{let e=s(r),i=o();return n({mutationFn:async r=>{let t=e(r),o=t instanceof Promise?t:t.promise,s=await o;if(!s.success){if(s.status)throw Error(s.status);if("string"==typeof s.error)throw Error(s.error);throw Error(a("FileUpload_Error"))}return s},onError:r=>{i({type:"error",message:r})},...t})}}
+

@@ -1,0 +1,2 @@
+function module(e,t,r){let a,i,n,u;r.export({useAvatarTemplate:()=>l},!0),r.link("react/jsx-runtime",{jsx(e){a=e}},0),r.link("@rocket.chat/ui-avatar",{RoomAvatar(e){i=e}},1),r.link("@rocket.chat/ui-contexts",{useUserPreference(e){n=e}},2),r.link("react",{useMemo(e){u=e}},3);let l=(e,t)=>{let r=n("sidebarViewMode"),l=n("sidebarDisplayAvatar"),s=e??r,c=t??l;return u(()=>{if(!c)return null;let e=(()=>{switch(s){case"extended":return"x36";case"medium":return"x28";default:return"x20"}})();return t=>a(i,{size:e,room:{...t,_id:t.rid||t._id,type:t.t}})},[c,s])}}
+

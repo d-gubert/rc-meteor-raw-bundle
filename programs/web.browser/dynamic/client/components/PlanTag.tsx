@@ -1,0 +1,2 @@
+function module(i,e,n){let t,l,a,r,c,o;n.link("react/jsx-runtime",{jsx(i){t=i},Fragment(i){l=i}},0),n.link("@rocket.chat/fuselage",{Box(i){a=i},Tag(i){r=i}},1),n.link("@rocket.chat/tools",{isTruthy(i){c=i}},2),n.link("@rocket.chat/ui-client",{useLicense(i){o=i}},3),n.exportDefault(function(){let i=o(),e=[null,...i.data?.tags??[],!i.isLoading&&!i.isError&&!i.data?.license&&{name:"Community"}].filter(c);return t(l,{children:e.map(({name:i})=>t(a,{marginInline:4,display:"inline-block",verticalAlign:"middle",children:t(r,{variant:"primary",children:i})},i))})})}
+

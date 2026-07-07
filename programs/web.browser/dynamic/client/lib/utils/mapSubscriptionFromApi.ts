@@ -1,0 +1,2 @@
+function module(e,t,a){a.export({mapSubscriptionFromApi:()=>n},!0);let n=({ts:e,lr:t,ls:a,_updatedAt:n,oldRoomKeys:o,suggestedOldRoomKeys:s,abacLastTimeChecked:m,...d})=>({...d,ts:new Date(e),...a&&{ls:new Date(a)},...t&&{lr:new Date(t)},_updatedAt:new Date(n),...m&&{abacLastTimeChecked:new Date(m)},...o&&{oldRoomKeys:o.map(({ts:e,...t})=>({...t,ts:new Date(e)}))},...s&&{suggestedOldRoomKeys:s.map(({ts:e,...t})=>({...t,ts:new Date(e)}))}})}
+

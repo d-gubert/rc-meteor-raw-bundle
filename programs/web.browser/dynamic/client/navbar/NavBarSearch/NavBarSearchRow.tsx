@@ -1,0 +1,2 @@
+function module(a,e,t){let r,i,o,l,c;t.link("react/jsx-runtime",{jsx(a){r=a}},0),t.link("@rocket.chat/ui-avatar",{RoomAvatar(a){i=a}},1),t.link("react",{memo(a){o=a}},2),t.link("./NavBarSearchItemWithData",{default(a){l=a}},3),t.link("./NavBarSearchUserRow",{default(a){c=a}},4),t.exportDefault(o(({room:a,onClick:e})=>{let t=r(i,{size:"x20",room:{...a,_id:a.rid||a._id,type:a.t}});return"d"!==a.t||a.u?r(l,{id:`search-${a._id}`,room:a,AvatarTemplate:t,onClick:e}):r(c,{id:`search-${a._id}`,room:a,AvatarTemplate:t,onClick:e})}))}
+

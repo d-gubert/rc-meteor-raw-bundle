@@ -1,0 +1,2 @@
+function module(t,e,r){let i,s,a;r.export({useRegistrationStatus:()=>u},!0),r.link("@rocket.chat/ui-contexts",{useEndpoint(t){i=t},usePermission(t){s=t}},0),r.link("@tanstack/react-query",{useQuery(t){a=t}},1);let u=()=>{let t=i("GET","/v1/cloud.registrationStatus"),e=s("manage-cloud"),r=a({queryKey:["getRegistrationStatus"],queryFn:()=>{if(!e)throw Error("unauthorized api call");return t()},staleTime:1/0});return{canViewRegistrationStatus:e,isRegistered:!r.isPending&&r.data?.registrationStatus?.workspaceRegistered,...r}}}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,a,u,r,c,s;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){l=e}},0),n.link("@rocket.chat/ui-client",{Page(e){a=e},PageHeader(e){u=e},PageContent(e){r=e}},1),n.link("react-i18next",{useTranslation(e){c=e}},2),n.link("./QueueListTable",{default(e){s=e}},3),n.exportDefault(()=>{let{t:e}=c();return l(a,{children:[i(u,{title:e("Livechat_Queue")}),i(r,{children:i(s,{})})]})})}
+

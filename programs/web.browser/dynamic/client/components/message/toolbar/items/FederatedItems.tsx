@@ -1,0 +1,2 @@
+function module(e,s,t){let i,n,o,a,c,l;t.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){n=e},Fragment(e){o=e}},0),t.link("./actions/QuoteMessageAction",{default(e){a=e}},1),t.link("./actions/ReactionMessageAction",{default(e){c=e}},2),t.link("./actions/ReplyInThreadMessageAction",{default(e){l=e}},3),t.exportDefault(({message:e,room:s,subscription:t})=>n(o,{children:[i(c,{message:e,room:s,subscription:t}),i(a,{message:e,subscription:t}),i(l,{message:e,room:s,subscription:t})]}))}
+

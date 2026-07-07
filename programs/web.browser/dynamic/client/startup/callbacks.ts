@@ -1,0 +1,2 @@
+function module(e,l,n){let t,o,c;n.link("@rocket.chat/ui-client",{clientCallbacks(e){t=e}},0),n.link("universal-perf-hooks",{performance(e){o=e}},1),n.link("../lib/utils/getConfig",{getConfig(e){c=e}},2),[c("debug"),c("timed-callbacks")].includes("true")&&t.setMetricsTrackers({trackCallback:({hook:e,id:l,stack:n})=>{let t=o.now();return()=>{console.log(String(o.now()-t),e,l,n?.split("\n")?.[2]?.match(/\(.+\)/)?.[0])}},trackHook:({hook:e})=>{let l=o.now();return()=>{console.log(`${e}:`,o.now()-l)}}})}
+

@@ -1,0 +1,2 @@
+function module(e,l,t){let n,i,s,u,r,a,c;t.export({EeTextInput:()=>d},!0),t.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){i=e}},0),t.link("@rocket.chat/fuselage",{TextInput(e){s=e},Field(e){u=e},FieldLabel(e){r=e},FieldRow(e){a=e}},1),t.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){c=e}},2);let d=({label:e,...l})=>{let{data:t=!1}=c("livechat-enterprise");return t?i(u,{children:[n(r,{children:e}),n(a,{children:n(s,{...l})})]}):null};t.exportDefault(d)}
+

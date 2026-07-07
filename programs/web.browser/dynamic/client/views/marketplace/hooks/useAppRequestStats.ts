@@ -1,0 +1,2 @@
+function module(e,t,s){let u,n,r;s.export({useAppRequestStats:()=>a},!0),s.link("@rocket.chat/ui-contexts",{useEndpoint(e){u=e},usePermission(e){n=e}},0),s.link("@tanstack/react-query",{useQuery(e){r=e}},1);let a=()=>{let e=n("manage-apps"),t=u("GET","/apps/app-request/stats");return r({queryKey:["app-requests-stats"],queryFn:()=>t(),select:({data:e})=>e,refetchOnWindowFocus:!1,retry:!1,enabled:e})}}
+

@@ -1,0 +1,2 @@
+function module(t,e,o){let l,n,s,i,u;o.link("react/jsx-runtime",{jsx(t){l=t}},0),o.link("@rocket.chat/ui-contexts",{useRoomToolbox(t){n=t}},1),o.link("react",{useState(t){s=t}},2),o.link("./OutlookEventsList",{default(t){i=t}},3),o.link("./OutlookSettingsList",{default(t){u=t}},4);let a="settings";o.exportDefault(()=>{let{closeTab:t}=n(),[e,o]=s("list");return e===a?l(u,{onClose:t,changeRoute:()=>o("list")}):l(i,{onClose:t,changeRoute:()=>o(a)})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,r){let s,l,a;r.export({useDropTarget:()=>o},!0),r.link("react",{useCallback(e){s=e},useMemo(e){l=e},useState(e){a=e}},0);let o=()=>{let[e,t]=a(!1),r=s(e=>{let r;e.stopPropagation(),(e.dataTransfer.types.includes("Files")||(r=e.dataTransfer).types.includes("text/uri-list")&&r.types.includes("text/html"))&&t(!0)},[]),o=s(()=>{t(!1)},[]);return{triggerProps:l(()=>({onDragEnter:r}),[r]),overlayProps:l(()=>({visible:e,onDismiss:o}),[e,o])}}}
+

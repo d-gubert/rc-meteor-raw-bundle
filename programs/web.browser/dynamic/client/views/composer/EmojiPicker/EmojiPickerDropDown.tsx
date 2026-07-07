@@ -1,0 +1,2 @@
+function module(e,t,r){let n,o,l,c,i;r.link("react/jsx-runtime",{jsx(e){n=e}},0),r.link("@rocket.chat/fuselage",{Dropdown(e){o=e}},1),r.link("@rocket.chat/ui-contexts",{useLayout(e){l=e}},2),r.link("react",{forwardRef(e){c=e}},3),r.link("./EmojiPickerDesktopDropdown",{default(e){i=e}},4);let u=c(function({children:e,reference:t},r){let{isMobile:c}=l();return n(c?o:i,{ref:r,reference:t,children:e})});r.exportDefault(u)}
+

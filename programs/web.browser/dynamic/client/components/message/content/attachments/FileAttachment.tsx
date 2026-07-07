@@ -1,0 +1,2 @@
+function module(e,t,i){let l,n,a,c,m,u,f,o;i.link("react/jsx-runtime",{jsx(e){l=e}},0),i.link("@rocket.chat/core-typings",{isFileAudioAttachment(e){n=e},isFileImageAttachment(e){a=e},isFileVideoAttachment(e){c=e}},1),i.link("./file/AudioAttachment",{default(e){m=e}},2),i.link("./file/GenericFileAttachment",{default(e){u=e}},3),i.link("./file/ImageAttachment",{default(e){f=e}},4),i.link("./file/VideoAttachment",{default(e){o=e}},5),i.exportDefault(({source:e,...t})=>a(t)?l(f,{...t}):n(t)?l(m,{...t,source:e}):c(t)?l(o,{...t}):l(u,{...t}))}
+

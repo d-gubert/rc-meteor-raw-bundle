@@ -1,0 +1,2 @@
+function module(e,l,i){let n,t,c,r,o,a,m;i.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){t=e}},0),i.link("@rocket.chat/fuselage",{Box(e){c=e},AccordionItem(e){r=e},Icon(e){o=e},FieldGroup(e){a=e}},1),i.link("react",{memo(e){m=e}},2),i.exportDefault(m(({device:e,icon:l,children:i})=>n(r,{title:t(c,{display:"flex",alignItems:"center",children:[n(o,{name:l,size:"x18"}),n(c,{fontScale:"p2m",mi:16,children:e})]}),children:n(a,{children:i})})))}
+

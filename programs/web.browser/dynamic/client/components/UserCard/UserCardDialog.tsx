@@ -1,0 +1,2 @@
+function module(e,l,r){let a,i,t,u;r.link("react/jsx-runtime",{jsx(e){a=e}},0),r.link("@react-aria/dialog",{useDialog(e){i=e}},1),r.link("@rocket.chat/fuselage",{Box(e){t=e}},2),r.link("react",{useRef(e){u=e}},3),r.exportDefault(e=>{let l=u(null),{dialogProps:r}=i(e,l);return a(t,{ref:l,minHeight:"x214","rcx-user-card":!0,bg:"surface",elevation:"2",p:24,display:"flex",borderRadius:"x4",width:"439px",...e,...r})})}
+

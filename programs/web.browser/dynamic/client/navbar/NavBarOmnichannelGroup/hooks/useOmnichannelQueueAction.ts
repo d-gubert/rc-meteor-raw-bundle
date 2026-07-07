@@ -1,0 +1,2 @@
+function module(e,n,u){let i,t,l,o;u.export({useOmnichannelQueueAction:()=>a},!0),u.link("@rocket.chat/ui-contexts",{useCurrentRoutePath(e){i=e},useRouter(e){t=e}},0),u.link("react-i18next",{useTranslation(e){l=e}},1),u.link("../../../views/omnichannel/hooks/useOmnichannelShowQueueLink",{useOmnichannelShowQueueLink(e){o=e}},2);let a=()=>{let{t:e}=l(),n=o(),u=t(),a=i();return{isEnabled:n,icon:"queue",title:e("Queue"),handleGoToQueue:()=>u.navigate("/livechat-queue"),isPressed:a?.includes("/livechat-queue")||!1}}}
+

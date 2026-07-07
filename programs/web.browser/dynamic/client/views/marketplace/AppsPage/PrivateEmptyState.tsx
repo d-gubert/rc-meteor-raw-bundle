@@ -1,0 +1,2 @@
+function module(e,t,a){let l,i,n,r,u;a.link("react/jsx-runtime",{jsx(e){l=e}},0),a.link("@rocket.chat/fuselage",{Box(e){i=e}},1),a.link("./PrivateEmptyStateDefault",{default(e){n=e}},2),a.link("./PrivateEmptyStateUpgrade",{default(e){r=e}},3),a.link("../hooks/usePrivateAppsEnabled",{usePrivateAppsEnabled(e){u=e}},4),a.exportDefault(()=>{let e=u();return l(i,{mbs:"24px",children:e?l(n,{}):l(r,{})})})}
+

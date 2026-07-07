@@ -1,0 +1,2 @@
+function module(e,t,o){let r;o.export({useUserCustomFields:()=>s},!0),o.link("@rocket.chat/ui-contexts",{useSetting(e){r=e}},0);let s=e=>{let t,o=r("Accounts_CustomFieldsToShowInUserInfo");try{t=JSON.parse(o)}catch(e){t=void 0}return t?Array.isArray(t)?t.map(t=>{if(!t)return;let[o]=Object.keys(t),[r]=Object.values(t),s=e?.[r];return{label:o,value:""!==s?s:void 0}}):void console.warn("Invalid customFieldsToShowInUserInfo value"):void 0}}
+

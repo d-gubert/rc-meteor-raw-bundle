@@ -1,0 +1,2 @@
+function module(e,t,l){let n,i,a,r,c,s,o;l.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){i=e},Fragment(e){a=e}},0),l.link("@rocket.chat/fuselage",{Box(e){r=e},Icon(e){c=e},StatusBullet(e){s=e}},1),l.link("@rocket.chat/ui-client",{TextSeparator(e){o=e}},2),l.exportDefault(({icon:e,label:t,value:l,status:u})=>n(o,{label:i(a,{children:[e&&n(c,{name:e,size:"x16",mie:4}),u&&n(r,{minWidth:"x16",display:"inline-flex",flexDirection:"row",alignItems:"flex-end",justifyContent:"center",children:n(s,{status:u})}),t&&t]}),value:l}))}
+

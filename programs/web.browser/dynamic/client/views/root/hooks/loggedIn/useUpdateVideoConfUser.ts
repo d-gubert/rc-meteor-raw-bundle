@@ -1,0 +1,2 @@
+function module(e,t,n){let o,i,u,l,a;n.export({useUpdateVideoConfUser:()=>c},!0),n.link("@rocket.chat/ui-client",{useEmbeddedLayout(e){o=e}},0),n.link("@rocket.chat/ui-contexts",{useConnectionStatus(e){i=e},useIsLoggingIn(e){u=e}},1),n.link("react",{useEffect(e){l=e}},2),n.link("../../../../lib/VideoConfManager",{VideoConfManager(e){a=e}},3);let c=e=>{let{connected:t}=i(),n=u(),c=o();l(()=>{a.updateUser(c?null:e,n,t)},[e,n,t,c])}}
+

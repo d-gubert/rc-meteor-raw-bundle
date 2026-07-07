@@ -1,0 +1,2 @@
+function module(e,t,n){let l,i,r,a,c,o,u;n.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){i=e}},0),n.link("@rocket.chat/ui-client",{Page(e){r=e},PageHeader(e){a=e},PageContent(e){c=e}},1),n.link("react-i18next",{useTranslation(e){o=e}},2),n.link("./components/SecurityLogsTable",{default(e){u=e}},3),n.exportDefault(()=>{let{t:e}=o();return i(r,{children:[l(a,{title:e("Security_logs")}),l(c,{children:l(u,{})})]})})}
+

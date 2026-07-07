@@ -1,0 +1,2 @@
+function module(e,n,i){let t,r,l,c;i.link("react/jsx-runtime",{jsx(e){t=e}},0),i.link("@rocket.chat/fuselage",{Box(e){r=e}},1),i.link("@rocket.chat/ui-client",{GenericModal(e){l=e}},2),i.link("react-i18next",{useTranslation(e){c=e}},3),i.exportDefault(({onConfirm:e,onClose:n,roomType:i})=>{let{t:o}=c();return t(l,{icon:"key",title:o("E2E_enable_encryption"),variant:"warning",confirmText:o("E2E_enable_encryption"),onConfirm:e,onCancel:n,children:t(r,{mbe:16,is:"p",children:o("E2E_enable_encryption_description",{roomType:i})})})})}
+

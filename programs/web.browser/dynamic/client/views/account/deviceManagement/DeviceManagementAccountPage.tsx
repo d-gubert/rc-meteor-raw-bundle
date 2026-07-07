@@ -1,0 +1,2 @@
+function module(e,t,n){let a,i,l,c,r,u,o;n.link("react/jsx-runtime",{jsx(e){a=e},jsxs(e){i=e}},0),n.link("@rocket.chat/ui-client",{Page(e){l=e},PageHeader(e){c=e},PageContent(e){r=e}},1),n.link("react-i18next",{useTranslation(e){u=e}},2),n.link("./DeviceManagementAccountTable",{default(e){o=e}},3),n.exportDefault(()=>{let{t:e}=u();return i(l,{children:[a(c,{title:e("Manage_Devices")}),a(r,{children:a(o,{})})]})})}
+

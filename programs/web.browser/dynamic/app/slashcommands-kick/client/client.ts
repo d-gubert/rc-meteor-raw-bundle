@@ -1,0 +1,2 @@
+function module(e,i,r){let l,m,s;r.link("../../../client/lib/queryClient",{queryClient(e){l=e}},0),r.link("../../../client/lib/queryKeys",{roomsQueryKeys(e){m=e}},1),r.link("../../utils/client/slashCommand",{slashCommands(e){s=e}},2),s.add({command:"kick",callback({params:e}){let i=e.trim();if(""!==i)return i.replace("@","")},options:{description:"Remove_someone_from_room",params:"@username",permission:"remove-user"},result:(e,i,r)=>{e||l.invalidateQueries({queryKey:[...m.room(r.msg.rid),"members"]})}})}
+

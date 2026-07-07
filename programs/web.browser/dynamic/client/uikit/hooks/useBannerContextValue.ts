@@ -1,0 +1,2 @@
+function module(e,t,i){let a;i.export({useBannerContextValue:()=>n},!0),i.link("./useUiKitActionManager",{useUiKitActionManager(e){a=e}},0);let n=({view:e,values:t})=>{let i=a();return{action:async({appId:t,viewId:a,actionId:n,blockId:o,value:d})=>{t&&a&&(await i.emitInteraction(t,{type:"blockAction",actionId:n,container:{type:"view",id:a},payload:{blockId:o,value:d}}),i.disposeView(e.viewId))},updateState:()=>void 0,appId:e.appId,viewId:e.viewId,values:t}}}
+

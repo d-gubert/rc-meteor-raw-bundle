@@ -1,0 +1,2 @@
+function module(i,e,t){let a,n;t.export({useNotificationPermission:()=>o},!0),t.link("@rocket.chat/fuselage-hooks",{useStableCallback(i){a=i}},0),t.link("../../../lib/notificationManager",{notificationManager(i){n=i}},1);let o=()=>{let i=a(async()=>{let i=await Notification.requestPermission();n.allowed="granted"===i,n.emit("change");let e=await navigator.permissions.query({name:"notifications"});e.onchange=()=>{n.allowed="granted"===e.state,n.emit("change")}});"Notification"in window&&i()}}
+

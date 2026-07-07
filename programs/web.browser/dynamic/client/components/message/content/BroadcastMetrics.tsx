@@ -1,0 +1,2 @@
+function module(e,t,a){let l,s,n,i,r,c;a.link("react/jsx-runtime",{jsx(e){l=e}},0),a.link("@rocket.chat/fuselage",{MessageBlock(e){s=e},MessageMetrics(e){n=e},MessageMetricsReply(e){i=e}},1),a.link("react-i18next",{useTranslation(e){r=e}},2),a.link("../../../views/room/contexts/ChatContext",{useChat(e){c=e}},3),a.exportDefault(({username:e,message:t})=>{let{t:a}=r(),o=c();return l(s,{children:l(n,{children:l(i,{"data-username":e,"data-mid":t._id,onClick:()=>{o?.flows.replyBroadcast(t)},children:a("Reply")})})})})}
+

@@ -1,0 +1,2 @@
+function module(e,a,t){t.export({sortWebdavNodes:()=>s},!0);let s=(e,a,t)=>("desc"===t?("name"===a&&e.sort((e,a)=>a.basename.localeCompare(e.basename)),"size"===a&&e.sort((e,a)=>a.size-e.size),"date"===a&&e.sort((e,a)=>new Date(a.lastmod).getTime()-new Date(e.lastmod).getTime())):("name"===a&&e.sort((e,a)=>e.basename.localeCompare(a.basename)),"size"===a&&e.sort((e,a)=>e.size-a.size),"date"===a&&e.sort((e,a)=>new Date(e.lastmod).getTime()-new Date(a.lastmod).getTime())),e)}
+

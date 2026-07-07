@@ -1,0 +1,2 @@
+function module(e,t,n){let o,l,r,a;n.link("react/jsx-runtime",{jsx(e){o=e}},0),n.link("@rocket.chat/fuselage",{Select(e){l=e}},1),n.link("react",{useMemo(e){r=e}},2),n.link("../../../../../lib/formatPhoneNumber",{formatPhoneNumber(e){a=e}},3),n.exportDefault(({provider:e,value:t,onChange:n,...u})=>{let i=r(()=>e?Object.keys(e.templates).map(t=>"phone"===e.providerType?[t,a(t)]:[t,t]):[],[e]);return o(l,{...u,value:t,options:i,onChange:n})})}
+

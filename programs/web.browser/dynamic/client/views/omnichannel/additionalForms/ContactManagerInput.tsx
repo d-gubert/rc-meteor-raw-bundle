@@ -1,0 +1,2 @@
+function module(e,t,n){let l,o,u;n.link("react/jsx-runtime",{jsx(e){l=e}},0),n.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){o=e}},1),n.link("../components/AutoCompleteAgent",{default(e){u=e}},2),n.exportDefault(({value:e,onChange:t})=>{let{data:n=!1}=o("livechat-enterprise");return n?l(u,{haveNoAgentsSelectedOption:!0,value:e,onChange:e=>{if("no-agent-selected"===e)return t("");t(e)}}):null})}
+

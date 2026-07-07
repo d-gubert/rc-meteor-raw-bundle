@@ -1,0 +1,2 @@
+function module(t,s,e){let a;e.export({getUserStatusInitialValues:()=>u},!0),e.link("@rocket.chat/core-typings",{UserStatus(t){a=t}},0);let u=(t,s)=>{let e=t?.statusExpiresAt&&new Date(t.statusExpiresAt)>new Date?new Date(t.statusExpiresAt):null,u=e??new Date;return{statusText:t?.statusText??s??"",statusType:t?.status===a.AWAY?t?.statusDefault??a.ONLINE:t?.status??a.ONLINE,statusDuration:e?"custom":"",statusCustomDate:u.toLocaleDateString("en-CA"),statusCustomTime:u.toTimeString().slice(0,5)}}}
+

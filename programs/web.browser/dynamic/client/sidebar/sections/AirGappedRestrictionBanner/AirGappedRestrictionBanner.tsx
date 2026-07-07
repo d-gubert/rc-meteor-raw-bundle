@@ -1,0 +1,2 @@
+function module(e,n,r){let i,t,l,a,o;r.link("react/jsx-runtime",{jsx(e){i=e}},0),r.link("@rocket.chat/fuselage",{SidebarV2Banner(e){t=e}},1),r.link("react-i18next",{useTranslation(e){l=e}},2),r.link("./AirGappedRestrictionWarning",{default(e){a=e}},3),r.link("../../../lib/links",{links(e){o=e}},4),r.exportDefault(({isRestricted:e,remainingDays:n})=>{let{t:r}=l();return i(t,{title:i(a,{isRestricted:e,remainingDays:n}),linkText:r("Learn_more"),linkProps:{target:"_blank",rel:"noopener noreferrer",href:o.go.airgappedRestriction}})})}
+

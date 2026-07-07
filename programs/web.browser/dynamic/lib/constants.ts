@@ -1,0 +1,2 @@
+function module(_,E,T){T.export({NOTIFICATION_ATTACHMENT_COLOR:()=>A,MAX_MULTIPLE_UPLOADED_FILES:()=>S,MAX_CUSTOM_SOUND_SIZE_BYTES:()=>M,CUSTOM_SOUND_ALLOWED_MIME_TYPES:()=>O,MESSAGE_MAX_PARSE_LENGTH_DEFAULT:()=>L},!0);let A="#FD745E",S=10,M=5242880,O=["audio/mpeg","audio/mp3","audio/wav","audio/x-wav"],L=0}
+

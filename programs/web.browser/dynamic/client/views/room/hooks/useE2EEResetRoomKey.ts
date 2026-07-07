@@ -1,0 +1,2 @@
+function module(e,t,o){let r,n,a;o.export({useE2EEResetRoomKey:()=>i},!0),o.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e}},0),o.link("@tanstack/react-query",{useMutation(e){n=e}},1),o.link("../../../lib/e2ee",{e2e(e){a=e}},2);let i=e=>{let t=r("POST","/v1/e2e.resetRoomKey");return n({mutationFn:async({roomId:e})=>{let o=await a.getInstanceByRoomId(e);if(!o)throw Error("Cannot reset room key");let{e2eKey:r,e2eKeyId:n}=await o.resetRoomKey()??{};if(!r||!n)throw Error("Cannot reset room key");try{await t({rid:e,e2eKeyId:n,e2eKey:r})}catch(e){throw e}},...e})}}
+

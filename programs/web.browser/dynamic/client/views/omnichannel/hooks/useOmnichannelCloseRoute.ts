@@ -1,0 +1,2 @@
+function module(e,n,t){let o,r,i,a;t.export({useOmnichannelCloseRoute:()=>l},!0),t.link("@rocket.chat/ui-contexts",{useRouter(e){o=e},useUserPreference(e){r=e}},0),t.link("react",{useCallback(e){i=e}},1),t.link("../directory/hooks/useOmnichannelDirectoryRouter",{useOmnichannelDirectoryRouter(e){a=e}},2);let l=()=>{let e=r("omnichannelHideConversationAfterClosing")??!0,n=o(),t=a();return{navigateHome:i(()=>{e&&(t.getRouteName()?t.navigate():n.navigate({name:"home"}))},[e,t,n])}}}
+

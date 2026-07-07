@@ -1,0 +1,2 @@
+function module(e,n,i){let t,l,s,a,r,c,g,o;i.export({findParentMessage:()=>u},!0),i.link("../../../client/lib/utils/callWithErrorHandling",{callWithErrorHandling(e){t=e}},0),i.link("../../../client/stores",{Messages(e){l=e}},1),i.link("../../../lib/utils/highOrderFunctions",{withDebouncing(e){s=e}},2);let u=(r=[],c=new Promise(e=>{a=e}),g=s({wait:500})(async()=>{let e=[...r];r.length=0,a(t("getMessages",e)),c=new Promise(e=>{a=e})}),o=async e=>(g(),(await c).find(({_id:n})=>n===e)),async e=>{let n=l.state.get(e);return n||(-1===r.indexOf(e)&&r.push(e),o(e))})}
+

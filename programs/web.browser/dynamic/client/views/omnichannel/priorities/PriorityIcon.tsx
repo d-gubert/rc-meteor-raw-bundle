@@ -1,0 +1,2 @@
+function module(e,n,i){let o,l,t;i.export({PriorityIcon:()=>r},!0),i.link("react/jsx-runtime",{jsx(e){o=e}},0),i.link("@rocket.chat/fuselage",{Icon(e){l=e}},1),i.link("../hooks/useOmnichannelPrioritiesConfig",{useOmnichannelPrioritiesConfig(e){t=e}},2);let r=({level:e,size:n=20,showUnprioritized:i=!1,...r})=>{let c=t(e,i);return c?o(l,{...r,name:c.iconName,color:c.color,size:n,title:c.name}):null}}
+

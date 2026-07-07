@@ -1,0 +1,2 @@
+function module(e,t,l){let n,r,i,a,o;l.export({BubbleDate:()=>s},!0),l.link("react/jsx-runtime",{jsx(e){n=e}},0),l.link("@rocket.chat/fuselage",{Box(e){r=e},Bubble(e){i=e}},1),l.link("react",{forwardRef(e){a=e}},2),l.link("../../../hooks/useFormatDate",{useFormatDate(e){o=e}},3);let s=a(function({bubbleDate:e,showBubble:t,bubbleDateStyle:l,bubbleDateClassName:a},s){let c=o();return n(r,{ref:s,position:"relative",display:"flex",justifyContent:"center",children:n(r,{className:[a,t&&"bubble-visible"],style:l,children:e&&n(i,{small:!0,secondary:!0,children:c(e)})})})})}
+

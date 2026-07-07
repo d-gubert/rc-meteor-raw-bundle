@@ -1,0 +1,2 @@
+function module(t,e,n){let l,a,o,r,i,u,c,C,x;n.link("react/jsx-runtime",{jsx(t){l=t},jsxs(t){a=t}},0),n.link("@rocket.chat/ui-client",{ContextualbarHeader(t){o=t},ContextualbarIcon(t){r=t},ContextualbarTitle(t){i=t},ContextualbarClose(t){u=t},ContextualbarEmptyContent(t){c=t},ContextualbarDialog(t){C=t}},1),n.link("react-i18next",{useTranslation(t){x=t}},2),n.exportDefault(({onClose:t})=>{let{t:e}=x();return a(C,{onClose:t,children:[a(o,{children:[l(r,{name:"user"}),l(i,{children:e("Contact")}),l(u,{onClick:t})]}),l(c,{icon:"user",title:e("Contact_not_found")})]})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let a,l,o,i,r,c,s;n.link("react/jsx-runtime",{jsx(e){a=e},jsxs(e){l=e}},0),n.link("@rocket.chat/fuselage",{Box(e){o=e},Icon(e){i=e}},1),n.link("react-i18next",{useTranslation(e){r=e}},2),n.link("../FeatureUsageCard",{default(e){c=e}},3),n.link("../FeatureUsageCardBody",{default(e){s=e}},4),n.exportDefault(({macsCount:e})=>{let{t}=r();return a(c,{card:{title:t("Monthly_active_contacts"),infoText:t("CountMAC_InfoText")},children:a(s,{children:l(o,{fontScale:"h1",children:[a(i,{color:"font-annotation",name:"headset",size:40,mie:4}),e]})})})})}
+

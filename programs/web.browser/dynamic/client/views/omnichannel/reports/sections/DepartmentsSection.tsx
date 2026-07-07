@@ -1,0 +1,2 @@
+function module(t,i,e){let o,n,a,r,l;e.export({DepartmentsSection:()=>s},!0),e.link("react/jsx-runtime",{jsx(t){o=t}},0),e.link("../components",{BarChart(t){n=t},ReportCard(t){a=t}},1),e.link("../hooks",{useDepartmentsSection(t){r=t}},2),e.link("../utils/ellipsis",{ellipsis(t){l=t}},3);let s=()=>{let{data:t,...i}=r();return o(a,{...i,children:o(n,{data:t,direction:"horizontal",height:360,margins:{left:92,top:30,right:8},axis:{axisLeft:{tickSize:0,tickRotation:0,format:t=>l(t,10)},axisTop:{tickSize:0,tickRotation:0,tickValues:4,format:t=>l(t,10)}}})})}}
+

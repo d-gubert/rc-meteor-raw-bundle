@@ -1,0 +1,2 @@
+function module(e,r,l){let d,n,a,i,t,c,o;l.link("react/jsx-runtime",{jsx(e){d=e},jsxs(e){n=e}},0),l.link("@rocket.chat/fuselage",{Box(e){a=e},Card(e){i=e},CardTitle(e){t=e},CardBody(e){c=e}},1),l.link("./EngagementDashboardCardErrorBoundary",{default(e){o=e}},2),l.exportDefault(({children:e,title:r})=>d(a,{mb:16,children:n(i,{children:[r&&d(t,{children:r}),d(c,{children:d(o,{children:d(a,{w:"full",children:e})})})]})}))}
+

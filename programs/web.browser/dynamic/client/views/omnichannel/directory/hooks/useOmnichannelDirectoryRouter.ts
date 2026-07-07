@@ -1,0 +1,2 @@
+function module(e,t,n){let r,a;n.export({useOmnichannelDirectoryRouter:()=>u},!0),n.link("@rocket.chat/ui-contexts",{useRouter(e){r=e}},0),n.link("react",{useCallback(e){a=e}},1);let u=()=>{let e=r(),t=e.getRouteName(),n="omnichannel-directory"===t||"omnichannel-current-chats"===t,u=a((r,a)=>{if(t&&n)return e.navigate({name:t,params:r,search:a})},[n,t,e]),c=a(()=>{if(t&&n)return t},[t,n]);return{...e,navigate:u,getRouteName:c}}}
+

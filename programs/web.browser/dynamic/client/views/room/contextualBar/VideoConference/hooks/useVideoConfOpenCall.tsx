@@ -1,0 +1,2 @@
+function module(e,n,o){let t,l,i,a;o.export({useVideoConfOpenCall:()=>r},!0),o.link("react/jsx-runtime",{jsx(e){t=e}},0),o.link("@rocket.chat/ui-contexts",{useSetModal(e){l=e}},1),o.link("react",{useCallback(e){i=e}},2),o.link("../VideoConfBlockModal",{default(e){a=e}},3);let r=()=>{let e=l();return i((n,o)=>{let l=window.RocketChatDesktop;if(!l?.openInternalVideoChatWindow){let o=()=>window.open(n);if(null!==o())return;e(t(a,{onClose:()=>e(null),onConfirm:o}));return}l.openInternalVideoChatWindow(n,{providerName:o})},[e])}}
+

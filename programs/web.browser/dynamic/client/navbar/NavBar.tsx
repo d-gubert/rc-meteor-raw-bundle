@@ -1,0 +1,2 @@
+function module(a,e,t){let l,n,r,i,o,c,s;t.link("react/jsx-runtime",{jsx(a){l=a},jsxs(a){n=a}},0),t.link("@rocket.chat/fuselage",{NavBar(a){r=a}},1),t.link("@rocket.chat/ui-contexts",{useLayout(a){i=a}},2),t.link("./NavBarControls/NavBarControlsSection",{default(a){o=a}},3),t.link("./NavBarNavigation",{default(a){c=a}},4),t.link("./NavBarPagesSection",{default(a){s=a}},5),t.exportDefault(()=>{let{navbar:a}=i();return n(r,{"aria-label":"header",children:[!a.searchExpanded&&l(s,{}),l(c,{}),!a.searchExpanded&&l(o,{})]})})}
+

@@ -1,0 +1,2 @@
+function module(e,i,n){let a,t,c,o,r;n.link("react/jsx-runtime",{jsx(e){a=e}},0),n.link("@rocket.chat/fuselage",{Icon(e){t=e},Tag(e){c=e}},1),n.link("react-i18next",{useTranslation(e){o=e}},2),n.link("../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){r=e}},3),n.exportDefault(({verified:e,onClick:i})=>{let{t:n}=o(),{data:s=!1}=r("contact-id-verification"),l=s&&e;return a(c,{variant:l?"primary":void 0,onClick:!l&&i?i:void 0,icon:a(t,{size:"x12",mie:4,name:l?"success-circle":"question-mark"}),children:n(l?"Verified":"Unverified")})})}
+

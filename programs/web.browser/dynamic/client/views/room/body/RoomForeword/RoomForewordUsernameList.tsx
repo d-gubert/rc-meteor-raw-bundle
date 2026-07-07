@@ -1,0 +1,2 @@
+function module(e,o,r){let n,i,t,a;r.link("react/jsx-runtime",{jsx(e){n=e}},0),r.link("@rocket.chat/fuselage",{Margins(e){i=e}},1),r.link("./RoomForewordUsernameListItem",{default(e){t=e}},2),r.link("../../../../lib/rooms/roomCoordinator",{roomCoordinator(e){a=e}},3),r.exportDefault(({usernames:e})=>n(i,{inline:4,children:e.map(e=>n(t,{username:e,href:a.getRouteLink("d",{name:e})||void 0},e))}))}
+

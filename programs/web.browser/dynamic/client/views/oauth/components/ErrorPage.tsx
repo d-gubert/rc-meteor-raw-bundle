@@ -1,0 +1,2 @@
+function module(e,t,r){let n,a,i,l,s,o,c,u,d;r.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){a=e}},0),r.link("@rocket.chat/fuselage",{States(e){i=e},StatesIcon(e){l=e},StatesSubtitle(e){s=e},StatesTitle(e){o=e}},1),r.link("react-i18next",{useTranslation(e){c=e}},2),r.link("./Layout",{default(e){u=e}},3),r.link("../../../lib/errorHandling",{getErrorMessage(e){d=e}},4),r.exportDefault(({error:e})=>{let{t}=c();return n(u,{children:a(i,{children:[n(l,{name:"warning",variation:"danger"}),n(o,{children:t("core.Error")}),n(s,{children:d(e)})]})})})}
+

@@ -1,0 +1,2 @@
+function module(i,t,e){let o,n;e.export({useTranscriptQuickAction:()=>r},!0),e.link("react",{useMemo(i){o=i}},0),e.link("../../views/room/lib/quickActions",{QuickActionsEnum(i){n=i}},1);let r=()=>o(()=>({groups:["live"],id:n.Transcript,title:"Send_transcript",icon:"mail-arrow-top-right",order:3,options:[{label:"Send_via_email",id:n.TranscriptEmail},{label:"Export_as_PDF",id:n.TranscriptPDF,validate:i=>({tooltip:"Export_enabled_at_the_end_of_the_conversation",value:!i?.open})}]}),[])}
+

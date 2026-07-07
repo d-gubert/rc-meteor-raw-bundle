@@ -1,0 +1,2 @@
+function module(e,s,t){let n,o,r,a,u;t.export({useResetE2EPasswordMutation:()=>c},!0),t.link("@rocket.chat/ui-contexts",{useLogout(e){n=e},useEndpoint(e){o=e},useToastMessageDispatch(e){r=e}},0),t.link("@tanstack/react-query",{useMutation(e){a=e}},1),t.link("react-i18next",{useTranslation(e){u=e}},2);let c=({options:e}={})=>{let{t:s}=u(),t=n(),c=o("POST","/v1/users.resetE2EKey"),i=r();return a({mutationFn:async()=>c({}),onSuccess:()=>{i({type:"success",message:s("E2EE_password_reset")}),t()},onError:e=>{i({type:"error",message:e})},...e})}}
+

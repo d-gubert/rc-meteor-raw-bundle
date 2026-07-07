@@ -1,0 +1,2 @@
+function module(e,a,n){let l,t,i,r,u,c,m;n.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){t=e}},0),n.link("@rocket.chat/fuselage",{NavBarGroup(e){i=e}},1),n.link("react-i18next",{useTranslation(e){r=e}},2),n.link("./NavBarItemOmnichannelContact",{default(e){u=e}},3),n.link("./NavBarItemOmnichannelLivechatToggle",{default(e){c=e}},4),n.link("./NavBarItemOmnichannelQueue",{default(e){m=e}},5),n.exportDefault(()=>{let{t:e}=r();return t(i,{"aria-label":e("Omnichannel"),children:[l(m,{}),l(u,{}),l(c,{})]})})}
+

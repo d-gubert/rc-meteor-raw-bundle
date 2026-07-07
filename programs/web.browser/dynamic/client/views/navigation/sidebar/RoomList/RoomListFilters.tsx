@@ -1,0 +1,2 @@
+function module(e,l,n){let i,t,a,r,c,o,u;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){t=e}},0),n.link("@rocket.chat/fuselage",{Box(e){a=e}},1),n.link("react",{forwardRef(e){r=e}},2),n.link("./OmnichannelFilters",{default(e){c=e}},3),n.link("./TeamCollabFilters",{default(e){o=e}},4),n.link("../../../omnichannel/hooks/useOmnichannelEnabled",{useOmnichannelEnabled(e){u=e}},5);let f=r(function(e,l){let n=u();return t(a,{ref:l,display:"flex",flexDirection:"column",children:[i(o,{}),n&&i(c,{})]})});n.exportDefault(f)}
+

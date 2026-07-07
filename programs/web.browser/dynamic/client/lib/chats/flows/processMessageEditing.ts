@@ -1,0 +1,2 @@
+function module(e,t,s){let a,r;s.export({processMessageEditing:()=>n},!0),s.link("@rocket.chat/message-types",{MessageTypes(e){a=e}},0),s.link("../../toast",{dispatchToastMessage(e){r=e}},1);let n=async(e,t,s)=>{let n=e.currentEditingMessage.getMID();if(!n||a.isSystemMessage(t)||!t.msg&&!t.attachments?.length&&!t.content)return!1;try{e.composer?.clear(),await e.data.updateMessage({...t,_id:n},s)}catch(e){r({type:"error",message:e})}return e.currentEditingMessage.stop(),!0}}
+

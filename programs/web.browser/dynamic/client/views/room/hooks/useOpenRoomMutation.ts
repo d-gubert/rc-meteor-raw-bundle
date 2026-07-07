@@ -1,0 +1,2 @@
+function module(t,n,e){let o,u,i;e.export({useOpenRoomMutation:()=>a},!0),e.link("@rocket.chat/ui-contexts",{useEndpoint(t){o=t}},0),e.link("@tanstack/react-query",{useMutation(t){u=t}},1),e.link("../../../lib/mutationEffects/updateSubscription",{updateSubscription(t){i=t}},2);let a=()=>{let t=o("POST","/v1/rooms.open");return u({mutationFn:async({roomId:n,userId:e})=>(await t({roomId:n}),{userId:e,roomId:n}),onMutate:async({roomId:t,userId:n})=>i(t,n,{open:!0}),onError:async(t,{roomId:n,userId:e},o)=>{if(!o)return;let{open:u}=o;i(n,e,{open:u})}})}}
+

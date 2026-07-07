@@ -1,0 +1,2 @@
+function module(e,t,r){let n,l,u,i;r.link("react/jsx-runtime",{jsx(e){n=e}},0),r.link("@rocket.chat/fuselage",{Box(e){l=e}},1),r.link("react",{useEffect(e){u=e},useRef(e){i=e}},2),r.exportDefault(({loadMore:e,...t})=>{let r=i(null);return u(()=>{let t=r.current;if(!t)return;let n=new IntersectionObserver(t=>{t[0].isIntersecting&&e()},{root:null,threshold:.1});return n.observe(t),()=>n.disconnect()},[e]),n(l,{width:5,height:5,ref:r,...t})})}
+

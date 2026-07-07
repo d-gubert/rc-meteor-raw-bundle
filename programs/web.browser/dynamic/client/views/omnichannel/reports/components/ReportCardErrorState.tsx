@@ -1,0 +1,2 @@
+function module(t,e,n){let i,r,l,a,c,o,s,h;n.export({ReportCardErrorState:()=>d},!0),n.link("react/jsx-runtime",{jsx(t){i=t},jsxs(t){r=t}},0),n.link("@rocket.chat/fuselage",{States(t){l=t},StatesAction(t){a=t},StatesActions(t){c=t},StatesIcon(t){o=t},StatesTitle(t){s=t}},1),n.link("react-i18next",{useTranslation(t){h=t}},2);let d=({onRetry:t})=>{let{t:e}=h();return r(l,{width:"100%",height:"100%",children:[i(o,{name:"circle-exclamation"}),i(s,{children:e("Something_went_wrong")}),i(c,{children:i(a,{onClick:t,children:e("Retry")})})]})}}
+

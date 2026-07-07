@@ -1,0 +1,2 @@
+function module(t,e,n){let o,i,a,c;n.link("react/jsx-runtime",{jsx(t){o=t}},0),n.link("@rocket.chat/fuselage",{Box(t){i=t}},1),n.link("@rocket.chat/ui-client",{ExternalLink(t){a=t}},2),n.link("react-i18next",{Trans(t){c=t}},3),n.exportDefault(()=>o(i,{pb:20,fontScale:"h4",children:o(c,{i18nKey:"additional_integrations_Bots",components:{a:o(a,{to:"https://github.com/RocketChat/hubot-rocketchat"})}})},"bots"))}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,c;n.export({useIdleActiveEvents:()=>d},!0),n.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){i=e}},0),n.link("react",{useEffect(e){l=e}},1),n.link("./useIdleDetection",{useIdleDetection(e){c=e}},2);let d=({id:e,time:t,awayOnWindowBlur:n},d,o)=>{let s=i(d),u=i(o||(()=>void 0));l(()=>(document.addEventListener(`${e}_idle`,s),o&&document.addEventListener(`${e}_active`,u),()=>{document.removeEventListener(`${e}_idle`,s),document.removeEventListener(`${e}_active`,u)}),[e,o,u,s]),c({id:e,time:t,awayOnWindowBlur:n})}}
+

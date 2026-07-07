@@ -1,0 +1,2 @@
+function module(e,o,t){let n,i,s;t.export({useShowMessageReactionsAction:()=>a},!0),t.link("react/jsx-runtime",{jsx(e){n=e}},0),t.link("@rocket.chat/ui-contexts",{useSetModal(e){i=e}},1),t.link("../../../views/room/modals/ReactionListModal",{default(e){s=e}},2);let a=e=>{let o=i();return e.reactions?{id:"reaction-list",icon:"emoji",label:"Reactions",context:["message","message-mobile","threads","videoconf","videoconf-threads","federated"],type:"interaction",action(){o(n(s,{reactions:e.reactions??{},onClose:()=>{o(null)}}))},order:9,group:"menu"}:null}}
+

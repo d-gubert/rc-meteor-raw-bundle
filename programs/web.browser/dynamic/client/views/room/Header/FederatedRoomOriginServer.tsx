@@ -1,0 +1,2 @@
+function module(e,a,n){let i,r,t,l,o;n.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){r=e}},0),n.link("@rocket.chat/ui-client",{HeaderTag(e){t=e},HeaderTagIcon(e){l=e}},1),n.link("react",{useMemo(e){o=e}},2),n.exportDefault(({room:e})=>{let a=o(()=>e.federationOriginalName?.split(":")[1],[e.federationOriginalName]);return a?r(t,{"data-qa":"federated-origin-server-name",children:[i(l,{icon:{name:"globe"}}),a]}):null})}
+

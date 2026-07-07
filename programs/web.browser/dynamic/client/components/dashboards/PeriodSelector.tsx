@@ -1,0 +1,2 @@
+function module(e,l,t){let a,n,i,r,o;t.link("react/jsx-runtime",{jsx(e){a=e}},0),t.link("@rocket.chat/fuselage",{Select(e){n=e}},1),t.link("react",{useMemo(e){i=e}},2),t.link("react-i18next",{useTranslation(e){r=e}},3),t.link("./periods",{getPeriod(e){o=e}},4),t.exportDefault(({periods:e,value:l,name:t,onChange:u})=>{let{t:c}=r(),s=i(()=>e.map(e=>[e,c(...o(e).label)]),[e,c]);return a(n,{name:t,options:s,value:l,onChange:e=>u(e),"aria-label":c("Select_period")})})}
+

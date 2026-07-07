@@ -1,0 +1,2 @@
+function module(e,s,i){let t,l,o;i.export({useValidCustomFields:()=>u},!0),i.link("@rocket.chat/ui-contexts",{usePermission(e){t=e}},0),i.link("react",{useMemo(e){l=e}},1),i.link("../../hooks/useCustomFieldsQuery",{useCustomFieldsQuery(e){o=e}},2);let u=(e,s)=>{let{data:i,isError:u}=o(),r=t("view-livechat-room-customfields");return l(()=>r&&e&&i?.customFields&&!u?Object.entries(e).filter(([e,t])=>{var l;let o;return l=i?.customFields,o=l?.find(({_id:s})=>s===e),o?.visibility==="visible"&&o?.scope===s&&t}):[],[r,e,i?.customFields,u,s])}}
+

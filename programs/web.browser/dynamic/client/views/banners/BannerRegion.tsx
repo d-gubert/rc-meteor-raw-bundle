@@ -1,0 +1,2 @@
+function module(n,e,r){let i,t,l,a,o,s,u;r.link("react/jsx-runtime",{jsx(n){i=n}},0),r.link("react",{useSyncExternalStore(n){t=n}},1),r.link("./LegacyBanner",{default(n){l=n}},2),r.link("./UiKitBanner",{default(n){a=n}},3),r.link("./hooks/useUserBanners",{useUserBanners(n){o=n}},4),r.link("../../components/withErrorBoundary",{withErrorBoundary(n){s=n}},5),r.link("../../lib/banners",{"*"(n){u=n}},6),r.exportDefault(s(()=>{let n=t(...u.firstSubscription);return(o(),n)?u.isLegacyPayload(n)?i(l,{config:n}):i(a,{initialView:n},n.viewId):null}))}
+

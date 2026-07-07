@@ -1,0 +1,2 @@
+function module(e,r,t){let n,o,i,c;t.link("react/jsx-runtime",{jsx(e){n=e}},0),t.link("@rocket.chat/ui-contexts",{useRouteParameter(e){o=e}},1),t.link("react-i18next",{useTranslation(e){i=e}},2),t.link("./components/ErrorPage",{default(e){c=e}},3),t.exportDefault(()=>{let e=o("error"),{t:r}=i();switch(e){case"404":return n(c,{error:r("core.Invalid_OAuth_client")});case"invalid_redirect_uri":return n(c,{error:r("core.Redirect_URL_does_not_match")});default:return n(c,{error:r("core.Error_something_went_wrong")})}})}
+

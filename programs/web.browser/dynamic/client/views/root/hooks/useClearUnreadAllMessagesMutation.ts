@@ -1,0 +1,2 @@
+function module(e,t,r){let a,s,n;r.export({useClearUnreadAllMessagesMutation:()=>i},!0),r.link("@rocket.chat/ui-contexts",{useEndpoint(e){a=e}},0),r.link("@tanstack/react-query",{useMutation(e){s=e}},1),r.link("../../../stores",{Subscriptions(e){n=e}},2);let i=e=>{let t=a("POST","/v1/subscriptions.read");return s({mutationFn:async()=>{let e=n.state.filter(e=>e.open).map(e=>e.alert||e.unread>0?t({rid:e.rid,readThreads:!0}):Promise.resolve());await Promise.all(e)},...e})}}
+

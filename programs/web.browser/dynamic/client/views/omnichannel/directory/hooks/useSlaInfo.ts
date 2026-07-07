@@ -1,0 +1,2 @@
+function module(e,t,l){let a,s,n;l.export({useSlaInfo:()=>u},!0),l.link("@rocket.chat/ui-contexts",{useEndpoint(e){a=e}},0),l.link("@tanstack/react-query",{useQuery(e){s=e}},1),l.link("../../../../hooks/useHasLicenseModule",{useHasLicenseModule(e){n=e}},2);let u=e=>{let{data:t=!1}=n("livechat-enterprise"),l=a("GET","/v1/livechat/sla/:slaId",{slaId:e});return s({queryKey:["/v1/livechat/sla/:slaId",e],queryFn:()=>l(),enabled:t&&!!e})}}
+

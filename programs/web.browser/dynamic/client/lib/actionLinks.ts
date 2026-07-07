@@ -1,0 +1,2 @@
+function module(i,t,e){let n,o;e.export({actionLinks:()=>a},!0),e.link("./utils/fireGlobalEvent",{fireGlobalEvent(i){n=i}},0),e.link("./utils/isLayoutEmbedded",{isLayoutEmbedded(i){o=i}},1);let a={actions:new Map,register(i,t){a.actions.set(i,t)},run(i,t){if(o())return void n("click-action-link",{actionlink:i,value:t._id,message:t});let e=t.actionLinks?.find(t=>t.method_id===i);if(!e||!a.actions.has(e.method_id))throw Error("error-invalid-actionlink");let l=a.actions.get(e.method_id);l?.(t,e.params)}}}
+

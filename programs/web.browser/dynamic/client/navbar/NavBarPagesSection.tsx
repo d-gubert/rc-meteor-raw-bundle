@@ -1,0 +1,2 @@
+function module(e,t,l){let r,a,n,o,u,i,c,s;l.link("react/jsx-runtime",{jsx(e){r=e},jsxs(e){a=e},Fragment(e){n=e}},0),l.link("@rocket.chat/fuselage",{NavBarGroup(e){o=e},NavBarSection(e){u=e}},1),l.link("@rocket.chat/ui-contexts",{useLayout(e){i=e}},2),l.link("./NavBarPagesGroup",{default(e){c=e}},3),l.link("../components/SidebarToggler",{default(e){s=e}},4),l.exportDefault(()=>{let{sidebar:e}=i();return a(u,{children:[e.shouldToggle&&r(n,{children:r(o,{children:r(s,{})})}),r(c,{})]})})}
+

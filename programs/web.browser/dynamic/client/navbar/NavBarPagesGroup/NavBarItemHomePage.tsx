@@ -1,0 +1,2 @@
+function module(e,t,o){let u,a,l,n,r,c,i;o.link("react/jsx-runtime",{jsx(e){u=e}},0),o.link("@rocket.chat/fuselage",{NavBarItem(e){a=e}},1),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){l=e}},2),o.link("@rocket.chat/ui-contexts",{useRouter(e){n=e},useLayout(e){r=e},useSetting(e){c=e},useCurrentRoutePath(e){i=e}},3),o.exportDefault(e=>{let t=n(),{sidebar:o}=r(),s=c("Layout_Show_Home_Button"),k=l(()=>{o.toggle(),t.navigate("/home")}),h=i(),g=h?.includes("/home");return s?u(a,{...e,icon:"home",onClick:k,"aria-current":g?"page":void 0,pressed:g}):null})}
+

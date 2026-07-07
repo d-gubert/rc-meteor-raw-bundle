@@ -1,0 +1,2 @@
+function module(e,n,o){let t,r,s,i;o.export({useBannedUsersRoomAction:()=>u},!0),o.link("@rocket.chat/ui-contexts",{usePermission(e){t=e}},0),o.link("react",{lazy(e){r=e},useMemo(e){s=e}},1),o.link("../../views/room/contexts/RoomContext",{useRoom(e){i=e}},2);let a=r(()=>o.dynamicImport("../../views/room/contextualBar/BannedUsers")),u=()=>{let e=i(),n=t("ban-user",e._id);return s(()=>{if(n)return{id:"banned-users",groups:["channel","group","team"],title:"Banned_Users",icon:"ban",tabComponent:a,order:13,type:"moderation"}},[n])}}
+

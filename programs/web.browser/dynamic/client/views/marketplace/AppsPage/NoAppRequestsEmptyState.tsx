@@ -1,0 +1,2 @@
+function module(e,t,l){let a,n,s,r,i,c,u,o;l.link("react/jsx-runtime",{jsx(e){a=e},jsxs(e){n=e}},0),l.link("@rocket.chat/fuselage",{Box(e){s=e},States(e){r=e},StatesIcon(e){i=e},StatesSubtitle(e){c=e},StatesTitle(e){u=e}},1),l.link("react-i18next",{useTranslation(e){o=e}},2),l.exportDefault(()=>{let{t:e}=o();return a(s,{mbs:"24px",children:n(r,{children:[a(i,{name:"cube"}),a(u,{children:e("No_requested_apps")}),a(c,{children:e("Requested_apps_will_appear_here")})]})})})}
+

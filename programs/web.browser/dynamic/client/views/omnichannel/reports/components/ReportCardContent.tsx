@@ -1,0 +1,2 @@
+function module(t,r,e){let a,o,n,d;e.export({ReportCardContent:()=>p},!0),e.link("react/jsx-runtime",{jsx(t){a=t}},0),e.link("./ReportCardEmptyState",{ReportCardEmptyState(t){o=t}},1),e.link("./ReportCardErrorState",{ReportCardErrorState(t){n=t}},2),e.link("./ReportCardLoadingState",{ReportCardLoadingState(t){d=t}},3);let p=({isPending:t,isError:r,isDataFound:e,subtitle:p,onRetry:i,children:l})=>t?a(d,{}):r?a(n,{onRetry:i}):e?l:a(o,{subtitle:p})}
+

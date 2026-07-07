@@ -1,0 +1,2 @@
+function module(e,i,l){let n,r,d,t,c,h,o,a,s,u;l.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){r=e}},0),l.link("@rocket.chat/fuselage",{Field(e){d=e},FieldLabel(e){t=e},FieldDescription(e){c=e},FieldGroup(e){h=e},ToggleSwitch(e){o=e},FieldRow(e){a=e}},1),l.link("react",{memo(e){s=e},useId(e){u=e}},2),l.exportDefault(s(({label:e,description:i,onChange:l,...s})=>{let F=u();return n(h,{children:r(d,{children:[r(a,{children:[n(t,{htmlFor:F,children:e}),n(o,{id:F,"aria-describedby":`${F}-hint`,onChange:l,...s})]}),i&&n(c,{id:`${F}-hint`,children:i})]})})}))}
+

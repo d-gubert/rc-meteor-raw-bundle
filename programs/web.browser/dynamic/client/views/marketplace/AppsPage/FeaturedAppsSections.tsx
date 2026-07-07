@@ -1,0 +1,2 @@
+function module(e,s,t){let l,a,i,n,p,u;t.link("react/jsx-runtime",{jsx(e){l=e},Fragment(e){a=e}},0),t.link("react-i18next",{useTranslation(e){i=e}},1),t.link("../AppsList",{default(e){n=e}},2),t.link("../helpers/normalizeFeaturedApps",{default(e){p=e}},3),t.link("../hooks/useFeaturedApps",{useFeaturedApps(e){u=e}},4),t.exportDefault(({appsResult:e,appsListId:s})=>{let{t,i18n:r}=i(),d=u();return d.isSuccess?l(a,{children:d.data.sections.map((a,i)=>l(n,{appsListId:`${s+i}`,apps:p(a.apps,e),title:r.exists(a.i18nLabel)?t(a.i18nLabel):a.i18nLabel},a.slug))}):null})}
+

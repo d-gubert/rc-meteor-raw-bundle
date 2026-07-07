@@ -1,0 +1,2 @@
+function module(e,t,s){let n,r,c,i;s.export({useUserPresenceListener:()=>u},!0),s.link("@rocket.chat/core-typings",{UserStatus(e){n=e}},0),s.link("@rocket.chat/ui-contexts",{useStreamAll(e){r=e}},1),s.link("react",{useEffect(e){c=e}},2),s.link("../lib/presence",{Presence(e){i=e}},3);let l=[n.OFFLINE,n.ONLINE,n.AWAY,n.BUSY,n.DISABLED],u=()=>{let e=r("user-presence");c(()=>e((e,[[t,s,n,r,c]])=>{i.notify({_id:e,username:t,status:l[s],statusText:n,statusSource:r,statusExpiresAt:c})}),[e])}}
+

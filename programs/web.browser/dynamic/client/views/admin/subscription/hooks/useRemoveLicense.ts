@@ -1,0 +1,2 @@
+function module(e,t,s){let n,c,o,i,a;s.export({useRemoveLicense:()=>u},!0),s.link("@rocket.chat/ui-client",{useInvalidateLicense(e){n=e}},0),s.link("@rocket.chat/ui-contexts",{useEndpoint(e){c=e},useToastMessageDispatch(e){o=e}},1),s.link("@tanstack/react-query",{useMutation(e){i=e}},2),s.link("react-i18next",{useTranslation(e){a=e}},3);let u=()=>{let{t:e}=a(),t=o(),s=n(),u=c("POST","/v1/cloud.removeLicense");return i({mutationFn:()=>u(),onSuccess:()=>{s(100),t({type:"success",message:e("Removed")})},onError:e=>{t({type:"error",message:e})}})}}
+

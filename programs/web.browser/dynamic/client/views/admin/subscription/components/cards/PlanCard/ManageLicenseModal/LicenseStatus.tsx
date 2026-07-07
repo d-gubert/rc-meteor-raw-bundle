@@ -1,0 +1,2 @@
+function module(e,l,i){let t,n,a,c;i.link("react/jsx-runtime",{jsx(e){t=e}},0),i.link("@rocket.chat/fuselage",{Callout(e){n=e},Skeleton(e){a=e}},1),i.link("react-i18next",{useTranslation(e){c=e}},2),i.exportDefault(({isValidating:e,isValid:l,invalidMessage:i})=>{let{t:r}=c();return e?t(n,{icon:"reload",type:"info",title:`${r("Validating_license")}...`,children:t(a,{width:"x320"})}):l?t(n,{type:"success",title:r("Valid_license"),children:r("This_license_is_valid_and_ready_to_apply")}):t(n,{type:"danger",title:r("Invalid_license"),children:i})})}
+

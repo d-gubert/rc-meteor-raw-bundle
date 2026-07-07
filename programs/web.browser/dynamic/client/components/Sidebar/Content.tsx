@@ -1,0 +1,2 @@
+function module(l,e,i){let n,c,o;i.link("react/jsx-runtime",{jsx(l){n=l}},0),i.link("@rocket.chat/fuselage",{Box(l){c=l}},1),i.link("@rocket.chat/ui-client",{CustomScrollbars(l){o=l}},2),i.exportDefault(({children:l,...e})=>n(c,{display:"flex",flexDirection:"column",flexGrow:1,flexShrink:1,overflow:"hidden",children:n(o,{...e,children:n(c,{display:"flex",flexDirection:"column",w:"full",h:"full",children:l})})}))}
+

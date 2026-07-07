@@ -1,0 +1,7 @@
+function module(e,t,l){let n,r,i,s,a,c,o,d,u,m,h;l.link("react/jsx-runtime",{jsx(e){n=e},jsxs(e){r=e},Fragment(e){i=e}},0),l.link("@rocket.chat/css-in-js",{css(e){s=e}},1),l.link("@rocket.chat/fuselage",{Box(e){a=e},Icon(e){c=e}},2),l.link("react",{useCallback(e){o=e},useEffect(e){d=e},useState(e){u=e}},3),l.link("react-dom",{createPortal(e){m=e}},4),l.link("./ScreenshotCarousel",{default(e){h=e}},5),l.exportDefault(({screenshots:e})=>{let[t,l]=u(!1),[f,x]=u(0),[p,k]=u(0),{length:g}=e,S=f===g-1,v=t&&e?.length,w=o(e=>{({ArrowLeft:()=>x(e=>0!==e?e-1:0),ArrowRight:()=>x(e=>e!==g-1?e+1:g-1),Escape:()=>l(!1)})[e.key]()},[g]);d(()=>{let e=setInterval(()=>{k(e=>e===g-1?0:e+1)},5e3);return document.addEventListener("keydown",w),()=>{clearInterval(e),document.removeEventListener("keydown",w)}},[w,g]);let y=m(n(h,{AppScreenshots:e,setViewCarousel:l,handleNextSlide:()=>{x(f+1)},handlePrevSlide:()=>{x(f-1)},isFirstSlide:0===f,isLastSlide:S,currentSlideIndex:f}),document.body);return r(i,{children:[r(a,{onClick:()=>l(!0),display:"flex",flexDirection:"column",maxWidth:"x640",width:"100%",style:{cursor:"pointer"},tabIndex:0,children:[n(a,{is:"img",src:e[p]?.accessUrl,alt:"App preview image",className:[s`
+							transition: filter 0.2s ease;
+							&:hover {
+								filter: brightness(90%);
+							}
+						`]}),r(a,{display:"flex",flexDirection:"row",bg:"tint",pi:16,pb:10,alignItems:"center",children:[n(c,{name:"image",size:"x24",mie:8})," ",r(a,{is:"span",fontScale:"p2m",color:"default",children:[p+1," of ",e.length]})]})]}),v&&y]})})}
+

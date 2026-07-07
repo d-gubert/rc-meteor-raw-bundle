@@ -1,0 +1,2 @@
+function module(e,t,s){let u,a,l,i;s.export({useCustomFieldsMetadata:()=>o},!0),s.link("@tanstack/react-query",{useQuery(e){u=e}},0),s.link("../../../../lib/queryKeys",{omnichannelQueryKeys(e){a=e}},1),s.link("../../hooks/useCustomFieldsQuery",{useCustomFieldsQuery(e){l=e}},2),s.link("../utils/formatCustomFieldsMetadata",{formatCustomFieldsMetadata(e){i=e}},3);let o=({enabled:e=!0,scope:t})=>{let{data:s,isSuccess:o}=l();return u({queryKey:a.livechat.customFieldsMetadata(t),queryFn:async()=>i(s?.customFields,t),enabled:e&&o})}}
+

@@ -1,0 +1,2 @@
+function module(e,l,r){let t,i,n,o;r.link("react/jsx-runtime",{jsx(e){t=e}},0),r.link("@rocket.chat/fuselage",{Box(e){i=e}},1),r.link("dompurify",{default(e){n=e}},2),r.link("./OEmbedCollapsible",{default(e){o=e}},3);let a={ADD_TAGS:["iframe"],ADD_ATTR:["frameborder","allow","allowfullscreen","scrolling","src","style","referrerpolicy"],ALLOW_UNKNOWN_PROTOCOLS:!0};r.exportDefault(({html:e,...l})=>t(o,{...l,children:e&&t(i,{withRichContent:!0,dangerouslySetInnerHTML:{__html:n.sanitize(e,a)}})}))}
+

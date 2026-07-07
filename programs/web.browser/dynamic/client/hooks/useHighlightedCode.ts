@@ -1,0 +1,2 @@
+function module(e,r,t){let i,n,a,l,o;function u(e,r){let{t}=a(),{isPending:u}=i({queryKey:["register-highlight-language",e],queryFn:async()=>{try{return await o(e),!0}catch(e){console.error("Not possible to register the provided language")}}});return n(()=>u?t("Loading"):l.highlight(e,r).value,[u,e,r,t])}t.export({useHighlightedCode:()=>u}),t.link("@tanstack/react-query",{useQuery(e){i=e}},0),t.link("react",{useMemo(e){n=e}},1),t.link("react-i18next",{useTranslation(e){a=e}},2),t.link("../../app/markdown/lib/hljs",{default(e){l=e},register(e){o=e}},3)}
+

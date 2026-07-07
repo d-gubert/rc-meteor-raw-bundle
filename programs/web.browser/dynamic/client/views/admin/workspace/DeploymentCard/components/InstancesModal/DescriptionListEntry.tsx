@@ -1,0 +1,2 @@
+function module(e,l,o){let r,a,c,n,t;o.link("react/jsx-runtime",{jsx(e){r=e},jsxs(e){a=e}},0),o.link("@rocket.chat/fuselage",{TableRow(e){c=e},TableCell(e){n=e}},1),o.link("react",{memo(e){t=e}},2),o.exportDefault(t(({children:e,label:l})=>a(c,{children:[r(n,{wordBreak:"break-word",is:"th",scope:"col",align:"end",color:"hint",backgroundColor:"surface",fontScale:"p2m",children:l}),r(n,{align:"start",color:"default",children:e})]})))}
+

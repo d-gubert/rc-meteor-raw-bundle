@@ -1,0 +1,2 @@
+function module(e,s,r){let t;r.export({businessHourManager:()=>i},!0),r.link("./Single",{SingleBusinessHourBehavior(e){t=e}},0);let i=new class{behavior;constructor(e){this.setBusinessHourBehavior(e)}setBusinessHourBehavior(e){this.registerBusinessHourBehavior(e)}registerBusinessHourBehavior(e){this.behavior=e}getTemplate(){return this.behavior.getView()}showCustomTemplate(e){return this.behavior.showCustomTemplate(e)}showBackButton(){return this.behavior.showBackButton()}}(new t)}
+

@@ -1,0 +1,2 @@
+function module(e,t,n){let i,l,a,o;n.link("react/jsx-runtime",{jsx(e){i=e}},0),n.link("react",{memo(e){l=e}},1),n.link("../SettingsGroupPage",{default(e){a=e}},2),n.link("../SettingsSection",{default(e){o=e}},3),n.exportDefault(l(function({_id:e,i18nLabel:t,sections:n,tabs:l,currentTab:r,hasReset:u,onClickBack:c,...s}){let d=1===n.length;return i(a,{_id:e,i18nLabel:t,onClickBack:c,tabs:l,...s,children:n.map(t=>i(o,{hasReset:u,groupId:e,sectionName:t,currentTab:r,solo:d},t||""))})}))}
+

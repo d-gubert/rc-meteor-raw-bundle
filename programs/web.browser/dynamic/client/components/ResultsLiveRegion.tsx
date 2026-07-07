@@ -1,0 +1,2 @@
+function module(e,n,t){let l,u,i;t.link("react/jsx-runtime",{jsx(e){l=e}},0),t.link("@react-aria/visually-hidden",{VisuallyHidden(e){u=e}},1),t.link("react-i18next",{useTranslation(e){i=e}},2),t.exportDefault(({shouldAnnounce:e,itemCount:n,isLoading:t=!1})=>{let{t:r}=i(),a=t?r("Loading"):e?0===n?r("No_results_found"):r("__count__result_found",{count:n}):"";return l(u,{role:"status",children:a})})}
+

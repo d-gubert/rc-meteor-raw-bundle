@@ -1,0 +1,2 @@
+function module(e,r,i){let l,t,a,n,d,c,u;i.link("react/jsx-runtime",{jsx(e){l=e},jsxs(e){t=e}},0),i.link("@rocket.chat/ui-client",{FeaturePreview(e){a=e},FeaturePreviewOff(e){n=e},FeaturePreviewOn(e){d=e}},1),i.link("./SidebarPortal",{default(e){c=e}},2),i.link("./SidebarPortalV2",{default(e){u=e}},3),i.exportDefault(({children:e})=>t(a,{feature:"secondarySidebar",children:[l(n,{children:l(c,{children:e})}),l(d,{children:l(u,{children:e})})]}))}
+

@@ -1,0 +1,2 @@
+function module(e,t,i){let s,o,r,u,l;i.export({useSortMenu:()=>n},!0),i.link("@rocket.chat/ui-client",{useFeaturePreview(e){s=e}},0),i.link("react-i18next",{useTranslation(e){o=e}},1),i.link("./useGroupingListItems",{useGroupingListItems(e){r=e}},2),i.link("./useSortModeItems",{useSortModeItems(e){u=e}},3),i.link("./useViewModeItems",{useViewModeItems(e){l=e}},4);let n=()=>{let{t:e}=o(),t=s("secondarySidebar"),i=l(),n=u(),m=r();return[!t?{title:e("Display"),items:i}:void 0,{title:e("Sort_By"),items:n},{title:e("Group_by"),items:m}].filter(Boolean)}}
+

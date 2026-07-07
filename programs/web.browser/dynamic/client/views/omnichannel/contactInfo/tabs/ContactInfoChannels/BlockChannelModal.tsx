@@ -1,0 +1,2 @@
+function module(n,e,l){let t,c,i,o;l.link("react/jsx-runtime",{jsx(n){t=n}},0),l.link("@rocket.chat/fuselage",{Box(n){c=n}},1),l.link("@rocket.chat/ui-client",{GenericModal(n){i=n}},2),l.link("react-i18next",{useTranslation(n){o=n}},3),l.exportDefault(({onCancel:n,onConfirm:e})=>{let{t:l}=o();return t(i,{variant:"danger",icon:"ban",title:l("Block_channel"),confirmText:l("Block"),onConfirm:e,onCancel:n,children:t(c,{children:l("Block_channel_description")})})})}
+

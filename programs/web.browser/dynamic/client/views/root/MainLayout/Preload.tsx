@@ -1,0 +1,2 @@
+function module(e,t,n){let i,a,l,o,r,s,c;n.link("react/jsx-runtime",{jsx(e){i=e},Fragment(e){a=e}},0),n.link("react",{useEffect(e){l=e}},1),n.link("../../../cachedStores",{RoomsCachedStore(e){o=e},SubscriptionsCachedStore(e){r=e}},2),n.link("../PageLoading",{default(e){s=e}},3),n.link("../hooks/useMainReady",{useMainReady(e){c=e}},4),n.exportDefault(({children:e})=>{let t=c();return(l(()=>{r.listen(),o.listen()},[]),t)?i(a,{children:e}):i(s,{})})}
+

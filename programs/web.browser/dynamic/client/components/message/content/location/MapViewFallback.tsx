@@ -1,0 +1,2 @@
+function module(e,n,i){let t,l,a,c,o,r;i.link("react/jsx-runtime",{jsx(e){t=e},jsxs(e){l=e}},0),i.link("@rocket.chat/fuselage",{Box(e){a=e},Icon(e){c=e}},1),i.link("@rocket.chat/ui-client",{ExternalLink(e){o=e}},2),i.link("react-i18next",{useTranslation(e){r=e}},3),i.exportDefault(({linkUrl:e})=>{let{t:n}=r();return l(a,{is:"span",fontScale:"p2",display:"inline-flex",alignItems:"center",paddingBlock:4,children:[t(c,{name:"map-pin",size:"x20",color:"hint"}),t(o,{to:e,children:n("Shared_Location")})]})})}
+

@@ -1,0 +1,2 @@
+function module(e,t,a){let o,r,n;a.export({useLoginViaQuery:()=>i},!0),a.link("@rocket.chat/ui-contexts",{useRouter(e){o=e},useLoginWithToken(e){r=e}},0),a.link("react",{useEffect(e){n=e}},1);let i=()=>{let e=o(),t=r();n(()=>{(async()=>{let{resumeToken:a}=e.getSearchParameters();if(a)try{await t(a),e.getRouteName()||e.navigate("/home");let{resumeToken:o,userId:r,...n}=e.getSearchParameters();e.navigate({pathname:e.getLocationPathname(),search:n},{replace:!0})}catch(e){console.error("Failed to login with token",e)}})()},[t,e])}}
+

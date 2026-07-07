@@ -1,0 +1,2 @@
+function module(e,l,t){let i,n,s,a,f;t.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){n=e}},0),t.link("@rocket.chat/fuselage",{Box(e){s=e},Icon(e){a=e}},1),t.link("../../../../lib/utils/formatBytes",{formatBytes(e){f=e}},2),t.exportDefault(({file:e})=>n(s,{display:"flex",alignItems:"center",w:"full",fontScale:"h4",children:[i(a,{name:"file",size:"x24",mis:-2,mie:4}),`${e.name} - ${f(e.size,2)}`]}))}
+

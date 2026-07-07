@@ -1,0 +1,2 @@
+function module(e,t,i){let n,l,r,s,u;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("react",{useMemo(e){l=e},useSyncExternalStore(e){r=e}},1),i.link("./messageHighlightSubscription",{"*"(e){s=e}},2),i.link("../contexts/MessageHighlightContext",{default(e){u=e}},3),i.exportDefault(({children:e})=>{let t=r(s.subscribe,s.getSnapshot),i=l(()=>({highlightMessageId:t}),[t]);return n(u.Provider,{value:i,children:e})})}
+

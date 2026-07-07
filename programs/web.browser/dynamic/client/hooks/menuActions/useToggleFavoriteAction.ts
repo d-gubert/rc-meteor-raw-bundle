@@ -1,0 +1,2 @@
+function module(e,t,o){let a,r,s;o.export({useToggleFavoriteAction:()=>c},!0),o.link("@rocket.chat/fuselage-hooks",{useStableCallback(e){a=e}},0),o.link("@rocket.chat/ui-contexts",{useEndpoint(e){r=e},useToastMessageDispatch(e){s=e}},1);let c=({rid:e,isFavorite:t})=>{let o=r("POST","/v1/rooms.favorite"),c=s();return a(async()=>{try{await o({roomId:e,favorite:!t})}catch(e){c({type:"error",message:e})}})}}
+

@@ -1,0 +1,2 @@
+function module(e,n,o){let l,r,t;o.link("react/jsx-runtime",{jsx(e){l=e}},0),o.link("react-i18next",{useTranslation(e){r=e}},1),o.link("../../Action",{default(e){t=e}},2),o.exportDefault(({title:e,href:n,disabled:o,...a})=>{let{t:d}=r();return l(t,{icon:"cloud-arrow-down",href:`${n}?download`,title:d(o?"Download_Disabled":"Download"),is:"a",target:"_blank",rel:"noopener noreferrer",download:e,disabled:o,...a})})}
+

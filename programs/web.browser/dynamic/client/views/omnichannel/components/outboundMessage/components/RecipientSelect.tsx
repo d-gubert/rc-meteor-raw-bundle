@@ -1,0 +1,2 @@
+function module(e,a,n){let o,r,l,t;n.link("react/jsx-runtime",{jsx(e){o=e}},0),n.link("@rocket.chat/fuselage",{Select(e){r=e}},1),n.link("react",{useMemo(e){l=e}},2),n.link("../../../../../lib/formatPhoneNumber",{formatPhoneNumber(e){t=e}},3),n.exportDefault(({contact:e,type:a,value:n,disabled:s,onChange:i,...m})=>{let u=l(()=>e?"phone"===a?e.phones?.map(e=>[e.phoneNumber,t(e.phoneNumber)])??[]:e.emails?.map(e=>[e.address,e.address])??[]:[],[e,a]);return o(r,{...m,"aria-disabled":s,disabled:s,value:n,options:u,onChange:i})})}
+

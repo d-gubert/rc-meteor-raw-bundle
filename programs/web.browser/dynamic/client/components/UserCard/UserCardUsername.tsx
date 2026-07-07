@@ -1,0 +1,2 @@
+function module(e,t,l){let i,n,r,a;l.link("react/jsx-runtime",{jsx(e){i=e},jsxs(e){n=e}},0),l.link("@rocket.chat/fuselage",{Box(e){r=e}},1),l.link("../UserStatus",{"*"(e){a=e}},2);let f=({name:e,status:t=i(a.Offline,{}),...l})=>n(r,{display:"flex",title:e,flexGrow:2,flexShrink:1,flexBasis:0,alignItems:"center",fontScale:"h4",color:"default",withTruncatedText:!0,...l,children:[t,i(r,{mis:8,flexGrow:1,withTruncatedText:!0,children:e})]});l.exportDefault(f)}
+

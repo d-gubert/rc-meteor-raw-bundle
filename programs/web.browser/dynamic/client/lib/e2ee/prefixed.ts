@@ -1,0 +1,2 @@
+function module(e,t,r){let n;r.export({PrefixedBase64:()=>o},!0),r.link("@rocket.chat/base64",{Base64(e){n=e}},0);let o={decode:e=>{if(e.length<344)throw RangeError("Invalid input length.");let t=e.slice(0,-344),r=e.slice(-344),o=n.decode(r);if(256!==o.length)throw RangeError("Decoded data length is too short.");return[t,o]},encode:([e,t])=>{if(256!==t.length)throw RangeError(`Input data length is ${t.length}, but expected 256 bytes.`);let r=n.encode(t);if(344!==r.length)throw RangeError(`Encoded Base64 length is ${r.length}, but expected 344 characters.`);return e+r}}}
+

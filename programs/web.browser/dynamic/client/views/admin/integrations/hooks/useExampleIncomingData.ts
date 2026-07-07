@@ -1,0 +1,2 @@
+function module(t,e,a){let n,o;function l({additionalFields:t,url:e}){let a=n()("/images/integration-attachment-example.png");return o(()=>{let n={...t,text:"Example message",attachments:[{title:"Rocket.Chat",title_link:"https://rocket.chat",text:"Rocket.Chat, the best open source chat",image_url:a,color:"#764FA5"}]};return[n,`curl -X POST -H 'Content-Type: application/json' --data '${JSON.stringify(n)}' ${e}`]},[t,e,a])}a.export({useExampleData:()=>l}),a.link("@rocket.chat/ui-contexts",{useAbsoluteUrl(t){n=t}},0),a.link("react",{useMemo(t){o=t}},1)}
+

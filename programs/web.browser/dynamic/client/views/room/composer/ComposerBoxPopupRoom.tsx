@@ -1,0 +1,2 @@
+function module(n,o,e){let t,r,c,i,l,m;e.link("react/jsx-runtime",{jsx(n){t=n},jsxs(n){r=n},Fragment(n){c=n}},0),e.link("@rocket.chat/fuselage",{OptionColumn(n){i=n},OptionContent(n){l=n}},1),e.link("../../../components/RoomIcon",{RoomIcon(n){m=n}},2),e.exportDefault(function({fname:n,name:o,...e}){return r(c,{children:[t(i,{children:t(m,{room:e})}),t(l,{children:t("strong",{children:n??o})})]})})}
+

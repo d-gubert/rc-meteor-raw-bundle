@@ -1,0 +1,2 @@
+function module(e,t,i){let n,o,l,r,a,c;i.link("react/jsx-runtime",{jsx(e){n=e}},0),i.link("@rocket.chat/ui-client",{ExternalLink(e){o=e}},1),i.link("@rocket.chat/ui-composer",{MessageFooterCallout(e){l=e},MessageFooterCalloutContent(e){r=e}},2),i.link("react-i18next",{Trans(e){a=e}},3),i.link("../../../../lib/links",{links(e){c=e}},4),i.exportDefault(()=>n(l,{children:n(r,{children:n(a,{i18nKey:"Federation_Matrix_Federated_Description_invalid_version",components:{1:n(o,{to:c.go.matrixFederation})}})})}))}
+

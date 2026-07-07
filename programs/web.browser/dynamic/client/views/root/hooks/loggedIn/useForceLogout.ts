@@ -1,0 +1,2 @@
+function module(e,t,o){let s,u,l,n,r;o.export({useForceLogout:()=>i},!0),o.link("@rocket.chat/ui-contexts",{useSessionDispatch(e){s=e},useStream(e){u=e},useWipeLocalAuth(e){l=e}},0),o.link("react",{useEffect(e){n=e}},1),o.link("../../../../lib/sdk/sdkTransportEnabled",{isSdkTransportEnabled(e){r=e}},2);let c=r(),i=e=>{let t=u("notify-user"),o=s("forceLogout"),r=l();n(()=>(o(!1),t(`${e}/force_logout`,()=>{o(!0),c&&r()})),[t,o,e,r])}}
+
